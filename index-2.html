@@ -1,0 +1,385 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OrincentLab</title>
+<style>
+:root{--paper:#f3f7fb;--line:#d5e2ef;--ink:#17336b;--margin:#d9485f;--box:#fff;--on:#fff;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--paper:#14233a;--line:#24395a;--ink:#e3edfb;--margin:#ff8093;--box:#1c2f4b;--on:#14233a;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font:16px/28px Georgia,serif}
+header,nav,.row{display:flex;gap:8px;padding:8px 12px}
+header{justify-content:space-between;border-bottom:2px solid var(--margin)}
+h1{margin:0;font-size:24px}
+button,input,textarea{font:inherit;color:var(--ink);background:var(--box);border:1px solid var(--ink);border-radius:6px;padding:6px 10px}
+button{cursor:pointer}
+nav button{flex:1}
+nav button[aria-pressed=true],.main{background:var(--ink);color:var(--on)}
+section{display:none;flex:1;min-height:0;overflow:auto;padding:0 12px 12px}
+section.show{display:flex;flex-direction:column;gap:8px}
+#log{flex:1;overflow:auto;background:repeating-linear-gradient(transparent 0 27px,var(--line) 27px 28px);background-attachment:local;border-left:2px solid var(--margin);padding-left:10px;white-space:pre-wrap}
+#log p{margin:0 0 28px}
+.me{font-style:italic}
+.row{padding:0}
+.row input{flex:1;min-width:0}
+textarea{width:100%;min-height:84px}
+progress{width:100%}
+pre{white-space:pre-wrap;margin:0}
+</style>
+</head>
+<body>
+<header><h1>OrincentLab</h1><span id="stat">Nothing taught yet</span></header>
+<nav>
+<button data-t="chat" aria-pressed="true">Chat</button>
+<button data-t="teach" aria-pressed="false">Teach</button>
+<button data-t="train" aria-pressed="false">Upgrade</button>
+<button data-t="coin" aria-pressed="false">Crypto</button>
+</nav>
+<section id="chat" class="show">
+<div id="log" aria-live="polite"></div>
+<div class="row"><input id="msg" placeholder="Ask, calculate, or type: help"><button id="send" class="main">Send</button></div>
+</section>
+<section id="teach">
+<label for="q">When I ask</label><input id="q">
+<label for="a">Answer with</label><textarea id="a"></textarea>
+<button id="addQA" class="main">Teach answer</button>
+<label for="notes">Notes or study text</label><textarea id="notes"></textarea>
+<button id="addNotes" class="main">Add notes</button>
+</section>
+<section id="train">
+<label for="topic">Learn by itself, starting from this topic</label>
+<div class="row"><input id="topic" placeholder="Operating system"><button id="auto" class="main">Start learning</button></div>
+<div id="trail"></div>
+<p>Training teaches the neural network the writing patterns in your answers and notes. Run it again to improve.</p>
+<button id="go" class="main">Train 2,000 steps</button>
+<progress id="bar" max="1" value="0"></progress>
+<div id="info"></div>
+<svg id="graph" viewBox="0 0 100 30" preserveAspectRatio="none" style="width:100%;height:60px;flex:none" aria-label="Error over training"><polyline fill="none" stroke="currentColor" vector-effect="non-scaling-stroke"/></svg>
+<input id="prompt" placeholder="Start of a sentence (optional)">
+<button id="write">Let OrincentLab write</button>
+<pre id="sample"></pre>
+<button id="save">Save brain to file</button>
+<label for="load">Open a saved brain</label><input type="file" id="load" accept=".json,application/json">
+</section>
+<section id="coin">
+<button id="lesson" class="main">Learn crypto and trading basics</button>
+<label for="cid">Coin name</label>
+<div class="row"><input id="cid" value="bitcoin"><button id="price">Show price</button></div>
+<div id="quote"></div>
+<p>Practice trading with pretend money.</p>
+<div class="row"><input id="amt" type="number" inputmode="decimal" placeholder="Rupees"><button id="buy">Buy</button><button id="sell">Sell</button></div>
+<pre id="paper"></pre>
+<button id="value">Show profit and loss</button>
+<p>Private vault for holdings and important notes. Never type a seed phrase, private key or password here.</p>
+<label for="pass">Vault passphrase (12 or more characters)</label><input id="pass" type="password" autocomplete="off">
+<button id="open">Unlock vault</button>
+<textarea id="secret" placeholder="Unlock, then write here"></textarea>
+<button id="lock" class="main">Encrypt and download</button>
+<label for="vfile">Open a vault file</label><input type="file" id="vfile" accept=".json,application/json">
+</section>
+<script id="core">
+const D=64,HEADS=4,LAYERS=2,CTX=48,FF=128;
+let tape=[];
+const T=(r,c,d)=>({r,c,d:d||new Float32Array(r*c),g:new Float32Array(r*c)});
+const op=(o,back)=>{tape.push(back);return o};
+function rows(E,ids){const o=T(ids.length,E.c),c=E.c;ids.forEach((id,i)=>o.d.set(E.d.subarray(id*c,id*c+c),i*c));
+  return op(o,()=>ids.forEach((id,i)=>{for(let j=0;j<c;j++)E.g[id*c+j]+=o.g[i*c+j]}))}
+function mm(A,B){const n=A.r,k=A.c,m=B.c,o=T(n,m);
+  for(let i=0;i<n;i++)for(let x=0;x<k;x++){const a=A.d[i*k+x];for(let j=0;j<m;j++)o.d[i*m+j]+=a*B.d[x*m+j]}
+  return op(o,()=>{for(let i=0;i<n;i++)for(let x=0;x<k;x++){const a=A.d[i*k+x];let s=0;for(let j=0;j<m;j++){const g=o.g[i*m+j];s+=g*B.d[x*m+j];B.g[x*m+j]+=a*g}A.g[i*k+x]+=s}})}
+function mmT(A,B){const n=A.r,k=A.c,m=B.r,o=T(n,m);
+  for(let i=0;i<n;i++)for(let j=0;j<m;j++){let s=0;for(let x=0;x<k;x++)s+=A.d[i*k+x]*B.d[j*k+x];o.d[i*m+j]=s}
+  return op(o,()=>{for(let i=0;i<n;i++)for(let j=0;j<m;j++){const g=o.g[i*m+j];if(!g)continue;for(let x=0;x<k;x++){A.g[i*k+x]+=g*B.d[j*k+x];B.g[j*k+x]+=g*A.d[i*k+x]}}})}
+function add(A,B){const o=T(A.r,A.c);for(let i=0;i<o.d.length;i++)o.d[i]=A.d[i]+B.d[i];
+  return op(o,()=>{for(let i=0;i<o.d.length;i++){A.g[i]+=o.g[i];B.g[i]+=o.g[i]}})}
+function swish(A,B){const o=T(A.r,A.c),s=new Float32Array(o.d.length);
+  for(let i=0;i<s.length;i++){s[i]=1/(1+Math.exp(-A.d[i]));o.d[i]=A.d[i]*s[i]*B.d[i]}
+  return op(o,()=>{for(let i=0;i<s.length;i++){A.g[i]+=o.g[i]*B.d[i]*s[i]*(1+A.d[i]*(1-s[i]));B.g[i]+=o.g[i]*A.d[i]*s[i]}})}
+function rms(A,w){const c=A.c,o=T(A.r,c),inv=new Float32Array(A.r);
+  for(let i=0;i<A.r;i++){let s=0;for(let j=0;j<c;j++)s+=A.d[i*c+j]**2;inv[i]=1/Math.sqrt(s/c+1e-5);for(let j=0;j<c;j++)o.d[i*c+j]=A.d[i*c+j]*inv[i]*w.d[j]}
+  return op(o,()=>{for(let i=0;i<A.r;i++){let dot=0;for(let j=0;j<c;j++){const x=A.d[i*c+j]*inv[i];dot+=o.g[i*c+j]*w.d[j]*x;w.g[j]+=o.g[i*c+j]*x}
+    for(let j=0;j<c;j++){const x=A.d[i*c+j]*inv[i];A.g[i*c+j]+=inv[i]*(o.g[i*c+j]*w.d[j]-x*dot/c)}}})}
+function rope(A){const hd=D/HEADS,o=T(A.r,A.c);
+  const turn=(src,dst,sign,acc)=>{for(let t=0;t<A.r;t++)for(let j=0;j<D;j+=2){const a=t/Math.pow(10000,(j%hd)/hd),cos=Math.cos(a),sin=sign*Math.sin(a),i=t*D+j,x=src[i],y=src[i+1],u=x*cos-y*sin,v=x*sin+y*cos;if(acc){dst[i]+=u;dst[i+1]+=v}else{dst[i]=u;dst[i+1]=v}}};
+  turn(A.d,o.d,1);return op(o,()=>turn(o.g,A.g,-1,true))}
+function attend(Q,K,V){const n=Q.r,hd=D/HEADS,o=T(n,D),P=[];
+  for(let h=0;h<HEADS;h++){const p=new Float32Array(n*n);P.push(p);const b=h*hd;
+    for(let i=0;i<n;i++){let max=-1e9;for(let j=0;j<=i;j++){let s=0;for(let x=0;x<hd;x++)s+=Q.d[i*D+b+x]*K.d[j*D+b+x];s/=Math.sqrt(hd);p[i*n+j]=s;if(s>max)max=s}
+      let z=0;for(let j=0;j<=i;j++){p[i*n+j]=Math.exp(p[i*n+j]-max);z+=p[i*n+j]}
+      for(let j=0;j<=i;j++){p[i*n+j]/=z;for(let x=0;x<hd;x++)o.d[i*D+b+x]+=p[i*n+j]*V.d[j*D+b+x]}}}
+  return op(o,()=>{for(let h=0;h<HEADS;h++){const p=P[h],b=h*hd;
+    for(let i=0;i<n;i++){const ds=[];let mean=0;
+      for(let j=0;j<=i;j++){let s=0;for(let x=0;x<hd;x++){const g=o.g[i*D+b+x];s+=g*V.d[j*D+b+x];V.g[j*D+b+x]+=p[i*n+j]*g}ds[j]=s;mean+=p[i*n+j]*s}
+      for(let j=0;j<=i;j++){const d=p[i*n+j]*(ds[j]-mean)/Math.sqrt(hd);for(let x=0;x<hd;x++){Q.g[i*D+b+x]+=d*K.d[j*D+b+x];K.g[j*D+b+x]+=d*Q.d[i*D+b+x]}}}}})}
+function xent(L,targets){const V=L.c;let loss=0;const p=new Float32Array(L.d.length),n=targets.length;
+  for(let i=0;i<n;i++){let max=-1e9,z=0;for(let v=0;v<V;v++)max=Math.max(max,L.d[i*V+v]);for(let v=0;v<V;v++){p[i*V+v]=Math.exp(L.d[i*V+v]-max);z+=p[i*V+v]}
+    for(let v=0;v<V;v++)p[i*V+v]/=z;loss-=Math.log(p[i*V+targets[i]]+1e-9)/n}
+  tape.push(()=>{for(let i=0;i<n;i++)for(let v=0;v<V;v++)L.g[i*V+v]+=(p[i*V+v]-(v===targets[i]?1:0))/n});return loss}
+function init(V){const R=(r,c,s=.08)=>{const t=T(r,c);for(let i=0;i<t.d.length;i++)t.d[i]=(Math.random()*2-1)*s;return t},one=()=>T(1,D,new Float32Array(D).fill(1));
+  const P=[R(V,D),one()];for(let l=0;l<LAYERS;l++)P.push(one(),R(D,D),R(D,D),R(D,D),R(D,D,.04),one(),R(D,FF),R(D,FF),R(FF,D,.04));return P}
+function logits(P,ids){let x=rows(P[0],ids),k=2;
+  for(let l=0;l<LAYERS;l++){const[n1,q,key,v,o,n2,g,u,down]=P.slice(k,k+9);k+=9;
+    const a=rms(x,n1);x=add(x,mm(attend(rope(mm(a,q)),rope(mm(a,key)),mm(a,v)),o));
+    const f=rms(x,n2);x=add(x,mm(swish(mm(f,g),mm(f,u)),down))}
+  return mmT(rms(x,P[1]),P[0])}
+function merge(ids,a,b,id){const out=[];for(let i=0;i<ids.length;i++){if(ids[i]===a&&ids[i+1]===b){out.push(id);i++}else out.push(ids[i])}return out}
+function learnBPE(text){let ids=[...new TextEncoder().encode(text.slice(-40000))];const merges=[];
+  while(merges.length<256){const n=new Map();for(let i=0;i<ids.length-1;i++){const k=ids[i]*1024+ids[i+1];n.set(k,(n.get(k)||0)+1)}
+    let best=-1,top=2;for(const[k,c]of n)if(c>top){top=c;best=k}if(best<0)break;
+    const a=best>>10,b=best%1024;ids=merge(ids,a,b,256+merges.length);merges.push([a,b])}
+  return merges}
+function encode(text,merges){let ids=[...new TextEncoder().encode(text)];merges.forEach(([a,b],i)=>ids=merge(ids,a,b,256+i));return ids}
+function decode(ids,merges){const bytes=[];const push=i=>{if(i<256)bytes.push(i);else{push(merges[i-256][0]);push(merges[i-256][1])}};ids.forEach(push);return new TextDecoder().decode(new Uint8Array(bytes))}
+function trainer(P){const m=P.map(p=>new Float32Array(p.d.length)),v=P.map(p=>new Float32Array(p.d.length));let t=0;
+  return(seq,lr)=>{const len=Math.min(CTX,seq.length-1),s=Math.random()*(seq.length-len)|0;
+    tape=[];P.forEach(p=>p.g.fill(0));
+    const loss=xent(logits(P,seq.slice(s,s+len)),seq.slice(s+1,s+len+1));
+    for(let i=tape.length-1;i>=0;i--)tape[i]();tape=[];
+    let norm=0;for(const p of P)for(const g of p.g)norm+=g*g;const clip=Math.min(1,1/(Math.sqrt(norm)+1e-9));t++;
+    P.forEach((p,k)=>{for(let i=0;i<p.d.length;i++){const g=p.g[i]*clip;m[k][i]=.9*m[k][i]+.1*g;v[k][i]=.99*v[k][i]+.01*g*g;
+      p.d[i]-=lr*(m[k][i]/(1-.9**t)/(Math.sqrt(v[k][i]/(1-.99**t))+1e-8)+(p.r>1?.01*p.d[i]:0))}});
+    return loss}}
+function generate(P,merges,prompt,count,temp=.7){const ids=encode(prompt,merges),start=ids.length;
+  for(let n=0;n<count;n++){tape=[];const L=logits(P,ids.slice(-CTX)),V=L.c,last=Array.from(L.d.subarray(L.d.length-V));tape=[];
+    for(const i of new Set(ids.slice(-20)))last[i]-=.4;
+    const top=last.map((s,i)=>[s,i]).sort((a,b)=>b[0]-a[0]).slice(0,20),w=top.map(x=>Math.exp((x[0]-top[0][0])/temp));
+    let r=Math.random()*w.reduce((a,b)=>a+b,0),j=0;while(j<19&&(r-=w[j])>0)j++;ids.push(top[j][1])}
+  return decode(ids.slice(start),merges)}
+const pack=P=>P.map(p=>{const u=new Uint8Array(p.d.buffer);let s="";for(const c of u)s+=String.fromCharCode(c);return{r:p.r,c:p.c,d:btoa(s)}});
+const unpack=W=>W.map(w=>T(w.r,w.c,new Float32Array(Uint8Array.from(atob(w.d),c=>c.charCodeAt(0)).buffer)));
+</script>
+<script>
+let data={qa:[],notes:[],tasks:[],seen:[],facts:[],history:[]},net=null,feed=[];
+const STOP=new Set("a an the is are was were be of to in on for and or what who how why when does do did me my i you about tell explain".split(" "));
+const words=s=>(s.toLowerCase().match(/[\p{L}\p{M}\p{N}]+/gu)||[]).filter(w=>!STOP.has(w)).map(w=>w.length>4?w.replace(/(ing|es|s)$/,""):w);
+function near(a,b){if(a===b)return true;if(a.length<4||Math.abs(a.length-b.length)>1)return false;
+  let i=0;while(a[i]===b[i])i++;
+  return a.slice(i+1)===b.slice(i+1)||a.slice(i)===b.slice(i+1)||a.slice(i+1)===b.slice(i)||(a[i]===b[i+1]&&a[i+1]===b[i]&&a.slice(i+2)===b.slice(i+2))}
+function rank(query,docs){const toks=docs.map(d=>words(d.text)),vocab=[...new Set(toks.flat())],avg=toks.reduce((a,t)=>a+t.length,0)/(docs.length||1);
+  const q=[...new Set(words(query))].map(w=>vocab.includes(w)?w:vocab.find(v=>near(w,v))||w);
+  const df=q.map(w=>toks.filter(t=>t.includes(w)).length);
+  return docs.map((d,i)=>{const t=toks[i];let s=0,hit=0;q.forEach((w,k)=>{const f=t.filter(x=>x===w).length;if(f){hit++;s+=Math.log(1+(docs.length-df[k]+.5)/(df[k]+.5))*f*2.2/(f+1.2*(.25+.75*t.length/avg))}});
+    return{...d,score:s,cover:q.length?hit/q.length:0,same:q.length?hit/Math.sqrt(q.length*new Set(t).size||1):0}}).sort((a,b)=>b.score-a.score)}
+function calc(text){const s=text.replace(/\s/g,"").toLowerCase();if(!/\d/.test(s)||!/[+\-*\/^%(]/.test(s)||!/^([\d.+\-*\/^%()]|sqrt|sin|cos|log)+$/.test(s))return null;
+  let i=0;const eat=c=>s.startsWith(c,i)&&(i+=c.length,true);
+  const atom=()=>{if(eat("-"))return-power();for(const f of["sqrt","sin","cos","log"])if(eat(f))return Math[f](atom());
+    if(eat("(")){const v=sum();if(!eat(")"))throw 0;return v}const m=/^\d*\.?\d+/.exec(s.slice(i));if(!m)throw 0;i+=m[0].length;return+m[0]};
+  const power=()=>{let v=atom();if(eat("^"))v=v**power();return v};
+  const product=()=>{let v=power();for(;;){if(eat("*"))v*=power();else if(eat("/"))v/=power();else if(eat("%"))v%=power();else return v}};
+  const sum=()=>{let v=product();for(;;){if(eat("+"))v+=product();else if(eat("-"))v-=product();else return v}};
+  try{const v=sum();return i===s.length&&Number.isFinite(v)?String(+v.toFixed(10)):null}catch(e){return null}}
+const secretLike=t=>/\b(0x)?[0-9a-f]{64}\b/i.test(t)||/\b[5KL][1-9A-HJ-NP-Za-km-z]{50,51}\b/.test(t)||
+  t.split(/[.!?;:]/).some(p=>{const w=p.trim().replace(/\b\d{1,2}[).]?/g," ").split(/[\s,]+/).filter(Boolean);return w.length>=12&&w.every(x=>/^[a-z]{3,8}$/.test(x))&&!w.some(x=>STOP.has(x))});
+function answer(m){const l=m.toLowerCase().trim();
+  if(secretLike(m))return"That looks like a seed phrase or private key, so I did not save it. Never type it into any app or website.";
+  if(l==="help")return"Try:\n- 45*12 or sqrt(81)\n- add task revise DBMS / tasks / done 1\n- remember my exam is on Monday\n- recall exam\n- undo (removes last taught answer)\n- learn <topic>\n- teach: <answer>";
+  if(l.startsWith("add task ")){data.tasks.push(m.trim().slice(9));return"Task added."}
+  if(l==="tasks")return data.tasks.map((t,i)=>(i+1)+". "+t).join("\n")||"No tasks.";
+  const d=l.match(/^done (\d+)$/);if(d){const x=data.tasks[d[1]-1];if(x===undefined)return"No task with that number.";data.tasks.splice(d[1]-1,1);return"Done: "+x}
+  if(l.startsWith("remember ")){data.facts.push(m.trim().slice(9));return"I'll remember that."}
+  if(l.startsWith("recall ")){const r=rank(m.slice(7),data.facts.map(text=>({text}))).filter(x=>x.score>0);return r.slice(0,3).map(x=>x.text).join("\n")||"I have nothing on that."}
+  if(l==="undo"){const x=data.qa.pop();return x?"Forgot: "+x.q:"Nothing to undo."}
+  const c=calc(m);if(c!==null)return c;
+  const q=rank(m,data.qa.map(x=>({text:x.q,a:x.a}))).sort((a,b)=>b.same-a.same)[0];
+  if(q&&q.same>=.6)return q.a;
+  const chunks=data.notes.concat(feed).flatMap(n=>{const title=n.split(". ")[0].slice(0,60),s=n.split(/\n|(?<=[.?!।])\s+/),out=[];for(let i=0;i<s.length;i+=2)out.push({text:title+" "+s.slice(i,i+2).join(" "),show:s.slice(i,i+2).join(" "),title});return out});
+  const n=rank(m,chunks)[0];
+  if(n&&n.cover>=.6)return n.show+"\n(From your note: "+n.title+")";
+  return"I'm stuck. Tell me the next step:\n- learn <topic> (I'll read about it)\n- teach: <the answer>"}
+function trade(p,coin,side,rupees,price){p.cost=p.cost||{};
+  if(!(rupees>0)||!(price>0))return"Enter an amount in rupees.";
+  const units=rupees/price,have=p.coins[coin]||0;
+  if(side==="buy"){if(rupees>p.cash)return"Not enough pretend cash.";if(!have)p.cost[coin]=0;p.cash-=rupees;p.coins[coin]=have+units;if(p.cost[coin]!==undefined)p.cost[coin]+=rupees}
+  else{if(units>have*1.000001)return"You don't hold that much.";const part=Math.min(1,units/have);
+    if(p.cost[coin]!==undefined){p.realised=(p.realised||0)+rupees-p.cost[coin]*part;p.cost[coin]*=1-part}
+    p.cash+=rupees;p.coins[coin]=part>.999999?0:have-units}
+  p.log=(p.log||[]).concat({coin,side,rupees,price,at:Date.now()}).slice(-200);return""}
+function corpus(){return feed.join("\n")+"\n"+data.qa.map(x=>x.q+"\n"+x.a+"\n").join("")+data.notes.join("\n")+"\n"}
+//VAULT
+const enc=new TextEncoder(),b64=u=>btoa(String.fromCharCode(...new Uint8Array(u))),unb=t=>Uint8Array.from(atob(t),c=>c.charCodeAt(0));
+async function key(pass,salt){
+  const base=await crypto.subtle.importKey("raw",enc.encode(pass),"PBKDF2",false,["deriveKey"]);
+  return crypto.subtle.deriveKey({name:"PBKDF2",salt,iterations:600000,hash:"SHA-256"},base,{name:"AES-GCM",length:256},false,["encrypt","decrypt"]);
+}
+async function seal(text,pass){
+  const salt=crypto.getRandomValues(new Uint8Array(16)),iv=crypto.getRandomValues(new Uint8Array(12));
+  const d=await crypto.subtle.encrypt({name:"AES-GCM",iv},await key(pass,salt),enc.encode(text));
+  const out=new Uint8Array(d);let bin="";for(const c of out)bin+=String.fromCharCode(c);
+  return JSON.stringify({salt:b64(salt),iv:b64(iv),data:btoa(bin)});
+}
+async function unseal(blob,pass){
+  const v=JSON.parse(blob);
+  return new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:unb(v.iv)},await key(pass,unb(v.salt)),unb(v.data)));
+}
+//WEB
+const WIKI="https://en.wikipedia.org/w/api.php?format=json&formatversion=2&origin=*&action=query&";
+async function wiki(q){const r=await fetch(WIKI+new URLSearchParams(q));if(!r.ok)throw new Error("Wikipedia error "+r.status);return r.json()}
+async function search(text,limit){return((await wiki({list:"search",srsearch:text,srlimit:limit})).query.search||[]).map(x=>x.title)}
+async function page(title){
+  const j=await wiki({prop:"extracts",exintro:1,explaintext:1,redirects:1,titles:title});
+  return(j.query.pages[0].extract||"").normalize("NFKD").replace(/[^\x20-\x7E\n]/g,"").trim();
+}
+async function crawl(start,count,seen,onPage,keepGoing){
+  let title=(await search(start,1))[0],got=0;
+  const queue=[];
+  while(title&&got<count&&keepGoing()){
+    if(!seen.includes(title)){
+      const text=await page(title);
+      seen.push(title);
+      if(text){onPage(title,text.slice(0,3000));got++}
+    }
+    queue.unshift(...(await search("morelike:"+title,5)).filter(t=>!seen.includes(t)));
+    do{title=queue.shift()}while(title&&seen.includes(title));
+  }
+  return got;
+}
+//UI
+const $=id=>document.getElementById(id);
+function stat(){$("stat").textContent=data.qa.length+" answers, "+(data.notes.length+feed.length)+" notes"}
+async function loadRepo(){
+  const get=async f=>{try{const r=await fetch("knowledge/"+f,{cache:"no-cache"});return r.ok?await r.json():null}catch(e){return null}};
+  const items=await get("data.json"),brain=await get("brain.json");
+  if(items)feed=items.map(i=>i.title+" ["+i.source+"]. "+i.summary);
+  if(brain&&(!net||net.fromRepo))net=brain;
+  stat();
+}
+async function persist(){stat();try{localStorage.setItem("nano",JSON.stringify({data,net}))}catch(e){$("info").textContent="Could not save here. Use Save brain to file."}}
+function say(t,me){const p=document.createElement("p");p.textContent=t;if(me)p.className="me";$("log").append(p);$("log").scrollTop=1e9}
+document.querySelectorAll("nav button").forEach(b=>b.onclick=()=>{
+  document.querySelectorAll("nav button").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  document.querySelectorAll("section").forEach(s=>s.classList.toggle("show",s.id===b.dataset.t));
+});
+let pending="";
+const fix=d=>Object.assign({qa:[],notes:[],tasks:[],seen:[],facts:[],history:[]},d);
+function send(){
+  const m=$("msg").value.trim();if(!m)return;$("msg").value="";
+  if(secretLike(m)){say(answer(m));return}
+  say(m,true);
+  if(/^teach:/i.test(m)){
+    const a=m.slice(6).trim();
+    if(pending&&a){data.qa.push({q:pending,a});pending="";say("Learned. Thank you.")}else say("Ask me the question first, then teach me the answer.");
+  }else if(/^learn /i.test(m)){
+    $("topic").value=m.slice(6).trim();say("I'll read about it. Progress is under Upgrade.");startAuto([$("topic").value]);
+  }else{const r=answer(m);if(r.startsWith("I'm stuck"))pending=m;say(r)}
+  persist();
+}
+$("send").onclick=send;
+$("msg").onkeydown=e=>{if(e.key==="Enter")send()};
+$("addQA").onclick=()=>{const q=$("q").value.trim(),a=$("a").value.trim();if(!q||!a)return;if(secretLike(q+". "+a)){alert("That looks like a seed phrase or private key. Not saved.");return}data.qa.push({q,a});$("q").value=$("a").value="";persist();say("Learned: "+q)};
+$("addNotes").onclick=()=>{const t=$("notes").value.trim();if(!t)return;if(secretLike(t)){alert("That looks like a seed phrase or private key. Not saved.");return}data.notes.push(t);$("notes").value="";persist();say("Notes added.")};
+let worker=null,losses=[];
+const WORK=`onmessage=e=>{const{text,saved,total}=e.data;
+  const merges=saved?saved.merges:learnBPE(text),P=saved?unpack(saved.weights):init(256+merges.length),seq=encode(text,merges),step=trainer(P);let avg=null;
+  for(let i=1;i<=total;i++){const lr=.003*Math.min(1,i/100)*(.55+.45*Math.cos(Math.PI*i/total)),l=step(seq,lr);avg=avg===null?l:avg*.95+l*.05;
+    if(i%25===0||i===total)postMessage({i,avg,net:i%100===0||i===total?{merges,weights:pack(P),steps:(saved?saved.steps:0)+i}:null})}}`;
+function stopTraining(){if(worker){worker.terminate();worker=null}$("go").textContent="Train 2,000 steps";persist()}
+$("go").onclick=()=>{
+  if(worker){stopTraining();return}
+  const text=corpus().slice(-100000);
+  if(text.length<200){$("info").textContent="Teach me at least 200 characters first.";return}
+  worker=new Worker(URL.createObjectURL(new Blob([$("core").textContent+WORK],{type:"text/javascript"})));
+  worker.onmessage=e=>{const{i,avg,net:n}=e.data;if(n)net=n;losses.push(avg);losses=losses.slice(-200);
+    $("bar").value=i/2000;$("info").textContent="Step "+i+" of 2,000, error "+avg.toFixed(2)+" (lower is better)";
+    const max=Math.max(...losses);$("graph").firstElementChild.setAttribute("points",losses.map((l,k)=>(k*100/Math.max(1,losses.length-1))+","+(30-l/max*29)).join(" "));
+    if(i===2000)stopTraining()};
+  worker.onerror=()=>{$("info").textContent="Training failed on this device.";stopTraining()};
+  $("go").textContent="Stop training";$("info").textContent="Preparing...";
+  worker.postMessage({text,saved:net,total:2000});
+};
+let learning=false;
+async function startAuto(topics){
+  if(learning){say("I'm already learning. Stop me under Upgrade first.");return}
+  learning=true;$("auto").textContent="Stop";$("trail").textContent="Searching...";
+  const trail=[];let got=0,problem="";
+  try{
+    for(const t of topics){
+      if(!learning)break;
+      got+=await crawl(t,topics.length>1?2:10,data.seen,(title,text)=>{
+        data.notes.push(title+". "+text);
+        while(data.notes.join("").length>200000)data.notes.shift();
+        trail.push(title);$("trail").textContent="Read: "+trail.join(", ");persist();
+      },()=>learning);
+    }
+    if(!got&&learning)problem="I found nothing new.";
+  }catch(e){problem="I couldn't reach Wikipedia."}
+  if(problem){$("trail").textContent=problem;say("I'm stuck. "+problem+" Type: learn <another topic>")}
+  else if(learning&&got&&!worker)$("go").click();
+  learning=false;$("auto").textContent="Start learning";
+}
+$("auto").onclick=()=>{
+  if(learning){learning=false;return}
+  const t=$("topic").value.trim();
+  if(t)startAuto([t]);else $("trail").textContent="Type a topic first.";
+};
+$("lesson").onclick=()=>{document.querySelector('[data-t="train"]').click();startAuto(["Cryptocurrency","Blockchain","Cryptocurrency wallet","Technical analysis","Financial risk management","Cryptocurrency scams"])};
+let last={};
+async function quote(){
+  const id=$("cid").value.trim().toLowerCase();
+  try{
+    const r=await fetch("https://api.coingecko.com/api/v3/simple/price?"+new URLSearchParams({ids:id,vs_currencies:"inr",include_24hr_change:"true"}));
+    if(!r.ok)throw 0;
+    const c=(await r.json())[id];
+    if(!c){$("quote").textContent="No coin with that name. Try bitcoin or ethereum.";return null}
+    last={id,price:c.inr};
+    $("quote").textContent="Rs "+c.inr.toLocaleString("en-IN")+" ("+(c.inr_24h_change||0).toFixed(2)+"% in 24 hours)";
+    return last;
+  }catch(e){$("quote").textContent="Price unavailable. Wait a minute and try again.";return null}
+}
+$("price").onclick=quote;
+function book(){return data.paper||(data.paper={cash:100000,coins:{}})}
+function showPaper(msg){
+  const p=book();
+  $("paper").textContent=(msg?msg+"\n":"")+"Cash: Rs "+p.cash.toFixed(2)+Object.entries(p.coins).filter(x=>x[1]>0).map(x=>"\n"+x[0]+": "+x[1].toFixed(8)).join("");
+}
+for(const side of["buy","sell"])$(side).onclick=async()=>{
+  const q=await quote();if(!q)return;
+  const err=trade(book(),q.id,side,+$("amt").value,q.price);showPaper(err||"Done.");persist();
+};
+let unlocked=false,stored="";
+try{stored=localStorage.getItem("nanoVault")||""}catch(e){}
+$("vfile").onchange=async e=>{stored=await e.target.files[0].text();unlocked=false;$("secret").value="";say("Vault file opened. Unlock it under Crypto.")};
+$("open").onclick=async()=>{
+  const pw=$("pass").value;
+  if(pw.length<12){alert("Use 12 or more characters.");return}
+  try{$("secret").value=stored?await unseal(stored,pw):"";unlocked=true;$("secret").placeholder="Unlocked. Write here."}
+  catch(e){alert("Wrong passphrase or damaged file.")}
+};
+$("lock").onclick=async()=>{
+  if(!unlocked){alert("Unlock the vault first.");return}
+  if(secretLike($("secret").value)){alert("Remove the seed phrase or private key first.");return}
+  stored=await seal($("secret").value,$("pass").value);
+  try{localStorage.setItem("nanoVault",stored)}catch(e){}
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([stored],{type:"application/json"}));a.download="vault.enc.json";a.click();
+  $("secret").value=$("pass").value="";unlocked=false;$("secret").placeholder="Locked";
+};
+$("write").onclick=()=>{
+  if(!net){$("sample").textContent="Train me first.";return}
+  const p=$("prompt").value;$("sample").textContent=p+generate(unpack(net.weights),net.merges,p||"\n",60);
+};
+$("save").onclick=()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([JSON.stringify({data,net})],{type:"application/json"}));a.download="orincentlab-brain.json";a.click()};
+$("load").onchange=async e=>{
+  try{const s=JSON.parse(await e.target.files[0].text());if(!s.data||!s.data.qa)throw 0;stopTraining();data=fix(s.data);net=s.net&&s.net.merges?s.net:null;showPaper();persist();say("Brain opened.")}
+  catch(x){say("That file is not an OrincentLab brain.")}
+};
+(async()=>{
+  try{const s=JSON.parse(localStorage.getItem("nano"));if(s){data=fix(s.data);net=s.net&&s.net.merges?s.net:null}}catch(e){}
+  stat();showPaper();loadRepo();say("Hi, I'm OrincentLab. I start empty. Teach me, or type help.");
+})();
+
+$("value").onclick=async()=>{
+  const p=book(),ids=Object.keys(p.coins).filter(c=>p.coins[c]>0);
+  let lines=["Booked profit: Rs "+(p.realised||0).toFixed(2)];
+  try{
+    if(ids.length){
+      const r=await fetch("https://api.coingecko.com/api/v3/simple/price?"+new URLSearchParams({ids:ids.join(","),vs_currencies:"inr"}));
+      if(!r.ok)throw 0;const q=await r.json();
+      for(const c of ids){const now=p.coins[c]*q[c].inr,cost=(p.cost||{})[c];lines.push(c+": worth Rs "+now.toFixed(2)+(cost===undefined?"":", gain Rs "+(now-cost).toFixed(2)))}
+    }
+    showPaper(lines.join("\n"));
+  }catch(e){showPaper("Prices unavailable. Try again in a minute.")}
+};
+document.addEventListener("visibilitychange",()=>{if(document.hidden&&unlocked){unlocked=false;$("secret").value=$("pass").value="";$("secret").placeholder="Locked. Unsaved edits were cleared."}});
+</script>
+</body>
+</html>
