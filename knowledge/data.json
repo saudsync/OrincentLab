@@ -1,5 +1,911 @@
 [
 {
+"title": "ScheduleBench: Evaluating LLM-Generated Real-Time Schedulers",
+"summary": "arXiv:2612.47509v1 Announce Type: new Abstract: We introduce ScheduleBench, a benchmark framework that evaluates how well large language models (LLMs) write real-time schedulers. Prior work uses LLMs to optimize scheduling or to verify schedulability proofs, but none checks the schedulability decisi",
+"link": "https://arxiv.org/abs/2612.47509",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Starting Times for Identical Jobs Whose Memory Use Grows Until They End",
+"summary": "arXiv:2605.00528v3 Announce Type: replace-cross Abstract: Some computing jobs keep their memory while they run and may acquire more with every step. One example is a language-model task that uses outside tools and keeps its state until the end. We ask when to start such jobs on a machine whose memor",
+"link": "https://arxiv.org/abs/2605.00528",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Reassigning Input Lanes in a Systolic Array for Short Transformer Projections",
+"summary": "arXiv:2612.47260v1 Announce Type: new Abstract: Short matrix products leave activation lanes idle in an output-stationary systolic array. We redirect four of these lanes to weights and broadcast activations to two synchronized slabs. An $8\\times8$ array thus computes twelve columns per tile through ",
+"link": "https://arxiv.org/abs/2612.47260",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Evaluating attribution models and tools for software energy consumption at virtual machine, container, process, and transaction levels",
+"summary": "arXiv:2612.47358v1 Announce Type: new Abstract: Attributing energy consumption to software systems is challenging as multiple systems are co-located on the same hardware. Isolating a system's energy footprint requires disaggregating consumption from hardware to virtual machines, containers, processe",
+"link": "https://arxiv.org/abs/2612.47358",
+"source": "rss.arxiv.org"
+},
+{
+"title": "The Illusion of Reachability: Control-Flow Fidelity of SPEC CPU Train Workloads (Extended Edition)",
+"summary": "arXiv:2612.47579v1 Announce Type: new Abstract: Short benchmark inputs are widely used as practical substitutes for long reference workloads during profile-guided optimization (PGO), architectural simulation, and pre-silicon validation. However, this practice assumes that short inputs faithfully cap",
+"link": "https://arxiv.org/abs/2612.47579",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Goodhart's Law in Performance Benchmarks: Measuring and Mitigating Software Overoptimization",
+"summary": "arXiv:2612.47603v1 Announce Type: new Abstract: Coding agents have shown growing promise for optimizing the performance of real-world software, motivating recent benchmarks that assess this capability through executable workloads. However, these benchmarks typically provide only one or a few visible",
+"link": "https://arxiv.org/abs/2612.47603",
+"source": "rss.arxiv.org"
+},
+{
+"title": "HPC_Code_Farm: Can High-Performance Code Emerge from a Community of Local LLMs?",
+"summary": "arXiv:2612.48350v1 Announce Type: new Abstract: Can large language models (LLMs) combine their ideas to produce code that runs faster than any of their individual implementations? We built HPC_Code_Farm with four local LLMs (Qwen4, gpt-oss, Nemotron 3 Nano, and Gemma 4) to study this question withou",
+"link": "https://arxiv.org/abs/2612.48350",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Compositional Semantics and Verified Compilation for Finite-Buffer Dynamic Dataflow Hardware",
+"summary": "arXiv:2612.48525v1 Announce Type: new Abstract: Accelerators from dynamically scheduled high-level synthesis (HLS) and dataflow arrays execute control- and memory-intensive code efficiently by firing processing elements (PEs) asynchronously. Compiling C to such hardware uses multi-pass graph rewrite",
+"link": "https://arxiv.org/abs/2612.48525",
+"source": "rss.arxiv.org"
+},
+{
+"title": "SNLIR: Can Repair Dependencies Guide Schedule Search in LLM-Assisted GPU Programming?",
+"summary": "arXiv:2612.48983v1 Announce Type: new Abstract: Changing a GPU schedule can invalidate several kernels at once. A generator that tracks those dependencies knows what it must repair. Can it also use them to decide which schedule to try next? We present SNLIR, a structured natural language intermediat",
+"link": "https://arxiv.org/abs/2612.48983",
+"source": "rss.arxiv.org"
+},
+{
+"title": "A Shared-Memory Programming Model for Distributed Quantum Computing",
+"summary": "arXiv:2612.47306v1 Announce Type: cross Abstract: Distributed quantum computing (DQC) is essential for scaling quantum programs beyond the capacity of a single QPU, and communication between QPUs dominates its cost. Most existing DQC compilers fix placement and communication plans before execution, ",
+"link": "https://arxiv.org/abs/2612.47306",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Model Checking Probabilistic Multiparty Session Types",
+"summary": "arXiv:2611.14795v3 Announce Type: replace Abstract: Distributed systems increasingly rely on randomisation; yet, verification techniques for such systems remain separate from the programming abstractions used to build them. This paper proposes the first probabilistic extension of general multiparty ",
+"link": "https://arxiv.org/abs/2611.14795",
+"source": "rss.arxiv.org"
+},
+{
+"title": "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
+"summary": "arXiv:2612.47340v1 Announce Type: new Abstract: Vision-language-action (VLA) flow policies trained solely on clean white-table demonstrations degrade sharply under unseen textures, coupled lighting, 3D clutter, and shifted support heights. Adapting a chunked flow policy from clean data alone leaves ",
+"link": "https://arxiv.org/abs/2612.47340",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Pain as a Common Interface Between Failure Models and Robot Policies",
+"summary": "arXiv:2612.47391v1 Announce Type: new Abstract: The joints of robots fail in many ways: motors overheat, gears wear, cracks grow. Today a robot is prepared for each of these failures separately. For example, a thermal model predicts how hot a motor gets, and a walking controller is trained to keep t",
+"link": "https://arxiv.org/abs/2612.47391",
+"source": "rss.arxiv.org"
+},
+{
+"title": "One Trajectory, Whole-Body Control",
+"summary": "arXiv:2612.47406v1 Announce Type: new Abstract: AI agents increasingly invoke manipulation skills by specifying end-effector trajectories. How much information must an agent provide to control a humanoid? For the motions studied, one timed XYZ path for a wrist or ankle suffices. The agent gives the ",
+"link": "https://arxiv.org/abs/2612.47406",
+"source": "rss.arxiv.org"
+},
+{
+"title": "When the Ground Gives Way: Closed-Loop Foothold Planning with Predicted Foot Placement and Contact-Guided Recovery",
+"summary": "arXiv:2612.47421v1 Announce Type: new Abstract: A foothold that appears stable may sink or slide only when a legged robot transfers weight onto it. The robot may remain upright yet be unable to take another step. How can it withdraw the affected foot, restore support, and continue toward its origina",
+"link": "https://arxiv.org/abs/2612.47421",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Spatio-Spectral Domain-Adversarial Learning for Cross-Session Semantic EEG Decoding",
+"summary": "arXiv:2612.47640v1 Announce Type: new Abstract: Decoding semantic representation of speech directly from electroencephalogram (EEG) across multi-day sessions remains a critical challenge due to severe signal non-stationarity and session dependent domain shifts. To achieve robust cross session semant",
+"link": "https://arxiv.org/abs/2612.47640",
+"source": "rss.arxiv.org"
+},
+{
+"title": "VocAxis: A Vocoder Axis for Speech Deepfake Detection Using Whitened Representations from Frozen Self-Supervised Encoders",
+"summary": "arXiv:2612.47688v1 Announce Type: new Abstract: Speech deepfake detectors trained on a limited range of spoofing attacks often generalize poorly to unseen corpora, because speaker, content, and channel variations dominate raw self-supervised learning (SSL) representations. To address this problem, t",
+"link": "https://arxiv.org/abs/2612.47688",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Prefix-Conditioned Acoustic Shortlist Reranking for Speculative ASR",
+"summary": "arXiv:2612.48071v1 Announce Type: new Abstract: In prefix-conditioned CTC (CTC-Cond) speculative ASR, right after a target correction, base CTC-Cond's next-round position-1 hit rate drops below 60%, discarding entire blocks. We pair rolling CTC-Cond dynamic top-64 acoustic shortlists with a 3.32M-pa",
+"link": "https://arxiv.org/abs/2612.48071",
+"source": "rss.arxiv.org"
+},
+{
+"title": "EvSpeech: Learning to Reconstruct Speech with an Event Camera",
+"summary": "arXiv:2612.47419v1 Announce Type: cross Abstract: This work introduces the first event-based visual microphone method trained on real-world data. Specifically, an event camera observes defocused laser speckle reflected from a chip bag placed near a loudspeaker, and a network maps the event stream to",
+"link": "https://arxiv.org/abs/2612.47419",
+"source": "rss.arxiv.org"
+},
+{
+"title": "The Icosahedron Experiment: LLM Pair Programming",
+"summary": "arXiv:2612.47195v1 Announce Type: new Abstract: This paper presents a case study of eleven sessions in which a single developer used large language models (LLMs), particularly GPT-3.5 and GPT-4, to assist with structured software development tasks. The study examines model performance in generating,",
+"link": "https://arxiv.org/abs/2612.47195",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Still Vulnerable: Characterizing Recurring WebView Issues in Sensitive Android Domains",
+"summary": "arXiv:2612.47428v1 Announce Type: new Abstract: Hybrid Android apps combine native Android code with web content through WebView and related frameworks. In sensitive domains, this boundary often carries authentication, sensitive data handling, and user-facing workflows, and when it fails, the conseq",
+"link": "https://arxiv.org/abs/2612.47428",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Stability-Aware Architecture-Based Self-Adaptation using Probabilistic Model Checking of Stochastic Games",
+"summary": "arXiv:2612.47459v1 Announce Type: new Abstract: Self-adaptive software architectures are designed to satisfy quality of service (QoS) requirements continuously at runtime whilst maintaining the quality of the adaptation process itself. Achieving both concerns jointly---what we term \\textit{architect",
+"link": "https://arxiv.org/abs/2612.47459",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Structured Practices in Solo Full-Stack Development: An Exploratory Case Study",
+"summary": "arXiv:2612.47475v1 Announce Type: new Abstract: Agile methodologies dominate team-based software development but have received limited attention in solo development contexts, particularly in full-stack projects where a single developer manages both backend and frontend. This exploratory case study i",
+"link": "https://arxiv.org/abs/2612.47475",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?",
+"summary": "arXiv:2612.47484v1 Announce Type: new Abstract: The same coding agent, run five times on the same task, often succeeds in some runs and fails in others. On public leaderboard data with five runs per agent and task (two SWE-rebench sets with 48 configurations and the Terminal-Bench 2.0 leaderboard wi",
+"link": "https://arxiv.org/abs/2612.47484",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Preaching to the Choir: Audience Curation and Controversial Sharing on Digital Platforms",
+"summary": "arXiv:2612.49055v1 Announce Type: new Abstract: Platforms try to curb controversial content by making it socially costly to share, for example through public notes and visible credibility scores. This approach follows the logic of spiral of silence theory, in which people who fear social disapproval",
+"link": "https://arxiv.org/abs/2612.49055",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
+"summary": "arXiv:2612.49124v1 Announce Type: cross Abstract: We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean t",
+"link": "https://arxiv.org/abs/2612.49124",
+"source": "rss.arxiv.org"
+},
+{
+"title": "How the cascade inference problem distorts information diffusion",
+"summary": "arXiv:2410.21554v5 Announce Type: replace Abstract: To analyze the flow of information online, experts often rely on data provided by social media platforms, which typically attribute all resharing actions to an original poster. This obscures the true dynamics of how information spreads online, as u",
+"link": "https://arxiv.org/abs/2410.21554",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Interactively visualizing multilayer networks using MiRA and ggmira",
+"summary": "arXiv:2605.09597v3 Announce Type: replace Abstract: Multilayer networks have become a common framework in ecology for representing systems whose interactions vary across space,time,or interaction type. However,visualization tools have lagged far behind analytical methods,leaving researchers without ",
+"link": "https://arxiv.org/abs/2605.09597",
+"source": "rss.arxiv.org"
+},
+{
+"title": "When can one identify r parameters with r+1 experiments in which the first r are predetermined?",
+"summary": "arXiv:2612.47474v1 Announce Type: new Abstract: Let $\\beta(x,u)$ be a real-analytic response depending on a parameter $x\\in\\mathbb{R}^r$ and an input $u\\in\\mathbb{R}^m$, normalized so that $\\beta(0,\\cdot)\\equiv0$. We proved in earlier work that, for a generic set of $r+1$ inputs, the vanishing of $\\",
+"link": "https://arxiv.org/abs/2612.47474",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Is Control a Solved Problem in Aerial Robotics? A History of Design and Control, from the Quadrotor of 1907 to the Golden Decade of Multirotors, Today and Beyond",
+"summary": "arXiv:2612.47499v1 Announce Type: new Abstract: The quadrotor is often introduced as a child of the twenty-first century. It is older than the helicopter that we all know: it lifted a person in 1907, it was abandoned, and it came back almost a century later as a toy and then as the most common robot",
+"link": "https://arxiv.org/abs/2612.47499",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Existence and Computation of Optimal Packet Action Probability Policies for Multihop Networks",
+"summary": "arXiv:2612.47536v1 Announce Type: new Abstract: We study a packet scheduling problem for multihop wireless networks with unreliable links, where we impose the condition that packets have an environment state and flow-dependent time-till-deadline by which they need to reach their destination before b",
+"link": "https://arxiv.org/abs/2612.47536",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Switched-Inductor Energy Transfer in Asymmetric Cascades of Four-Transistor, Four-Diode Modules",
+"summary": "arXiv:2612.47777v1 Announce Type: new Abstract: Cascaded H-bridge converters stack modules with four transistors and four diodes to achieve a fine quantisation of the output voltage. For equal module voltages, the number of voltage steps grows only linearly with the number of modules. Unequal module",
+"link": "https://arxiv.org/abs/2612.47777",
+"source": "rss.arxiv.org"
+},
+{
+"title": "From Aggregation to Approximate Algebraic Reductions of Finite Markov Chains",
+"summary": "arXiv:2612.48136v1 Announce Type: new Abstract: We extend algebraic model reduction of finite Markov chains from exact to approximate models by establishing its equivalence with aggregation using full-support weighted partitions. Ordinary lumpability ensures that the aggregate process is itself Mark",
+"link": "https://arxiv.org/abs/2612.48136",
+"source": "rss.arxiv.org"
+},
+{
+"title": "What do Temporal Fusion Transformers learn from a New Keynesian economy?",
+"summary": "arXiv:2612.47251v1 Announce Type: new Abstract: We use a New Keynesian model as a controlled environment to study whether a Temporal Fusion Transformer (TFT) can learn economically meaningful relationships from simulated data, and make accurate predictions. We simulate 10,000 artificial economies wi",
+"link": "https://arxiv.org/abs/2612.47251",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Distribution-Free Inference on Willingness-to-Pay in Binary Choice Experiments",
+"summary": "arXiv:2612.47305v1 Announce Type: new Abstract: Choice experiments are widely used in a large number of fields, including a growing subfield of labor economics that measures the valuation of non-pecuniary workplace amenities. In contrast to many other types of randomized experiments, the evaluation ",
+"link": "https://arxiv.org/abs/2612.47305",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Iterated GMM estimation and inference for misspecified nonparametric estimating equations models",
+"summary": "arXiv:2612.48214v1 Announce Type: new Abstract: This paper considers estimation and inference for misspecified overidentified nonparametric estimating models with weakly dependent observations. The paper considers a local linear version of the iterated generalized method of moments (GMM) estimator: ",
+"link": "https://arxiv.org/abs/2612.48214",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Time-Varying Asset Pricing Models with Omitted Factors: Nonparametric Estimation and Testing",
+"summary": "arXiv:2612.48492v1 Announce Type: new Abstract: Standard estimators of risk premia are biased if some priced factors are omitted, and typically treat premia as constant over time. We propose a nonparametric three-pass estimator of time-varying risk premia, robust to omitted factors: local principal ",
+"link": "https://arxiv.org/abs/2612.48492",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Adaptive Hypothesis Testing for Nonparametric Quantile IV Models with Many Endogenous Regressors",
+"summary": "arXiv:2612.48573v1 Announce Type: new Abstract: This paper develops a novel adaptive hypothesis test of equality and inequality restrictions in nonparametric quantile instrumental variables models with partial identification and (possibly) many endogenous regressors. We first establish a new minimax",
+"link": "https://arxiv.org/abs/2612.48573",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Monetary Policy and Informal Labor Markets",
+"summary": "arXiv:2612.47244v1 Announce Type: new Abstract: Emerging market and developing economy labor markets are characterized by two salient yet ignored features: high self-employment in informal employment shares, and large public employment shares in formal employment. How do these features \\textit{joint",
+"link": "https://arxiv.org/abs/2612.47244",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Beyond the Bargain: Status Orientation, Decision Agency, and Consumer Haggling Frequency",
+"summary": "arXiv:2612.47353v1 Announce Type: new Abstract: Consumer haggling involves active participation in price formation but may reflect more than a desire to reduce expenditure. This exploratory secondary analysis of a screened February 2025 U.S. Clickworker survey (N = 338) distinguishes economic attitu",
+"link": "https://arxiv.org/abs/2612.47353",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Luckily Reputation Still Matters and at Most One Seal Does-Certification on a Price Comparison Platform",
+"summary": "arXiv:2612.47440v1 Announce Type: new Abstract: Do quality seals raise demand when buyers see a seller's rating record next to its price? In this paper we study 94 seal awards (changes in certification status) by three common certifiers to 88 e-tailers on the Austrian price comparison platform Geizh",
+"link": "https://arxiv.org/abs/2612.47440",
+"source": "rss.arxiv.org"
+},
+{
+"title": "How Negotiation Rules Shape Carbon Budget Allocations: A Computational Version of Isard's Veto-Incremax Using Boltzmann Fair Division",
+"summary": "arXiv:2612.47687v1 Announce Type: new Abstract: Walter Isard proposed Veto-Incremax as a way to seek agreement in small steps while giving every participant a veto. We develop a computational version of this procedure by specifying who speaks first, how proposals are made and accepted, how a veto ch",
+"link": "https://arxiv.org/abs/2612.47687",
+"source": "rss.arxiv.org"
+},
+{
+"title": "AI: Optimist or Skeptic? The Role of Trust in EU Institutions in Shaping Attitudes Toward AI",
+"summary": "arXiv:2612.48529v1 Announce Type: new Abstract: This paper investigates the determinants of public attitudes toward artificial intelligence (AI) among European citizens, focusing on the role of trust in EU institutions. Drawing on theories of system trust, expert systems, and institution-based trust",
+"link": "https://arxiv.org/abs/2612.48529",
+"source": "rss.arxiv.org"
+},
+{
+"title": "The Power of Small Coalitions in Efficient and Strategyproof Social Choice",
+"summary": "arXiv:2612.47219v1 Announce Type: new Abstract: We prove that, for at least five alternatives, every responsively efficient and Kelly-strategyproof social choice function (SCF) admits a coalition of at most two voters that, by reporting the same preferences, can guarantee the selection of one of its",
+"link": "https://arxiv.org/abs/2612.47219",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Artificial Scarcity",
+"summary": "arXiv:2612.47607v1 Announce Type: new Abstract: A monopolist sells access to a production technology to firms with different productivity levels. Firms purchase other inputs in competitive markets, and thus access to the technology affects input prices. We characterize an optimal selling mechanism: ",
+"link": "https://arxiv.org/abs/2612.47607",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Mutual Best in School Choice: Impossibility Results",
+"summary": "arXiv:2612.47842v1 Announce Type: new Abstract: The leading Pareto efficient and strategy-proof mechanisms for allocating indivisible objects are based on ownership rights and trading, and typically proceed by iteratively assigning agents their first remaining choices. We show that, in priority-base",
+"link": "https://arxiv.org/abs/2612.47842",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Forward induction in bargaining",
+"summary": "arXiv:2612.48183v1 Announce Type: new Abstract: In bargaining, a player may seek to 'signal strength' through aggressive behaviour. Economists have modelled this as a player signalling her exogenous type ('acting crazy'). But is it not more naturally understood as signalling endogenous strategic int",
+"link": "https://arxiv.org/abs/2612.48183",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Stablecoins, Banks, and the Elasticity of Money",
+"summary": "arXiv:2612.48211v1 Announce Type: new Abstract: We study how stablecoins affect the elasticity of money and the role of bank balance sheets and backing assets. In a New Keynesian model, banks can issue deposits by lending, while stablecoin issuers must acquire backing assets. After a loss of bank ca",
+"link": "https://arxiv.org/abs/2612.48211",
+"source": "rss.arxiv.org"
+},
+{
+"title": "SAVSEN: Multi-channel Audio-Visual Speech Enhancement for Spatial Audio with Wearable Arrays",
+"summary": "arXiv:2612.48919v1 Announce Type: new Abstract: Wearable and immersive audio systems increasingly rely on multiple microphones to capture and reproduce realistic acoustic scenes, for natural listening experiences in communication, augmented reality, and virtual reality. In such applications, speech ",
+"link": "https://arxiv.org/abs/2612.48919",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Quantitative Analysis of Proxy Tasks for Anomalous Sound Detection",
+"summary": "arXiv:2601.08480v3 Announce Type: replace Abstract: Anomalous sound detection (ASD) often uses proxy objectives or pre-trained encoders because anomalous target-domain samples are scarce. We examine whether proxy-task metrics rank ASD representations across autoencoders, classification, source separ",
+"link": "https://arxiv.org/abs/2601.08480",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Beyond Saturated Validation: Auditing File Format Shortcuts and External Transfer Gaps in Paediatric Pneumonia Classifiers",
+"summary": "arXiv:2612.47371v1 Announce Type: new Abstract: The Kermany et al. dataset of children's chest X-rays is widely used for pneumonia detection, with high reported accuracies. I tested how reliable such results are. After removing duplicates, 5,824 images were partitioned by patient, and the official t",
+"link": "https://arxiv.org/abs/2612.47371",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Keep the Detail, Leave the Light: RGB-NIR Fusion for Depth at Night and under Overexposure",
+"summary": "arXiv:2612.48091v1 Announce Type: new Abstract: We present LaminaFuse, a training-free method for combining color (RGB) and near-infrared (NIR) images to estimate depth at night, even when a robot's lamp overexposes nearby surfaces. The lamp reveals texture in the dark. Yet in 28% of the cases we te",
+"link": "https://arxiv.org/abs/2612.48091",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Gate-Coded Stochastic Computing: FPGA Neural-Network Accelerators with Runtime-Programmable Logic-Gate Synapses",
+"summary": "arXiv:2612.48584v1 Announce Type: cross Abstract: Stochastic computing (SC) replaces multipliers with logic gates, but SC neural-network accelerators still store every numeric weight and convert it into a bitstream with its own stochastic number generator. We observe that on an FPGA the natural SC o",
+"link": "https://arxiv.org/abs/2612.48584",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
+"summary": "arXiv:2612.49141v1 Announce Type: cross Abstract: Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representa",
+"link": "https://arxiv.org/abs/2612.49141",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Deep Learning-Based Breast Cancer Detection in Mammography: A Multi-Center Validation Study in Thai Population",
+"summary": "arXiv:2506.03177v4 Announce Type: replace Abstract: This study presents a deep learning system for breast cancer detection in mammography, developed using a modified EfficientNetV2-S architecture with enhanced attention mechanisms. The model was trained on mammograms from a major Thai medical center",
+"link": "https://arxiv.org/abs/2506.03177",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Distributed Graph Neural Network for Scalable Beam Configuration in Cell-Free MIMO Networks",
+"summary": "arXiv:2612.47462v1 Announce Type: new Abstract: Cell-free MIMO networks with hybrid beamforming must decide jointly which base stations (BSs) serve each user equipment (UE) and which analog beams carry each stream. A central processor can make this decision with the channels of all BSs. Collecting t",
+"link": "https://arxiv.org/abs/2612.47462",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Mechanism-Driven Input-Side Preprocessing for Cross-View Radar Gait Recognition: A Fifteen-Line Ablation and Reproducibility Study",
+"summary": "arXiv:2612.47538v1 Announce Type: new Abstract: Cross-view recognition is the weakest protocol in millimeter-wave (mmWave) radar gait identification, whose dominant measurable distortion is geometric: the radial micro-Doppler observation makes a change of viewing angle $\\theta$ scale the fore-aft fr",
+"link": "https://arxiv.org/abs/2612.47538",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Robust Gain Control for Repeater-Assisted Massive MIMO With Imperfect CSI and Calibration Errors",
+"summary": "arXiv:2612.47539v1 Announce Type: new Abstract: Reciprocity-based downlink beamforming is imperative for scalable time-division duplex (TDD) massive MIMO deployments; however, the calibrated transceiver coefficients deviate over time, and/or there can be measurement errors in the calibration process",
+"link": "https://arxiv.org/abs/2612.47539",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Large Multimodal Model-Empowered Low-Altitude UAV Communications: Architecture, Enabling Technologies, Applications, and Challenges",
+"summary": "arXiv:2612.47588v1 Announce Type: new Abstract: In sixth-generation (6G) networks, integrating foundation models (FMs) with wireless edge computing opens new avenues for distributed air-ground collaborative inference in low-altitude uncrewed aerial vehicle (UAV) communications. However, few studies ",
+"link": "https://arxiv.org/abs/2612.47588",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Endogenous Agile AFDM for Security in 6G and Beyond: Principles, Applications and Key Technologies",
+"summary": "arXiv:2612.47652v1 Announce Type: new Abstract: Future 6G space-air-ground-sea integrated network (SAGSIN) is expected to support increasingly diverse integrated sensing and communication (ISAC) requirements in highly dynamic and heterogeneous environments. Meanwhile, emerging hybrid threats such as",
+"link": "https://arxiv.org/abs/2612.47652",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Radius and enumeration of modular subset-sum sets near powers of two",
+"summary": "arXiv:2612.47194v1 Announce Type: new Abstract: Let $N=2^n+t$ for fixed integer $t$. We study two questions of Cambie, Gao, Kim and Liu about the subset sums of $n$ elements modulo $N$. For every fixed $A>0$, the smallest possible largest positive element among sets with at least $(1-n^{-A})2^n$ dis",
+"link": "https://arxiv.org/abs/2612.47194",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Symmetric Groups as Cubic Expanders",
+"summary": "arXiv:2612.47259v1 Announce Type: new Abstract: Kassabov proved that the alternating and symmetric groups are expanders with a bounded number of generators. Starting from his generators, we reduce this number to two, one of them an involution. Thus all these groups have non-bipartite cubic Cayley gr",
+"link": "https://arxiv.org/abs/2612.47259",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Two extensions of the Four-Color Theorem",
+"summary": "arXiv:2612.47316v1 Announce Type: new Abstract: We use the Four-Color Theorem to prove the following two extensions. \\begin{enumerate} \\setlength{\\itemsep}{.35em} \\setlength{\\parskip}{0pt} \\item \\emph{Homomorphisms.} For every integer $k\\geq2$, a signed planar graph maps to the signed projective cub",
+"link": "https://arxiv.org/abs/2612.47316",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Queue-number is not bounded by stack-number or by a polynomial in treewidth",
+"summary": "arXiv:2612.47359v1 Announce Type: new Abstract: Stack- and queue-numbers are graph parameters that measure the respective powers of stack and queue data structures. Heath, Leighton and Rosenberg [SIAM J. Discrete Math., 1992] asked whether stack-number is bounded by queue-number, or vice versa. Dujm",
+"link": "https://arxiv.org/abs/2612.47359",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Multipermutohedral Chow Rings",
+"summary": "arXiv:2612.47367v1 Announce Type: new Abstract: The multipermutohedral Chow ring was introduced in a series of papers by Clader, Damiolini, Eur, Huang, Li, and Ramadas to study moduli spaces with cyclic symmetry. It is analogous to the Chow ring of a type $A$ permutohedral variety and generalizes th",
+"link": "https://arxiv.org/abs/2612.47367",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Iterative Outer Approximation Algorithms for Semidefinite Programming via Block Factor-Width-Two Matrices",
+"summary": "arXiv:2612.47404v1 Announce Type: new Abstract: This paper proposes two iterative outer-approximation algorithms for semidefinite programs (SDPs) based on block factor-width-two matrices. The first method uses small positive semidefinite (PSD) blocks and updates the approximation through eigenvector",
+"link": "https://arxiv.org/abs/2612.47404",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Limit laws for Beta-Bernoulli Multi-armed Bandits with Thompson Sampling",
+"summary": "arXiv:2612.47415v1 Announce Type: new Abstract: In this paper we investigate the asymptotic behaviour of the conditional error probability of Thompson sampling in stochastic multi-armed Bernoulli bandits with independent beta priors and a unique optimal arm and establish that the normalized conditio",
+"link": "https://arxiv.org/abs/2612.47415",
+"source": "rss.arxiv.org"
+},
+{
+"title": "On the Finite-Time Analysis of Intrinsic Decentralized Riemannian Optimization",
+"summary": "arXiv:2612.47449v1 Announce Type: new Abstract: We provide a finite-time analysis of the intrinsic decentralized (stochastic) (sub)gradient method for decentralized optimization on Riemannian manifolds. The analysis holds on geodesically convex domains of bounded diameter in manifolds with sectional",
+"link": "https://arxiv.org/abs/2612.47449",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Quadratic reformulation and series expansion of the power flow equations on radial networks",
+"summary": "arXiv:2612.47468v1 Announce Type: new Abstract: The power flow equations are at the core of power grid operation and planning. This set of transcendental equations is typically solved using computationally heavy iterative solvers whose reliability requires conservative operating states. While these ",
+"link": "https://arxiv.org/abs/2612.47468",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Delay-Independent Constant Stepsizes Suffice for Pure Asynchronous SGD",
+"summary": "arXiv:2612.47628v1 Announce Type: new Abstract: The asynchronous stochastic gradient descent (ASGD) algorithm allows workers to compute gradients in parallel without waiting for synchronization, but the resulting gradient delays pose a fundamental challenge to convergence. To address this challenge,",
+"link": "https://arxiv.org/abs/2612.47628",
+"source": "rss.arxiv.org"
+},
+{
+"title": "On the Equivalence of Uniform Curvature and Usefulness in Planar First-Passage Percolation",
+"summary": "arXiv:2612.47192v1 Announce Type: new Abstract: On the square lattice we prove that uniform curvature of the limit shape requires a useful edge law. For laws with a finite exponential moment, Theorem A of the unrefereed draft ``Fluctuations and curvature in planar first-passage percolation'' would g",
+"link": "https://arxiv.org/abs/2612.47192",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Stationary Multihomogeneous Poisson Particle Systems",
+"summary": "arXiv:2612.47448v1 Announce Type: new Abstract: We study particle systems with multihomogeneous trajectory intensities. If a shift-invariant intensity admits one jointly measurable representer, every representer is stochastically continuous. Two-time void probabilities determine a log-Gaussian Poiss",
+"link": "https://arxiv.org/abs/2612.47448",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Collatz survivor histories as a random walk with a wall",
+"summary": "arXiv:2612.47507v1 Announce Type: new Abstract: The multiplicative-survivor ensemble of the Collatz map is, exactly, the law of a random walk with geometric steps killed at the origin. This identification yields a closed theory of the ensemble. Its survival function obeys an exact one-step flow, whi",
+"link": "https://arxiv.org/abs/2612.47507",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Stochastic wave equations with irregular coefficients: well-posedness and Smoluchowski-Kramers approximation with explicit rate",
+"summary": "arXiv:2612.47512v1 Announce Type: new Abstract: We study nonlinear stochastic wave (SWE) and stochastic damped wave equations (SDWE) \\begin{align*} &\\partial^2_{tt}u(t,x)=\\Delta u(t,x)+b(u(t,x))+(I-\\Delta)^{-(d-\\beta)/4}\\xi(t,x);\\\\ &\\mu\\partial^2_{tt}u(t,x)+\\partial_tu(t,x)=\\Delta u(t,x)+b(u(t,x))+(",
+"link": "https://arxiv.org/abs/2612.47512",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Non-homogeneous random processes on trees with polynomial growth",
+"summary": "arXiv:2612.47612v1 Announce Type: new Abstract: We study the asymptotic behaviour of a random walk in an asymptotically symmetric random environment defined on a general tree with polynomial growth. We establish phase transitions between transience/recurrence, null recurrence/positive recurrence and",
+"link": "https://arxiv.org/abs/2612.47612",
+"source": "rss.arxiv.org"
+},
+{
+"title": "The Cut Polytope Inside the Elliptope: The Geometry of Kendall and Pearson Correlation Matrices",
+"summary": "arXiv:2612.47577v1 Announce Type: new Abstract: For $n=2$ variables, every value of Kendall's tau is attainable with a Gaussian copula. We study the restrictions that arise when the $d=n(n-1)/2$ pairwise Kendall correlations of $n$ variables are specified jointly. With unrestricted copulas, the set ",
+"link": "https://arxiv.org/abs/2612.47577",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Adaptive minimax detection of heterogeneous Gaussian blocks",
+"summary": "arXiv:2612.47594v1 Announce Type: new Abstract: How strong must a collection of Gaussian blocks be for a test to detect it without knowing the number, shapes or strengths of the blocks? For fixed-order arrays and uniform hypergraphs with known unit noise variance, we give a single test and a rate eq",
+"link": "https://arxiv.org/abs/2612.47594",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Minimum description length model selection for stochastic processes in practice: exact algorithms, compression, and benchmarks",
+"summary": "arXiv:2612.47989v1 Announce Type: new Abstract: The companion paper (arXiv:2612.45173) establishes a single oracle inequality for two-stage minimum description length (MDL) estimators built from one trajectory of a stochastic process, under one assumption: a Kraft condition at level one half, specia",
+"link": "https://arxiv.org/abs/2612.47989",
+"source": "rss.arxiv.org"
+},
+{
+"title": "A high-frequency-based Gaussianity test for a class of L\\'evy driven mixed moving average processes",
+"summary": "arXiv:2612.48478v1 Announce Type: new Abstract: This paper develops tests for Gaussianity in a class of L\\'evy-driven mixed moving average processes under in-fill and long-span sampling schemes. Our main examples are standard and periodic trawl processes. The tests are based on ratios of power varia",
+"link": "https://arxiv.org/abs/2612.48478",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Difference-based estimation and inference for the long-run variance function",
+"summary": "arXiv:2612.48510v1 Announce Type: new Abstract: The long-run variance function plays a central role in inference for locally stationary time series with an unknown trend. We propose a class of difference-based locally smoothed estimators. The proposed estimator is consistent under a broad class of n",
+"link": "https://arxiv.org/abs/2612.48510",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Interest-rate sensitivities of extrapolated discount curves",
+"summary": "arXiv:2612.47514v1 Announce Type: new Abstract: Insurers and pension funds face future cash flows arising far beyond the maturities at which fixed-income instruments are liquidly traded. To value these cash flows, the discount curve must be extrapolated. We characterise an extrapolation method as a ",
+"link": "https://arxiv.org/abs/2612.47514",
+"source": "rss.arxiv.org"
+},
+{
+"title": "What the Trading Desk Knows: Knowledge and Practice Gaps in LLM Option Valuation",
+"summary": "arXiv:2612.47398v1 Announce Type: cross Abstract: Adding a reference document to the prompt is a common way to fix a language model's errors on technical calculations. We ask what such a document must contain to help. We separate two causes of error: a knowledge gap, where the model does not know th",
+"link": "https://arxiv.org/abs/2612.47398",
+"source": "rss.arxiv.org"
+},
+{
+"title": "The Euler Scheme for Fractional Stochastic Delay Differential Equations with Additive Noise",
+"summary": "arXiv:2402.08513v3 Announce Type: replace-cross Abstract: In this paper we consider the Euler-Maruyama scheme for a class of stochastic delay differential equations driven by a fractional Brownian motion with index $H\\in(0,1)$. We establish the consistency of the scheme and study the rate of converg",
+"link": "https://arxiv.org/abs/2402.08513",
+"source": "rss.arxiv.org"
+},
+{
+"title": "A new architecture of high-order deep neural networks that learn martingales",
+"summary": "arXiv:2505.03789v3 Announce Type: replace-cross Abstract: A new deep-learning neural network architecture based on high-order weak approximation algorithms for stochastic differential equations (SDEs) is proposed. The architecture enables the efficient learning of martingales by deep learning models",
+"link": "https://arxiv.org/abs/2505.03789",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Yau's Affine-Normal Descent for Large-Scale Higher-Moment Portfolio Optimization",
+"summary": "arXiv:2604.25378v2 Announce Type: replace-cross Abstract: Mean-variance-skewness-kurtosis portfolio optimization can capture asymmetry and tail risk, but sample-moment formulations become computationally impractical when the asset universe is large: they produce dense nonconvex quartic objectives wi",
+"link": "https://arxiv.org/abs/2604.25378",
+"source": "rss.arxiv.org"
+},
+{
+"title": "When Labels Are Scarce: Synthetic Supervision for Financial Text Analysis",
+"summary": "arXiv:2612.48738v1 Announce Type: new Abstract: We examine whether synthetic training data can help researchers construct economically informative measures from financial text when human-labelled data are scarce, costly to obtain, or proprietary. We develop a generate-tag-consensus procedure that us",
+"link": "https://arxiv.org/abs/2612.48738",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Swing options under waiting constraints",
+"summary": "arXiv:2612.48194v1 Announce Type: new Abstract: This paper concerns the theoretical and numerical investigation of swing options with waiting time constraints that depend on exercise decisions. We first establish the existence of an optimal exercise strategy under a Markovian jump-diffusion state pr",
+"link": "https://arxiv.org/abs/2612.48194",
+"source": "rss.arxiv.org"
+},
+{
+"title": "(Convex) order restored: Gatheral's conjecture in uncorrelated models",
+"summary": "arXiv:2612.07824v4 Announce Type: replace Abstract: We consider Gatheral's conjecture for uncorrelated stochastic volatility models, in which the variance process is independent of the Brownian motion driving the underlying asset. It is well known that in these models implied volatility is U-shaped ",
+"link": "https://arxiv.org/abs/2612.07824",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Optimal Minting and Redemption of the Ethena Yield-Bearing Stablecoin",
+"summary": "arXiv:2612.11941v2 Announce Type: replace Abstract: We extend the stochastic control framework of arXiv:2605.11263 for the Ethena delta-neutral yield-generating strategy along two directions. First, we introduce a \\textit{crowding effect}: as the protocol's position size $N_t^\\gamma$ grows, its own ",
+"link": "https://arxiv.org/abs/2612.11941",
+"source": "rss.arxiv.org"
+},
+{
+"title": "A Hilbert space perspective on the virtue of complexity in return prediction",
+"summary": "arXiv:2612.47386v1 Announce Type: new Abstract: Recently, complex models have been applied successfully to return prediction and the construction of trading strategies, with the Sharpe ratio increasing with model complexity. Kelly, Malamud and Zhou (2024) analyse this \\emph{virtue of complexity} thr",
+"link": "https://arxiv.org/abs/2612.47386",
+"source": "rss.arxiv.org"
+},
+{
+"title": "The Price of Protection Against Adverse Residual Correlations",
+"summary": "arXiv:2612.47527v1 Announce Type: new Abstract: Our study concerns a manager who has been asked to protect a minimum-variance portfolio against correlations that prove worse than estimated. Protection means a reduction in worst-case variance, where the worst case keeps each asset's variance and its ",
+"link": "https://arxiv.org/abs/2612.47527",
+"source": "rss.arxiv.org"
+},
+{
+"title": "The fuzzy core and lifted pricing of defaultable insurance",
+"summary": "arXiv:2612.48160v1 Announce Type: new Abstract: When an insurer may default, each coalition of policyholders requires a premium saving sufficient to insure its share of the shortfall. Artzner, Coculescu, and Delbaen bound the fuzzy core of the resulting cost game. We prove that their lower bound is ",
+"link": "https://arxiv.org/abs/2612.48160",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Tail Weight Beyond Volatility:The Lepto Ratio of U.S. Daily Stock Returns, 1926-2026",
+"summary": "arXiv:2612.48842v1 Announce Type: cross Abstract: Lepto-regression, a regression tree of a variable on itself, splits sample variance into a macro-variance that no tree of a given depth can exceed and a residual lepto-variance. We study the 1-bit lepto ratio, lepto-variance as a share of total varia",
+"link": "https://arxiv.org/abs/2612.48842",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Pareto Efficiency and Bargaining in Insurance Pools",
+"summary": "arXiv:2606.30779v2 Announce Type: replace-cross Abstract: An insurance premium divides the gains from coverage and can also determine each party's entitlements at renewal. With nonnegative premiums, a buyer who loses free coverage may be impossible to compensate even when total surplus rises. For co",
+"link": "https://arxiv.org/abs/2606.30779",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Evaluation of post hoc explanations: fusing fidelity, concentration and robustness",
+"summary": "arXiv:2612.46405v2 Announce Type: replace-cross Abstract: Post hoc explanation methods are usually compared on a single criterion that needs no ground truth, yet the method that looks best on one criterion is often not the best on another. We propose a multi-criteria evaluation that measures fidelit",
+"link": "https://arxiv.org/abs/2612.46405",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Gaussian Process Covariances for the Prediction Error of Boosted Trees",
+"summary": "arXiv:2612.48777v1 Announce Type: cross Abstract: Gradient-boosted trees do not report how far a prediction may be from the regression function or how errors at different inputs are related. We model the error of a fitted boosted model as a Gaussian process whose mean is the boosted prediction, whos",
+"link": "https://arxiv.org/abs/2612.48777",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Extended State-dependent Hawkes Process for Limit Order Books: Mathematical Foundation and the Reproduction of Volatility Signature Plots",
+"summary": "arXiv:2604.23961v4 Announce Type: replace-cross Abstract: This paper proposes an Extended State-Dependent Hawkes Process (ExsdHawkes) to model the intricate dynamics of Limit Order Books (LOBs). Our theoretical contribution lies in relaxing traditional constraints by allowing for state disappearance",
+"link": "https://arxiv.org/abs/2604.23961",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Effects of map coverage on changes in modelled Plasmodium falciparum incidence in the Philippines",
+"summary": "arXiv:2612.47322v1 Announce Type: new Abstract: In the August 2026 release of the Malaria Atlas Project, mean modelled Plasmodium falciparum incidence in the Philippines increased by 66.5% from 2000 to 2024 across the areas mapped in each year. In locations mapped in both years, mean incidence decre",
+"link": "https://arxiv.org/abs/2612.47322",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Alpha-mixture regression as a generalization of the mixture cure model with a residual hazard",
+"summary": "arXiv:2612.49011v1 Announce Type: new Abstract: Mixture cure models explain a survival curve that becomes flat by a latent group of cured patients whose hazard is zero. For recurrence of estrogen receptor (ER) positive breast cancer this assumption is hard to defend, because relapses continue 10 to ",
+"link": "https://arxiv.org/abs/2612.49011",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Probabilistic Analysis and Dynamic Prediction of the $H$-Index for an Idealized Stochastic Model",
+"summary": "arXiv:2612.49056v1 Announce Type: new Abstract: The $H$-index, introduced by Hirsch in \\cite{Hirsch2005} and based on a researcher's citations data, is arguably the most-used single-number summary of the productivity and impact of a researcher. The Web of Science, Scopus, Google Scholar and Semantic",
+"link": "https://arxiv.org/abs/2612.49056",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Which sewer samples can locate a neighbourhood outbreak? Identifiability and design of wastewater sampling plans on a city network",
+"summary": "arXiv:2612.47330v1 Announce Type: cross Abstract: Wastewater samples from a treatment plant cannot say which neighbourhood a rise in shedding comes from. Here the choice of upstream sampling sites, days, and composite type is treated as experimental design. A hydraulic model of 12,756 nodes covers t",
+"link": "https://arxiv.org/abs/2612.47330",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Sample size and power calculations for observational comparative studies: methods and software",
+"summary": "arXiv:2612.47542v1 Announce Type: cross Abstract: Observational studies are increasingly used for comparative effectiveness research, but corresponding methods to determine power and sample size are underutilized. Power calculations can be useful to inform the design of prospective and retrospective",
+"link": "https://arxiv.org/abs/2612.47542",
+"source": "rss.arxiv.org"
+},
+{
+"title": "interrater v2: a Python package for agreement analysis with declared decisions, rater-subset structure and synthetic raters",
+"summary": "arXiv:2612.47546v1 Announce Type: new Abstract: Where no ground truth exists, agreement coefficients show how consistently raters give the same label to the same subjects. Coefficients such as Cohen's and Fleiss' kappa, Gwet's AC1 and Krippendorff's alpha correct for chance agreement in different wa",
+"link": "https://arxiv.org/abs/2612.47546",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Partial Correlation Network Estimation by Semismooth Newton Methods",
+"summary": "arXiv:2612.48481v1 Announce Type: new Abstract: We develop a scalable second-order algorithm for a recently proposed $\\ell_1$-regularized pseudolikelihood-based partial correlation network estimation framework. While the latter method admits statistical guarantees and is inherently scalable compared",
+"link": "https://arxiv.org/abs/2612.48481",
+"source": "rss.arxiv.org"
+},
+{
+"title": "A Unified Semismooth Newton Approach to Multitask and Multivariate Square-Root Lasso Problems",
+"summary": "arXiv:2612.48495v1 Announce Type: new Abstract: We study scalable second-order algorithms for high-dimensional square-root Lasso problems with multiple responses. The resulting estimators preserve the scale-free tuning property of their single-response counterpart, but accurate large-scale computati",
+"link": "https://arxiv.org/abs/2612.48495",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Stochastic differential equations with coupled boundary conditions: solution paths, conditioned laws and their simulation",
+"summary": "arXiv:2612.48303v1 Announce Type: cross Abstract: We study how many solutions a stochastic differential equation has under a boundary condition that couples its initial and terminal values, such as periodicity. We construct the stochastic flow conditioned on the endpoints of one path and deduce a Ri",
+"link": "https://arxiv.org/abs/2612.48303",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Three Bits Are Enough: Training-Free Transform Coding of the Key-Value Cache",
+"summary": "arXiv:2612.49014v1 Announce Type: cross Abstract: The key-value (KV) cache dominates the memory of long-context inference and is increasingly stored and shared across memory tiers. We present FaP, a training-free transform coder for the KV cache. Tokens of different kinds, such as attention sinks, d",
+"link": "https://arxiv.org/abs/2612.49014",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Sharp Bounds and Inference for Treatment Effects in a Population Known Only Through Aggregate Data",
+"summary": "arXiv:2612.47287v1 Announce Type: new Abstract: We consider indirect treatment comparisons that carry an effect from a trial with individual participant data to a population known only through aggregate data. They do not determine the target's joint covariate distribution, so the transported effect ",
+"link": "https://arxiv.org/abs/2612.47287",
+"source": "rss.arxiv.org"
+},
+{
+"title": "The price of anytime-valid coverage given an interim selection",
+"summary": "arXiv:2612.47301v1 Announce Type: new Abstract: Adaptive enrichment trials select subgroups at interim analyses and monitor them. Under strict selection, procedures controlling the false coverage rate can miss a selected effect with probability above the level. For independent subgroups, one-paramet",
+"link": "https://arxiv.org/abs/2612.47301",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Minimum Dispair for Maximum Despair: Minimum Disparity Statistics",
+"summary": "arXiv:2612.47495v1 Announce Type: new Abstract: Statisticians love parametric models for their inferences, but risk being in maximum despair when the models are not correct, often needing to worry specifically about robustness issues; a few outliers may cause havoc to direct likelihood methods. In t",
+"link": "https://arxiv.org/abs/2612.47495",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Testing the Conditional Significance of High-Dimensional Predictors for Random Objects",
+"summary": "arXiv:2612.47555v1 Announce Type: new Abstract: Modern scientific applications increasingly involve complex data taking values in general metric spaces. Testing the conditional significance of Euclidean predictors for such non-Euclidean responses becomes particularly challenging when the predictor d",
+"link": "https://arxiv.org/abs/2612.47555",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Weighted Entropic Optimal Transport: iterative learning algorithm for data quality scoring",
+"summary": "arXiv:2612.47394v1 Announce Type: new Abstract: In this paper, we introduce Weighted Entropic Optimal Transport (WEOT), which learns sample weights on the probability simplex by minimizing the KL-regularized entropic optimal transport objective to deal with the problem of source/target distribution ",
+"link": "https://arxiv.org/abs/2612.47394",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Learning Constrained Transport Maps for Generative Models",
+"summary": "arXiv:2612.47619v1 Announce Type: new Abstract: Pretrained generative models are often deployed under constraints that were absent from their training, such as new obstacles in the workspace of a robot. Retraining the model for each new constraint is costly, and impossible when only its samples are ",
+"link": "https://arxiv.org/abs/2612.47619",
+"source": "rss.arxiv.org"
+},
+{
+"title": "One Slot for Delayed Expert Feedback: Calibrating Requests with Duration Signals",
+"summary": "arXiv:2612.47656v1 Announce Type: new Abstract: A learner predicts every round but can wait for only one loss vector at a time. After each prediction, a service compares the same random cutoff with two quantities: today's delay and a known count of earlier rounds whose delays have not expired, wheth",
+"link": "https://arxiv.org/abs/2612.47656",
+"source": "rss.arxiv.org"
+},
+{
+"title": "When Does Lower Variance Mean Fewer Ranking Reversals in Grouped Cross-Validation?",
+"summary": "arXiv:2612.47677v1 Announce Type: new Abstract: How often does evaluating only some train-test splits reverse the result of an exhaustive comparison of two classifiers? We fix the data and shuffle $n$ participants once for all rounds of grouped cross-validation. Each round tests everyone once in tri",
+"link": "https://arxiv.org/abs/2612.47677",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Certifying the Optimality of a Stopping Policy",
+"summary": "arXiv:2612.47818v1 Announce Type: new Abstract: A language model proposes an answer. Should the system accept it, pay for another model or defer to a person? A stopping policy is a rule for making this choice based on what the system has seen so far. Can we certify that no alternative meeting the sa",
+"link": "https://arxiv.org/abs/2612.47818",
+"source": "rss.arxiv.org"
+},
+{
+"title": "The latest and efficient to treat water is it nanoadsorbents technologies?",
+"summary": "I want to understand this can anyone help me to find the latest technologies to treat water with heavy metals...what is the best and latest??",
+"link": "https://academia.stackexchange.com/questions/229389/the-latest-and-efficient-to-treat-water-is-it-nanoadsorbents-technologies",
+"source": "academia.stackexchange.com"
+},
+{
+"title": "Seeking PhD Application Advice",
+"summary": "I need help with something: Last year, I applied to a DPhil at Oxford and got an offer, but it was unfunded so I couldn’t go. I’m planning to reapply, but I was wondering if anyone could think this out with me: The department I’m applying for requires two writing samples, do I use the same ones as l",
+"link": "https://academia.stackexchange.com/questions/229387/seeking-phd-application-advice",
+"source": "academia.stackexchange.com"
+},
+{
+"title": "Is it possible to pursue pure mathematical research as a lifelong career without obtaining a tenure-track university position?",
+"summary": "I am an undergraduate mathematics student considering a PhD in pure mathematics or theoretical computer science. I want to pursue fundamental research purely out of intellectual curiosity, without needing to justify its practical or industrial relevance. However, given how competitive tenure-track u",
+"link": "https://academia.stackexchange.com/questions/229382/is-it-possible-to-pursue-pure-mathematical-research-as-a-lifelong-career-without",
+"source": "academia.stackexchange.com"
+},
+{
+"title": "The remnants of my old major (an F and electives in that major) remains in the transcript of my new major. Will this affect me poorly in Masters apps?",
+"summary": "I enrolled to the film department of my university in 2024-2025 academic year. In the second term my previously existing mental health issues finally evolved to major depression for a myriad of reasons. That year, I passed to the second year with an F. I elected to take a gap year instead as whilst ",
+"link": "https://academia.stackexchange.com/questions/229380/the-remnants-of-my-old-major-an-f-and-electives-in-that-major-remains-in-the-t",
+"source": "academia.stackexchange.com"
+},
+{
+"title": "Do you find that exposing to lots of unrelated information could be a disservice to you in the long run when working on your research?",
+"summary": "I read some information online suggesting that exposing ourselves to lots of different information could harm our brain. I wonder if any researchers, professors, lecturers or postgraduate students have been trying to block out extra or unrelated information to help with their work? For instance, onl",
+"link": "https://academia.stackexchange.com/questions/229375/do-you-find-that-exposing-to-lots-of-unrelated-information-could-be-a-disservice",
+"source": "academia.stackexchange.com"
+},
+{
+"title": "How should an autonomous drone decide when to trust visual SLAM over GPS?",
+"summary": "I am affiliated with Zenatech , Inc. which works on autonomous drone technology for enterprise and safety use cases. I am asking this to understand how such claims should be evaluated, not to promote a product. Many AI drone companies describe their systems as \"autonomous\" and \"safe\", but those word",
+"link": "https://ai.stackexchange.com/questions/51923/how-should-an-autonomous-drone-decide-when-to-trust-visual-slam-over-gps",
+"source": "ai.stackexchange.com"
+},
+{
+"title": "Is generalizable prompt optimization possible without relying on another LLM?",
+"summary": "I've spent the past few months developing a local prompt optimization engine based on a hybrid architecture combining NLP, symbolic reasoning, and probabilistic inference. I currently have a working prototype integrated into a Chromium extension, with all processing running locally. While I've achie",
+"link": "https://ai.stackexchange.com/questions/51920/is-generalizable-prompt-optimization-possible-without-relying-on-another-llm",
+"source": "ai.stackexchange.com"
+},
+{
+"title": "Can the token count reported by an LLM API reveal which tokenizer (and model family) it uses?",
+"summary": "I want to understand how much can be learned about a language model from the outside, using only normal, documented API access. Many chat-completion APIs return a token count in the response (for example a usage field with prompt_tokens ). Since different model families use different tokenizers, the",
+"link": "https://ai.stackexchange.com/questions/51919/can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-model-fam",
+"source": "ai.stackexchange.com"
+},
+{
+"title": "How can I ensure LLM-generated answers are strictly grounded in RAG source documents?",
+"summary": "Closed. This question is not about programming or software development. It is not currently accepting answers. This question does not appear to be about a specific programming problem, a software algorithm, or software tools primarily used by programmers. You can edit the question so it's on-topic o",
+"link": "https://ai.stackexchange.com/questions/51915/how-can-i-ensure-llm-generated-answers-are-strictly-grounded-in-rag-source-docum",
+"source": "ai.stackexchange.com"
+},
+{
+"title": "Can artificial neural networks (ANNs) perform induction (in the philosophical/epistemological sense of the term)?",
+"summary": "Deep learning / artificial neural networks (ANNs) are simply curve fitting / regression (albeit with billions of parameters). Lane & Dyshel, Natural Language Processing in Action §9.1.2: When all is said and done, the deepest of the deep learning models are nothing more than a clever stacking of wha",
+"link": "https://ai.stackexchange.com/questions/51914/can-artificial-neural-networks-anns-perform-induction-in-the-philosophical-ep",
+"source": "ai.stackexchange.com"
+},
+{
+"title": "What can an Android notification listener app actually capture, and what does it miss?",
+"summary": "I am trying to understand the real limits of Android's notification listener access before relying on it for any kind of record-keeping on a phone I own. If an app is granted notification access, does it receive every notification exactly as displayed, including the full message text in messaging ap",
+"link": "https://android.stackexchange.com/questions/267167/what-can-an-android-notification-listener-app-actually-capture-and-what-does-it",
+"source": "android.stackexchange.com"
+},
+{
+"title": "Why do RCS messages in Google Messages sometimes not appear in SMS backup exports?",
+"summary": "I have been testing Android message backup exports and I keep hitting an inconsistency I want to understand properly. Plain SMS and MMS conversations show up in the export as expected. Some RCS conversations that are clearly visible in Google Messages either do not appear at all, or appear with only",
+"link": "https://android.stackexchange.com/questions/267163/why-do-rcs-messages-in-google-messages-sometimes-not-appear-in-sms-backup-export",
+"source": "android.stackexchange.com"
+},
+{
+"title": "Why do scheduled SMS backup exports miss messages, and is there a way to back up texts in real time instead?",
+"summary": "I've been comparing Android SMS backup options and I keep hitting the same gap. Scheduled export tools (the ones that write an XML/CSV file every few hours or once a day) only capture whatever is on the phone at export time. A message that arrives and is deleted before the next scheduled export neve",
+"link": "https://android.stackexchange.com/questions/267159/why-do-scheduled-sms-backup-exports-miss-messages-and-is-there-a-way-to-back-up",
+"source": "android.stackexchange.com"
+},
+{
+"title": "Wi-Fi not responding and causing entire OS to lag",
+"summary": "Device: LG G8X Model: LM-G850EMW Android: 12 Software Version: V40b-IND-XX Kernel Version: 4.14.190 Latest Patch: 1 Dec 2022 Build No.: SKQ1.211103.001 Issue: Suddenly Wi-Fi stopped working and afterwards turning on Wi-Fi and trying to access any Wi-Fi related settings (Wi-Fi and Wi-Fi Hotspot etc.)",
+"link": "https://android.stackexchange.com/questions/267154/wi-fi-not-responding-and-causing-entire-os-to-lag",
+"source": "android.stackexchange.com"
+},
+{
+"title": "Starting the parkrun app on waydroid (ARM translation libhoudini)",
+"summary": "I would like to run the \"parkrun\" app on Waydroid. ( Parkrun Official on Google Play ) Has anyone succeeded in doing this, or does anyone have suggestions on what might allow this? What I've done: Installed Waydroid using apt on an Ubuntu computer (with an intel cpu). Loaded the minimal LineageOS sy",
+"link": "https://android.stackexchange.com/questions/267151/starting-the-parkrun-app-on-waydroid-arm-translation-libhoudini",
+"source": "android.stackexchange.com"
+},
+{
+"title": "Upgrading to Specific, Older Version of watchOS",
+"summary": "I have an iPhone 16 Pro Max and an Apple Watch Series 9. I avoided updating past iOS 18 but finally did install iOS 26 at the end of November. After the update, I started receiving notifications on my phone that my watch required an update to work properly and I noticed things like the audio playbac",
+"link": "https://apple.stackexchange.com/questions/489699/upgrading-to-specific-older-version-of-watchos",
+"source": "apple.stackexchange.com"
+},
+{
+"title": "Calendar uses wrong “home” location",
+"summary": "I have long tried to change the default address in iCalendar, to no avail. At some point my neighbour’s address became the default “home” address when I a new appointment listing. (We share a backyard fence on my north / his south property line), his address is on the opposite street due north of us",
+"link": "https://apple.stackexchange.com/questions/489694/calendar-uses-wrong-home-location",
+"source": "apple.stackexchange.com"
+},
+{
+"title": "__SAGE_BEGIN_ commands keep reappearing in zsh history after clearing it and restarting",
+"summary": "I’m on a 2024 M4 Mac mini with 16 GB of RAM. I recently updated to macOS Golden Gate 27.3.1, and sometime in the last week I started seeing a batch of commands in my Terminal history that I never typed. I hadn’t seen them before the update, though I don’t know if the two are related. The batch start",
+"link": "https://apple.stackexchange.com/questions/489692/sage-begin-commands-keep-reappearing-in-zsh-history-after-clearing-it-and-res",
+"source": "apple.stackexchange.com"
+},
+{
+"title": "iPad won't let me Reply to emails in Mail. Says emails are invalid. They work fine to receive and on my iPhone and Mac desktop",
+"summary": "I get \"email address not valid\" messages. Emails are received fine. Addresses work on iPhone and Mac Desktop. One email is @rogers.com. Rogers is one of the two largest Internet providers in Canada. The other is for a business domain I own.",
+"link": "https://apple.stackexchange.com/questions/489690/ipad-wont-let-me-reply-to-emails-in-mail-says-emails-are-invalid-they-work-fi",
+"source": "apple.stackexchange.com"
+},
+{
+"title": "Are all these interfaces legit? [duplicate]",
+"summary": "i have a 27 inch mac regular wifi internet, a vpn and nothing else except one or two bluetooth items $ ifconfig lo0: flags=8049 mtu 16384 options=1203 inet 127.0.0.1 netmask 0xff000000 inet6 ::1 prefixlen 128 inet6 fe80::1%lo0 prefixlen 64 scopeid 0x1 nd6 options=201 gif0: flags=8010 mtu 1280 stf0: ",
+"link": "https://apple.stackexchange.com/questions/489684/are-all-these-interfaces-legit",
+"source": "apple.stackexchange.com"
+},
+{
+"title": "I purchased aduino pro mini for a project and now when i am trying to upload it shows error and i have only one day to submit and it's not working [duplicate]",
+"summary": "This is the Error message: Sketch uses 2392 bytes (7%) of program storage space. Maximum is 30720 bytes. Global variables use 151 bytes (7%) of dynamic memory, leaving 1897 bytes for local variables. Maximum is 2048 bytes. Error: programmer is not responding Warning: attempt 1 of 10: not in sync: re",
+"link": "https://arduino.stackexchange.com/questions/102350/i-purchased-aduino-pro-mini-for-a-project-and-now-when-i-am-trying-to-upload-it",
+"source": "arduino.stackexchange.com"
+},
+{
+"title": "MPU6050 and ESP32CAM",
+"summary": "When I connect an MPU sensor to my ESP32-CAM, the Wi-Fi immediately disconnects. The ESP32-CAM works perfectly without the MPU. I've tried different wiring methods, with and without a breadboard, but the problem persists. What could be causing this issue, and how can I fix it?",
+"link": "https://arduino.stackexchange.com/questions/102348/mpu6050-and-esp32cam",
+"source": "arduino.stackexchange.com"
+},
+{
+"title": "I'm looking for an inexpensive, small solenoid that can extend the plunger to multiple lengths; where would I find such a thing?",
+"summary": "Adafruit sells a simple push-pull solenoid I am not sure fits my needs. My project requires several small wheels, with no fewer than three such solenoids mounted upon each one's rim; the solenoids must quickly extend and retract to at least eight different positions. Where would I be able to purchas",
+"link": "https://arduino.stackexchange.com/questions/102346/im-looking-for-an-inexpensive-small-solenoid-that-can-extend-the-plunger-to-mu",
+"source": "arduino.stackexchange.com"
+},
+{
+"title": "How do I stop an LED flickering when I power an Arduino project from a USB port?",
+"summary": "I have a small Arduino project with an LED, and the LED flickers when I power the Arduino from a USB port on my computer. The LED is steady when I use a different power source. Why does this happen, and what can I do to stop the flickering? I would like to understand whether it is a power problem, a",
+"link": "https://arduino.stackexchange.com/questions/102343/how-do-i-stop-an-led-flickering-when-i-power-an-arduino-project-from-a-usb-port",
+"source": "arduino.stackexchange.com"
+},
+{
+"title": "Execution stops after a while on Arduino Nano Every & Arduino Nano ESP32",
+"summary": "One of my Arduino boards would stall after a while, not sending text to the serial communication. It looked as if execution had simply stopped. I have reproduced the bug on both an Arduino Nano Every and an Arduino Nano ESP32, with this code: uint16_t deled = 1000; // ms uint16_t derled = 0; int val",
+"link": "https://arduino.stackexchange.com/questions/102336/execution-stops-after-a-while-on-arduino-nano-every-arduino-nano-esp32",
+"source": "arduino.stackexchange.com"
+},
+{
+"title": "Observer at the core of a collapsing star",
+"summary": "Inspired by this answer https://astronomy.stackexchange.com/a/62720/14434 to the question A Question About the Nature of Black-Hole Singularities I was wondering what we could do with non-static, non-vacuum solutions to the conditions at the core of a collapsing star destined to end up as a black ho",
+"link": "https://astronomy.stackexchange.com/questions/62721/observer-at-the-core-of-a-collapsing-star",
+"source": "astronomy.stackexchange.com"
+},
+{
+"title": "A Question About the Nature of Black-Hole Singularities",
+"summary": "I have been following lectures and documentaries on black holes with great interest. Although I am not an expert in astrophysics or General Relativity, I have a background in engineering and applied mathematics, which encourages me to explore some of the physical and mathematical concepts behind the",
+"link": "https://astronomy.stackexchange.com/questions/62717/a-question-about-the-nature-of-black-hole-singularities",
+"source": "astronomy.stackexchange.com"
+},
+{
+"title": "Planet X and planet Y",
+"summary": "Scientists, I have a few questions about Planet X and Planet Y. Regarding Planet X Does it actually orbit the Sun? I drew 4 positions for the Sun, Planet X and Sedna. About Planet Y Could it have been Triton, now the Neptune’s moon? Or perhaps was it destroyed by the asteroids it attracted? I say th",
+"link": "https://astronomy.stackexchange.com/questions/62712/planet-x-and-planet-y",
+"source": "astronomy.stackexchange.com"
+},
+{
+"title": "Subdwarfs exist due to low metallicity. Is there a category for the reverse with high metallicity?",
+"summary": "Rigil Kentaurus/ Alpha Centauri A is the same spectral type as the Sun, despite being 1.5 solar luminosities in brightness. My understanding is that this is primarily due to higher metallicity, with the extra ~billion years of life also playing a part (although I have also seen people say that spect",
+"link": "https://astronomy.stackexchange.com/questions/62707/subdwarfs-exist-due-to-low-metallicity-is-there-a-category-for-the-reverse-with",
+"source": "astronomy.stackexchange.com"
+},
+{
+"title": "How do I predict the path of a star in a galaxy?",
+"summary": "Things that orbit stars can be predicted via Kepler's laws and Newtonian gravity—such that there exists a nice method for computing the position at a given time. I've also heard that stars bob up and down through a galaxy as they orbit, so how do I predict that motion throughout a galaxy? (Assuming ",
+"link": "https://astronomy.stackexchange.com/questions/62705/how-do-i-predict-the-path-of-a-star-in-a-galaxy",
+"source": "astronomy.stackexchange.com"
+},
+{
+"title": "Looking for recent fighter aircraft aerodynamic and mass data",
+"summary": "For my project, I need aerodynamic and mass data for a fighter aircraft, published within the last 10 years. I am going to work on climb simulation. Could anyone point me to an available source? Thanks.",
+"link": "https://aviation.stackexchange.com/questions/117774/looking-for-recent-fighter-aircraft-aerodynamic-and-mass-data",
+"source": "aviation.stackexchange.com"
+},
+{
+"title": "What does the \"continue circling\" in a steady red signal for NORDO aircraft actually mean?",
+"summary": "As the question states, I am wondering what you're actually supposed to do when receiving this signal. We learn the \"continue circling\" phrase by heart, but is there an actual consensus on what that entails? Are you circling at circuit/pattern altitude? Are you going 500ft above circuit/pattern alti",
+"link": "https://aviation.stackexchange.com/questions/117769/what-does-the-continue-circling-in-a-steady-red-signal-for-nordo-aircraft-actu",
+"source": "aviation.stackexchange.com"
+},
+{
+"title": "Symbology on 747-400 hydraulic display",
+"summary": "I have been looking at various pictures of the hydraulic synoptic display on the 747-400 and -8, and I am seeing some symbology at the top of the display in these pictures that appears to appear in different situations, but I can't tell what those situations might be. Note the symbology at the top o",
+"link": "https://aviation.stackexchange.com/questions/117765/symbology-on-747-400-hydraulic-display",
+"source": "aviation.stackexchange.com"
+},
+{
+"title": "What happens to an F-16's hydraulic systems if a wing is damaged?",
+"summary": "Is it in public domain what happens to an F-16 as it loses its wing, i.e. parts of the wing? Does it have valves (flow fuses?) that shut off hydraulic fluid loss, like the F-15? Where are these valves located? How much of its wing can disappear before hydraulic fluid loss is not possible to stop? Do",
+"link": "https://aviation.stackexchange.com/questions/117762/what-happens-to-an-f-16s-hydraulic-systems-if-a-wing-is-damaged",
+"source": "aviation.stackexchange.com"
+},
+{
+"title": "Calculating the center of gravity of a paper airplane",
+"summary": "I'm working on a science fair experiment to test how the center of gravity (CG) affects the pitch, stability, duration, and distance of a paper airplane. The flights will be recorded and analyzed using the OSP Tracker. I want to know how I could apply the CG formula to a paper airplane to first calc",
+"link": "https://aviation.stackexchange.com/questions/117759/calculating-the-center-of-gravity-of-a-paper-airplane",
+"source": "aviation.stackexchange.com"
+},
+{
 "title": "Trump signs legislation to ban Chinese cars from US market",
 "summary": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
 "link": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
