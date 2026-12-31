@@ -1,6 +1,8 @@
 {
- "next": 120,
+ "next": 160,
  "sources": 194,
- "new": 200,
- "failed": []
+ "new": 195,
+ "failed": [
+  "https://windowsphone.stackexchange.com/feeds: mismatched tag: line 56, column 2"
+ ]
 }
