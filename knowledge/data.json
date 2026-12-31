@@ -1,5 +1,911 @@
 [
 {
+"title": "How many service desks do you need? Erlang C in 25 lines of PHP",
+"summary": "A clinic gets 24 visitors in its busiest hour. Each one takes 6 minutes at the desk. How many desks should be open? The simple answer is 24 * 6 / 60 = 2.4 , so three. Three desks can serve 30 visitors an hour and only 24 arrive, so nobody should wait. In practice people do wait, about six and a half",
+"link": "https://dev.to/rse/how-many-service-desks-do-you-need-erlang-c-in-25-lines-of-php-c4f",
+"source": "dev.to"
+},
+{
+"title": "Why Your Soil Volume Calculator Fails After One Rain",
+"summary": "To calculate the volume of air in soil, subtract the solid mineral volume and the volumetric water content from the total bulk soil volume: V_air = V_total * (1 - (bulkDensity / particleDensity) - volumetricWater) . In a typical garden loam with a bulk density of 1.30 g/cm³ , a particle density of 2",
+"link": "https://dev.to/maeveoconnor/why-your-soil-volume-calculator-fails-after-one-rain-2m7j",
+"source": "dev.to"
+},
+{
+"title": "Pattern Scale Calculator: Linear vs Piecewise SVG Math",
+"summary": "To convert a 10 point CGPA to a 4 point GPA, multiply your 10-point score by 0.4 (using (cgpa / 10) * 4 ) for a direct proportional scale, or apply a piecewise threshold table when your institution maps grades non-linearly. For example, an 8.5 CGPA converts to 3.40 on a strict linear 4.0 scale, wher",
+"link": "https://dev.to/evelynvance/pattern-scale-calculator-linear-vs-piecewise-svg-math-31oh",
+"source": "dev.to"
+},
+{
+"title": "How I made chart symbols readable: the pipeline behind how to read a cross stitch pattern in StitchGrids",
+"summary": "I'm the developer of StitchGrids, a cross stitch pattern maker that turns a photo or pixel art into a printable DMC chart. The feature I want to unpack is the one that makes a chart actually readable: symbol assignment, stray-stitch cleanup, and the PDF layout that a stitcher can follow row by row. ",
+"link": "https://dev.to/jay_stitchgrids/how-i-made-chart-symbols-readable-the-pipeline-behind-how-to-read-a-cross-stitch-pattern-in-cg3",
+"source": "dev.to"
+},
+{
+"title": "Your screenshot diff is red because it does not align the rows first",
+"summary": "Add a 64-pixel banner to the top of a page and run your visual tests. In my example, a position-by-position diff flags 457 of 704 pixel rows. The banner is 64 of them. The rest is content that did not change. It only moved. Text diffs solved this long ago. If you insert a line at the top of a file, ",
+"link": "https://dev.to/heska22/your-screenshot-diff-is-red-because-it-does-not-align-the-rows-first-36b2",
+"source": "dev.to"
+},
+{
+"title": "I Used AWS Every Week. Cloud Practitioner Still Showed Me What I Was Missing.",
+"summary": "I use S3, EC2, SQS, SNS and Lambda pretty much every week at work. When I studied for Cloud Practitioner in 2025, I kept running into services I had never touched. The usual advice is that a working developer can skip this exam because it is too basic. It is basic. But your job shows you the service",
+"link": "https://dev.to/lbagga/i-used-aws-every-week-cloud-practitioner-still-showed-me-what-i-was-missing-256b",
+"source": "dev.to"
+},
+{
+"title": "Cero Google Sheets — Por qué desterramos las hojas de cálculo y migramos a DynamoDB Serverless en AWS",
+"summary": "En internet te venden la idea de que puedes levantar una empresa millonaria conectando una hoja de Google Sheets con dos flujos de automatización visual. Te dicen: «es gratis, es rápido y no necesitas programar». Y es verdad... hasta que llega el primer usuario real, entran diez pagos concurrentes o",
+"link": "https://dev.to/jariase540/somos-berraquera-parte-4-cero-google-sheets-por-que-desterramos-las-hojas-de-calculo-y-3moi",
+"source": "dev.to"
+},
+{
+"title": "Building a Greenfield Payments & Marketing Lakehouse with dbt, Airflow, Redshift and BigQuery",
+"summary": "How a subscription business went from scattered payment, marketing and app data to one trusted source for revenue and marketing numbers. A subscription business had no real data platform yet. Payments came from several providers , marketing data sat in separate analytics tools , and operational data",
+"link": "https://dev.to/waleed_ali/building-a-greenfield-payments-marketing-lakehouse-with-dbt-airflow-redshift-and-bigquery-39nk",
+"source": "dev.to"
+},
+{
+"title": "Ten Things I Resolve Never to Do Again with Amazon OpenSearch Service",
+"summary": "New year, same search engine, fewer self-inflicted wounds. Most New Year's resolutions promise to start something good, like running or flossing. Mine promise to stop things, because this year I wrote about most of my mistakes right after making them. I ran 440 tiny shards, let the first document of",
+"link": "https://dev.to/jon_handler_9bb3e6b4a2fd0/ten-things-i-resolve-never-to-do-again-with-amazon-opensearch-service-59li",
+"source": "dev.to"
+},
+{
+"title": "Learn AWS Cloud. Build Together. — AWS SBG KLH Website Is Live 🚀",
+"summary": "🚀 Learn AWS Cloud. Build together. Our website is live — awssbgklh.dev 🌐 AWS Student Builder Group at KLH is here: workshops, hackathons, hands-on building, and a community of student builders learning AWS together. 👉 Visit awssbgklh.dev to see what's coming and join us. Learn. Build. Connect. Grow.",
+"link": "https://dev.to/aws_sbg_klh/learn-aws-cloud-build-together-aws-sbg-klh-website-is-live-11hl",
+"source": "dev.to"
+},
+{
+"title": "How two payment webhooks can queue four top-ups",
+"summary": "Send the same payment webhook twice. Count the delivery jobs. There's one. Test passed. Now change just the second event ID. In the experiment below, that one edit takes the queue from one job to two. Give the order two units to deliver and the handler creates four jobs for two top-ups . Both transa",
+"link": "https://dev.to/byitqan/how-two-payment-webhooks-can-queue-four-top-ups-2bkp",
+"source": "dev.to"
+},
+{
+"title": "Unused Transactional Email Template Cleanup Costs for Background Worker References",
+"summary": "The bill for retiring a gaming email template includes delivery attempts, retained message bodies, and engineering time spent explaining or replaying old jobs. Count the unresolved worker references first: that is the work deletion cannot remove. A template with no recent sends can still have a live",
+"link": "https://dev.to/mt41vb6/unused-transactional-email-template-cleanup-costs-for-background-worker-references-j8c",
+"source": "dev.to"
+},
+{
+"title": "Transactional Email Listings: 4 Checks for Marketplace Delivery State Evidence",
+"summary": "A marketplace needs a customer notification history that can explain a delivery decision and keep an invalid recipient out of the next send. Start with a backend-owned evidence ledger. The operating bill includes provider requests, retained evidence, and investigation time. In a deliberately synthet",
+"link": "https://dev.to/ferdinandblake3517/transactional-email-listings-4-checks-for-marketplace-delivery-state-evidence-3okg",
+"source": "dev.to"
+},
+{
+"title": "FastAPI Sync vs Async Endpoints: The Threadpool Mistake That Slows Down Your API",
+"summary": "FastAPI makes it effortless to write async def route handlers, so many developers put async def on every single endpoint—even when calling synchronous libraries like requests , sqlite3 , or blocking SQLAlchemy sessions. In FastAPI, that single keyword choice completely changes how concurrency works.",
+"link": "https://dev.to/tutocore/fastapi-sync-vs-async-endpoints-the-threadpool-mistake-that-slows-down-your-api-37kk",
+"source": "dev.to"
+},
+{
+"title": "Why Your PostgreSQL Query Ignores Your Index (5 Real Reasons)",
+"summary": "You added a B-Tree index to a slow column, ran EXPLAIN ANALYZE , and PostgreSQL still chose a Seq Scan . Before assuming the planner is broken, check these five common causes. 1. Wrapping the indexed column in a function -- Cannot use a standard index on email SELECT * FROM users WHERE LOWER ( email",
+"link": "https://dev.to/tutocore/why-your-postgresql-query-ignores-your-index-5-real-reasons-3ffo",
+"source": "dev.to"
+},
+{
+"title": "Your first 30 days in a SOC: the order that keeps you afloat",
+"summary": "A SOC's first month is not a knowledge test. It is an ordering test. Alerts arrive faster than anyone can read them, and the analyst who lasts is not the one who knows more tools, it is the one who runs the same steps every time. This is the order that works. 1. Know where your alerts come from Befo",
+"link": "https://dev.to/minamagdyrushdy/your-first-30-days-in-a-soc-the-order-that-keeps-you-afloat-mo3",
+"source": "dev.to"
+},
+{
+"title": "أول ٣٠ يوم في شغل SOC: الترتيب اللي بيخليك تثبت",
+"summary": "أول شهر في مركز عمليات أمنية (SOC) مش اختبار معلومات، هو اختبار ترتيب. التنبيهات بتيجي أسرع من قدرتك على قراءتها، واللي بيفرق بين واحد بيثبت وواحد بيتوه مش ذكاؤه، هو إنه بيمشي على خطوات ثابتة كل مرة. ده الترتيب اللي بيمشي عليه اللي بيثبت بسرعة. 1. اعرف تنبيهاتك جاية من فين قبل ما تتعلم تحلل، اعرف ال",
+"link": "https://dev.to/minamagdyrushdy/wl-30-ywm-fy-shgl-soc-ltrtyb-lly-bykhlyk-tthbt-12j5",
+"source": "dev.to"
+},
+{
+"title": "Make the Assistant Ask First",
+"summary": "Syncfusion's new AI SDK pauses for a human before sensitive actions. The SDK is optional. The pause is not. I build and write with an AI agent in my stack; the direction, standards, and final call are mine. On December 30, 2026, Syncfusion announced Essential Studio 2026 Volume 4 . The headline addi",
+"link": "https://dev.to/marcusykim/make-the-assistant-ask-first-1206",
+"source": "dev.to"
+},
+{
+"title": "How to Organize Local AI Prompts and Notes Without Losing Track",
+"summary": "When you start experimenting with local models, automation scripts, and small CLI tools, your prompts and notes get messy fast. A few days later, you remember a great instruction, but you cannot find the exact wording. A simple folder structure solves most of this without heavy software: prompts/ fo",
+"link": "https://dev.to/wayn_john/how-to-organize-local-ai-prompts-and-notes-without-losing-track-1dce",
+"source": "dev.to"
+},
+{
+"title": "I Built SmogSense Lahore: Predicting Tomorrow's AQI Using Machine Learning",
+"summary": "Introduction Air pollution and smog are serious environmental challenges in Lahore, Pakistan. During smog season, air quality can become unhealthy, making it difficult for people to plan their outdoor activities. I wanted to explore how Machine Learning could help estimate the next day's Air Quality",
+"link": "https://dev.to/maisam_iftikhar/i-built-smogsense-lahore-predicting-tomorrows-aqi-using-machine-learning-4m6i",
+"source": "dev.to"
+},
+{
+"title": "Pay-per-call APIs with x402: a practical walkthrough",
+"summary": "x402 lets an API charge for a single call without accounts, keys, or subscriptions. Here's how it works in practice. Call an endpoint with no credentials. It returns HTTP 402 with an accepts array describing the price, network, asset, and pay-to address. Build an EIP-3009 transfer authorization and ",
+"link": "https://dev.to/john_maddison_10357f5bbae/pay-per-call-apis-with-x402-a-practical-walkthrough-513b",
+"source": "dev.to"
+},
+{
+"title": "Wallet Error -32603: \"Insufficient Funds for Gas\" - Even When Your Balance Looks Fine",
+"summary": "You tap send, and the wallet throws Error: -32603 with a message like \"insufficient funds for gas * price + value\" вЂ” while your balance clearly shows more than enough. The error is real, but the explanation it gives you usually isn't. Here is what -32603 actually means and how to fix it. What -326",
+"link": "https://dev.to/ethan_harrison_reid/wallet-error-32603-insufficient-funds-for-gas-even-when-your-balance-looks-fine-1gjo",
+"source": "dev.to"
+},
+{
+"title": "117,150 Polymarket markets settled on a Chainlink price in a month. We compared every price with Chainlink’s signed reports, and all match",
+"summary": "Summary Polymarket’s new contracts settled 117,150 “up or down” markets on Chainlink prices between 30 November and 31 December 2026. We compared every price with the report Chainlink’s nodes signed, and all of them match. Every report was also checked on-chain by Chainlink’s own Verifier contract, ",
+"link": "https://dev.to/criestefani/117150-polymarket-markets-settled-on-a-chainlink-price-in-a-month-we-compared-every-price-with-3apd",
+"source": "dev.to"
+},
+{
+"title": "NOVBIT — Building an Experimental Post-Quantum Blockchain in Rust",
+"summary": "Introduction NOVBIT is an independent blockchain research project exploring the integration of post-quantum cryptography into a Rust-based blockchain architecture. The project combines Proof of Work with hybrid post-quantum signatures, with an emphasis on transparency, reproducibility, and independe",
+"link": "https://dev.to/johndoe-novbit/novbit-building-an-experimental-post-quantum-blockchain-in-rust-3nc6",
+"source": "dev.to"
+},
+{
+"title": "How to check if a MultiversX (EGLD) wallet is safe: Guardian, pending changes and staking providers",
+"summary": "You can run a basic security check on a MultiversX (EGLD) wallet using only its public address, which starts with erd1 , or its .elrond herotag. No wallet connection is needed. Work through these checks in order: whether Guardian is active, whether a Guardian change is pending, what has recently lef",
+"link": "https://dev.to/watchkeeperapp/how-to-check-if-a-multiversx-egld-wallet-is-safe-guardian-pending-changes-and-staking-providers-fa1",
+"source": "dev.to"
+},
+{
+"title": "The four fields a buyer checks first (and a free one-page spec sheet builder)",
+"summary": "A buyer with two quotations open does not read your catalog. He reads for four things, and if all four are on one page he can decide without a phone call. 1. The standard line. The standard, the clause, the grade — IEC 61439-1/-2, form 3b, IP54 . Not \"high quality steel\". 2. Tolerance and finish, as",
+"link": "https://dev.to/weiguang_ds/the-four-fields-a-buyer-checks-first-and-a-free-one-page-spec-sheet-builder-389i",
+"source": "dev.to"
+},
+{
+"title": "How to Decode Missed PSI Written ACS Codes for Your 2026 FAA A&P Oral & Practical Exam",
+"summary": "Passing your FAA Airframe & Powerplant ( A&P ) computer written exams (AMG, AMA, AMP) feels like the finish line — until PSI hands you a printed Airman Knowledge Test Report ( AKTR ) covered in cryptic strings like AM.I.C.K4 , AM.II.F.K2 , or AM.III.H.R1 . Under FAA-S-ACS-1 (Aviation Mechanic Genera",
+"link": "https://dev.to/txuvzhpgwoje/how-to-decode-missed-psi-written-acs-codes-for-your-2026-faa-ap-oral-practical-exam-47on",
+"source": "dev.to"
+},
+{
+"title": "What gets lost while the buyer is talking: keeping answers and next steps in front of you on sales calls",
+"summary": "If you take sales calls, you know this moment. The buyer is mid-sentence, you're still working out how to answer their previous point, and then they ask something you weren't ready for. By the end of the call, a few things have fallen into the gap between listening and thinking. This guide is for AE",
+"link": "https://dev.to/florian13/what-gets-lost-while-the-buyer-is-talking-keeping-answers-and-next-steps-in-front-of-you-on-sales-ki2",
+"source": "dev.to"
+},
+{
+"title": "The Six-Year GPU: Why AI Cloud Balance Sheets Are Built on Optimistic Depreciation",
+"summary": "What 10-K footnotes, Amazon's quiet useful-life reversal, and GPU-backed debt facilities reveal about the real cash economics of AI compute. In January 2025, two of the largest buyers of artificial intelligence hardware on Earth looked at essentially the same silicon—clusters of liquid-cooled and ai",
+"link": "https://dev.to/henrikcolborne/the-six-year-gpu-why-ai-cloud-balance-sheets-are-built-on-optimistic-depreciation-46i3",
+"source": "dev.to"
+},
+{
+"title": "AWS Security Hub Basics: See Your Security Findings in One Place",
+"summary": "Security tools tend to scatter their results. One service tells you about a suspicious login, another about an exposed bucket, another about a vulnerable instance. AWS Security Hub is built to collect those findings in one place. Names, features and pricing for this service have been changing, so ch",
+"link": "https://dev.to/robinsishodia/aws-security-hub-basics-see-your-security-findings-in-one-place-5e48",
+"source": "dev.to"
+},
+{
+"title": "Renting AI Compute in 2027: Hyperscalers vs. Neoclouds, Bare-Metal, and GPU Trading",
+"summary": "A practical breakdown of GPU rental models (Cloud hours, Bare-Metal, On-Premise HaaS) and how regional arbitrage cuts AI infrastructure costs by 25% to 55%. When shipping an AI feature or fine-tuning an open-weight model, the bottleneck is rarely model architecture anymore—it is infrastructure econo",
+"link": "https://dev.to/compute-trading/renting-ai-compute-in-2027-hyperscalers-vs-neoclouds-bare-metal-and-gpu-trading-1ph1",
+"source": "dev.to"
+},
+{
+"title": "My predictions for 2027",
+"summary": "Looking back at the tech industry in 2026, I see that much has happened, way more than I could have anticipated, and although I don't consider myself someone who can predict the future, I do believe things need to be said. This blog post is based solely on my personal opinions, as someone living in ",
+"link": "https://dev.to/aws-builders/my-predictions-for-2027-1app",
+"source": "dev.to"
+},
+{
+"title": "How GPS finds you: four satellites, one clock error, and trilateration",
+"summary": "Your phone knows where it is because four satellites, each carrying an atomic clock, tell it what time it is. That is the whole trick, and the reason it works at all is a piece of arithmetic that is easy to state and hard to believe: measure the travel time of a radio signal, multiply by the speed o",
+"link": "https://dev.to/softjoo/how-gps-finds-you-four-satellites-one-clock-error-and-trilateration-2kgp",
+"source": "dev.to"
+},
+{
+"title": "Hardware Root of Trust: Trusted Platform Module (TPM) Implementation and Verification",
+"summary": "Abstract Platform Configuration Registers (PCRs) are dedicated hardware registers within the Trusted Platform Module (TPM) 2.0 designed to store integrity measurements in a shielded location. These registers do not permit the direct overwriting of data; instead, they utilize a one-way cryptographic ",
+"link": "https://dev.to/sixfivemil/hardware-root-of-trust-trusted-platform-module-tpm-implementation-and-verification-gfm",
+"source": "dev.to"
+},
+{
+"title": "Problem Solving Explained in TypeScript",
+"summary": "Problem solving, for a problem you have never seen, is not about remembering an answer. It is a method you can use on any problem the day you meet it. This last article works one problem all the way through, from a slow answer to a fast one, then gives a map from the words in a problem to the struct",
+"link": "https://dev.to/rodgerslabs/problem-solving-explained-in-typescript-52n6",
+"source": "dev.to"
+},
+{
+"title": "Edge Computing vs Cloud Processing: What Building an IoT Attendance System Taught Me",
+"summary": "When I first started working on an IoT-based attendance system, I was more focused on getting the hardware and software to work together than on the bigger ideas behind the architecture. We wanted to build a system that could recognize multiple faces, record attendance automatically, and allow admin",
+"link": "https://dev.to/sussana7/edge-computing-vs-cloud-processing-what-building-an-iot-attendance-system-taught-me-90d",
+"source": "dev.to"
+},
+{
+"title": "Wumpus World in AI Explained: Rules, Percepts and a Worked Example",
+"summary": "The Wumpus World is a classic artificial intelligence problem set in a 4×4 cave grid. An agent starts at square [1,1], senses only stench, breeze, glitter, bump and scream, and must use logic-based reasoning to find the gold, avoid pits and the wumpus, and climb out alive. The cave rules The cave ha",
+"link": "https://dev.to/ahmed_c6cb6b2c93920ead7d6/wumpus-world-in-ai-explained-rules-percepts-and-a-worked-example-3lio",
+"source": "dev.to"
+},
+{
+"title": "FalaT v1.3.0: como rodei Cohere Transcribe 2.0 Nano 100% offline no Android com zero permissão de internet",
+"summary": "Sempre me incomodou depender de servidores externos só para ditar uma mensagem ou transcrever um áudio longo no celular. Mesmo quando uma política de privacidade parece amigável, políticas mudam. Por isso criei e acabei de lançar o FalaT v1.3.0 ( com.edvan.falat ), um aplicativo Android 100% offline",
+"link": "https://dev.to/edvan_pinheiro/falat-v130-como-rodei-cohere-transcribe-20-nano-100-offline-no-android-com-zero-permissao-de-31j2",
+"source": "dev.to"
+},
+{
+"title": "Translating OpenGL 3.2 for legacy Intel GPUs: what 2,112 internal tests do (and do not) prove",
+"summary": "I'm Mohamed, a developer from Morocco working on GL32Lab , an experimental, GPLv3-licensed OpenGL translation layer for older Windows graphics hardware. The project began on December 24, 2026 with the Intel GMA 4500MHD as the initial target. The engineering problem Older Windows graphics drivers do ",
+"link": "https://dev.to/mohammd_ben/translating-opengl-32-for-legacy-intel-gpus-what-2112-internal-tests-do-and-do-not-prove-3bnd",
+"source": "dev.to"
+},
+{
+"title": "How to Build a C++ CPU Temperature Monitor via WebSerial",
+"summary": "To develop a CPU temperature monitor in C++, read kernel-exposed millidegree integers from /sys/class/thermal/thermal_zone*/temp (or /sys/class/hwmon/hwmon*/temp*_input ) on Linux, divide by 1000.0 to get degrees Celsius, and stream checksummed frames over stdout or a 115200 baud UART link. This avo",
+"link": "https://dev.to/arjunnair/how-to-build-a-c-cpu-temperature-monitor-via-webserial-16bd",
+"source": "dev.to"
+},
+{
+"title": "How do I compile, upload and monitor an Arduino from the command line?",
+"summary": "How do I compile, upload and monitor an Arduino from the command line? Install arduino-cli and three commands do the whole job: arduino-cli compile builds the sketch, arduino-cli upload writes it to the board, and arduino-cli monitor opens the serial port. Each one needs the board name and the port,",
+"link": "https://dev.to/breadboardnotes/how-do-i-compile-upload-and-monitor-an-arduino-from-the-command-line-3ioj",
+"source": "dev.to"
+},
+{
+"title": "2 stages done, 0 sparks claimed: I ship a desktop AI companion, but ifstream stopped me cold",
+"summary": "I am a Class 11 student in Ghaziabad, and after school I build an open-source desktop companion. That work has taught me a lot about shipping software people can actually run. It did not teach me how to open a file in C++. Today that gap stopped being theoretical. I sat down to work on a small C++ t",
+"link": "https://dev.to/krish_verma_77e28d3fd63ca/2-stages-done-0-sparks-claimed-i-ship-a-desktop-ai-companion-but-ifstream-stopped-me-cold-2g43",
+"source": "dev.to"
+},
+{
+"title": "I built a 100% local Chrome extension that exports a page's :root CSS variables to CSS, Tailwind v4 @theme, and JSON",
+"summary": "Every time I want to move a design system into Tailwind — or just save a site's tokens before a refactor — I end up doing the same thing in DevTools: click through elements, copy hex codes one by one, and try to match each #2563eb back to the CSS variable that actually produced it. The \"grab the col",
+"link": "https://dev.to/nuli5/i-built-a-100-local-chrome-extension-that-exports-a-pages-root-css-variables-to-css-tailwind-v4-3fg6",
+"source": "dev.to"
+},
+{
+"title": "Sips, Stories & Horizons - Weaving Coffee Heritage & Classic Literature into a Static Web Project",
+"summary": "Hello everyone! As a creative web storyteller who loves turning culture, places, and timeless heritage into interactive web experiences, I just launched my project \"Sips, Stories & Horizons\" built with semantic HTML and responsive CSS. Instead of just listing coffee recipes, each page connects a cla",
+"link": "https://dev.to/pupe2875svg/sips-stories-horizons-weaving-coffee-heritage-classic-literature-into-a-static-web-project-292a",
+"source": "dev.to"
+},
+{
+"title": "Why Your Japanese UI Falls Back to Chinese SimSun on Windows (and 2 Other Silent Bugs Chat AI Misses)",
+"summary": "Shipping a Japanese /ja/ landing page or Steam build is much faster now that LLMs draft decent first-pass translations. Yet teams still face poor Japanese conversion rates or negative Steam reviews complaining about broken UI and untrustworthy phrasing. When reviewing localized builds from overseas ",
+"link": "https://dev.to/studioxdevbase/why-your-japanese-ui-falls-back-to-chinese-simsun-on-windows-and-2-other-silent-bugs-chat-ai-57i6",
+"source": "dev.to"
+},
+{
+"title": "¿Tu imagen de IA aguanta el recorte de 16:9 a 1:1? Mídelo con Python y Pillow",
+"summary": "En la ilustración horizontal se ven las dos aletas de la mantarraya. Si usas este mismo PNG de 1280 × 720 como portada de una tarjeta cuadrada y centras el recorte, la punta izquierda queda fuera. ¿Cuánto espacio se pierde exactamente? ¿Qué parte de la foto sobrevive? En una tarjeta cuadrada con obj",
+"link": "https://dev.to/ligh/tu-imagen-de-ia-aguanta-el-recorte-de-169-a-11-midelo-con-python-y-pillow-1244",
+"source": "dev.to"
+},
+{
+"title": "Building a Unicode Text Transformer in JavaScript",
+"summary": "Have you ever pasted a social media bio and seen letters that look italic, bold, or script — without any CSS involved? Those aren't fonts. They're Unicode code points from the Mathematical Alphanumeric Symbols block, and your browser just rendered them with whatever system glyph was available. In th",
+"link": "https://dev.to/arsalan00/building-a-unicode-text-transformer-in-javascript-5hhm",
+"source": "dev.to"
+},
+{
+"title": "How to Diff Two PostgreSQL Schemas (v1.sql vs v2.sql) Without Connecting to Production",
+"summary": "When someone asks how to compare two PostgreSQL schemas, the usual answer is either \"point a GUI tool at both databases\" or \"run diff -u old.sql new.sql .\" Both fail in real engineering workflows. Security teams rightly reject handing production credentials to random tools, and plain text diff flood",
+"link": "https://dev.to/naveenparashar/how-to-diff-two-postgresql-schemas-v1sql-vs-v2sql-without-connecting-to-production-43gc",
+"source": "dev.to"
+},
+{
+"title": "My boolean column was lying: when false means \"not applicable\"",
+"summary": "In the 1980s, the UK government named certain house designs as defective, mostly precast concrete systems whose steel can rust from the inside. I turned the official lists into a small dataset. It has 37 rows and five columns. What could go wrong? One of the columns is repair_scheme_1993 : did an ap",
+"link": "https://dev.to/suraj_kumarjha_48d97a177/my-boolean-column-was-lying-when-false-means-not-applicable-2ieb",
+"source": "dev.to"
+},
+{
+"title": "The sync job succeeded every time, and half our prices were frozen",
+"summary": "We mirror prices from two public APIs, Polymarket and Kalshi, into tembop , a small play-money prediction game (coins are free and have no cash value). Every five minutes a cron job fetches the busiest markets from each and writes the new prices. It ran without errors, and about half of our open mir",
+"link": "https://dev.to/tembop/the-sync-job-succeeded-every-time-and-half-our-prices-were-frozen-1foa",
+"source": "dev.to"
+},
+{
+"title": "These 5 SQL queries are wrong. Your database won't tell you.",
+"summary": "A query that crashes? Annoying, but at least it's honest. The real red flag is the query that runs perfectly, hands you a number, and the number is straight up fake. Here are 5 of them, all on one tiny shop. Guess each result before you scroll. No cheating, I will know. The shop CREATE TABLE custome",
+"link": "https://dev.to/mossab_arektout/these-5-sql-queries-are-wrong-your-database-wont-tell-you-3pb6",
+"source": "dev.to"
+},
+{
+"title": "I scraped 23,906 late-2026 posts to see what people actually recommend learning in 2027",
+"summary": "Every December my feed fills up with conflicting \"learn this in 2027\" videos and roadmaps. Instead of picking one creator to trust, I spent a few days scraping 23,906 public posts across 16 platforms (YouTube, GitHub roadmaps, Substack, Dev.to, Hacker News, Hugging Face, arXiv, Stack Exchange, Blues",
+"link": "https://dev.to/muhammed_derric/i-scraped-23906-late-2026-posts-to-see-what-people-actually-recommend-learning-in-2027-5hei",
+"source": "dev.to"
+},
+{
+"title": "What 657 AI Bias Ratings From 21 News Outlets Showed Us",
+"summary": "We run an AI Political Bias Meter that rates every article in a story, outlet by outlet, on a seven-step scale from Far left to Far right. After the first two weeks (December 11 to 23, 2026) we had 657 article ratings from 21 outlets. Here is what the data showed, and a few things we learned buildin",
+"link": "https://dev.to/middlegroundai/what-657-ai-bias-ratings-from-21-news-outlets-showed-us-4imp",
+"source": "dev.to"
+},
+{
+"title": "How many points is an NFL quarterback worth? The quick answer is wrong by half",
+"summary": "When a team loses its quarterback, the betting line moves. By how much? The quick answer from the data is 4.6 points . The quick answer is wrong by half, and finding out why is a nice exercise in not fooling yourself. You need Python, pandas and one free file. The code on this page produces every re",
+"link": "https://dev.to/minmaxxxer/how-many-points-is-an-nfl-quarterback-worth-the-quick-answer-is-wrong-by-half-30h6",
+"source": "dev.to"
+},
+{
+"title": "A CI check that fails the build when your spec sheet isn't sendable",
+"summary": "Every quotation, datasheet and proposal I see has the same four things missing, and the missing part is never the technical content — it's the part a buyer compares on. A buyer with two quotations open reads for four fields. If all four are on one page, he decides. If any of them lives in a second d",
+"link": "https://dev.to/weiguang_ds/a-ci-check-that-fails-the-build-when-your-spec-sheet-isnt-sendable-2imk",
+"source": "dev.to"
+},
+{
+"title": "Your client's invoices hit spam because SPF broke at 12/10 lookups",
+"summary": "Most agencies find out a client's DNS is broken when the client calls asking why quotes stopped landing in inboxes. I built three tiny, read-only tools (free tiers on all 3) to catch that automatically: Domain Security & Email Posture: 0 to 100 score, recursive SPF count ( x/10 ), DMARC, TLS, header",
+"link": "https://dev.to/andrebuzz61/your-clients-invoices-hit-spam-because-spf-broke-at-1210-lookups-gmc",
+"source": "dev.to"
+},
+{
+"title": "Your Statement of Applicability is a decision log, not a checklist",
+"summary": "The first time an engineer is handed a Statement of Applicability, it looks like a spreadsheet with ninety-three rows and a column for ticks. That reading is why so many of them take three weeks and still get sent back. The document is not an inventory of what you have. It is a written record of wha",
+"link": "https://dev.to/irmcon/your-statement-of-applicability-is-a-decision-log-not-a-checklist-1gf",
+"source": "dev.to"
+},
+{
+"title": "How to Back Up a Windows VPS Automatically (Daily, Off-Server, Tested)",
+"summary": "Your Windows VPS holds the things your business can't lose: Tally company data, a SQL Server database, your website files, shared documents. Hardware failures are rare on a good server. Most data loss comes from people and software instead: a file deleted by mistake, a bad update, a broken app upgra",
+"link": "https://dev.to/volyte/how-to-back-up-a-windows-vps-automatically-daily-off-server-tested-169g",
+"source": "dev.to"
+},
+{
+"title": "Letting Hermes Agent maintain my dev.to posts",
+"summary": "Letting Hermes Agent maintain my dev.to posts I added a dev.to maintenance skill to Hermes Agent, which runs in Docker on my VPS. As of January 1, 2027, only fetching the article list is confirmed. Policy Reading is free. Updates and new posts need my approval. New posts stay as drafts ( published: ",
+"link": "https://dev.to/metis_atelier_studio/letting-hermes-agent-maintain-my-devto-posts-37lg",
+"source": "dev.to"
+},
+{
+"title": "I built a native Rust alternative to Docker Desktop for Windows (<100 MB RAM) — and it just got listed on Open Source Alternatives",
+"summary": "Like most developers working on Windows, I got tired of Docker Desktop eating over 1 GB of RAM just sitting idle and taking forever to boot up. I didn't want a heavy Chromium/Electron wrapper—I just wanted a fast, native desktop GUI to inspect containers, tail logs, and run docker exec without killi",
+"link": "https://dev.to/himanshu_gupta_99/i-built-a-native-rust-alternative-to-docker-desktop-for-windows-100-mb-ram-and-it-just-got-il5",
+"source": "dev.to"
+},
+{
+"title": "My server was busy with nobody on it. The cause was my own loop",
+"summary": "My server streams live browsers to people. With three it was smooth and with four it was not. I was ready to rent a bigger machine. Before paying, I wanted to know who was using the one I had. The top of the list I expected Chrome or the video encoder. Here is one session, profiled while four were r",
+"link": "https://dev.to/manav_saliya/my-server-was-busy-with-nobody-on-it-the-cause-was-my-own-loop-5ge7",
+"source": "dev.to"
+},
+{
+"title": "Six docker-compose.yml defaults to fix before you deploy to a VPS",
+"summary": "Disclosure: this article was written with the help of AI. This Compose file runs fine on a laptop: yaml services : app : build : . ports : - \"8080:3000\" depends_on : - db db : image : postgres:latest environment : POSTGRES_PASSWORD : secret Copy it to a VPS and it has six problems. None of them prod",
+"link": "https://dev.to/zabin_aldawsari/six-docker-composeyml-defaults-to-fix-before-you-deploy-to-a-vps-4kkj",
+"source": "dev.to"
+},
+{
+"title": "If your app needs 12 containers to run locally, it's broken",
+"summary": "You change one line in the login page, and then you start a queue, a search engine, two databases and a service nobody on your team owns, just to see if the button moved. If that sounds like a normal morning, I think your local setup is telling you something about your architecture. Most of us think",
+"link": "https://dev.to/adioof/if-your-app-needs-12-containers-to-run-locally-its-broken-1el9",
+"source": "dev.to"
+},
+{
+"title": "Клиентская часть и интерфейс - The Hub 3.2.0",
+"summary": "The Hub 3.2.0 — Evolution · Часть 4 Frontend Engineering · Ноябрь — Декабрь 2026 Клиентская часть The Hub 3.2.0 получила масштабный этап развития, затронувший архитектуру запуска, авторизацию, навигацию, автономную работу и пользовательский интерфейс. Основной задачей стало не просто расширение визу",
+"link": "https://dev.to/the-hub/kliientskaia-chast-i-intierfieis-the-hub-320-382a",
+"source": "dev.to"
+},
+{
+"title": "Итоги развития проекта - The Hub 3.2.0",
+"summary": "The Hub 3.2.0 — Evolution · Часть 6 01 — Характер обновления The Hub 3.2.0 — это этап комплексного развития и стабилизации проекта. В течение двух месяцев изменения затронули серверную архитектуру, безопасность, инфраструктуру, клиентское приложение и пользовательскую функциональность. Работа включа",
+"link": "https://dev.to/the-hub/itoghi-razvitiia-proiekta-the-hub-320-3gne",
+"source": "dev.to"
+},
+{
+"title": "Thin white lines between SVG shapes: overlap them, there is no gap to close",
+"summary": "Your shapes touch, the coordinates match, and there's still a hairline between them. It isn't a gap. It's the page, showing through the soft edge pixels of both shapes. The fix is to let one shape run a little way under its neighbour . If the two shapes have the same colour, unite them into a single",
+"link": "https://dev.to/dudko-dev/thin-white-lines-between-svg-shapes-overlap-them-there-is-no-gap-to-close-4dgj",
+"source": "dev.to"
+},
+{
+"title": "I filled localStorage in Chrome, Firefox and Safari. Safari gives Urdu text half the space",
+"summary": "\"localStorage holds about 5 MB.\" Everyone says it. But 5 MB of what? I wanted the real number, so I filled localStorage until it threw, in three engines: Chromium 161, Firefox 162 and WebKit 27.2 (the engine behind Safari). Then I did it again with different kinds of text. The result surprised me: i",
+"link": "https://dev.to/mariabk003ms/i-filled-localstorage-in-chrome-firefox-and-safari-safari-gives-urdu-text-half-the-space-1c14",
+"source": "dev.to"
+},
+{
+"title": "I Tested a Free Frontend-Design Skill Against a $4.99 Paid One",
+"summary": "When you ask an AI coding agent to build a landing page, the result is rarely just about the model. The skill or template you give it shapes the layout, the visual language, and how much work is left for you afterwards. So we put three options against the same fictional brief — DeployBoard, a CI das",
+"link": "https://dev.to/peeklater/i-tested-a-free-frontend-design-skill-against-a-499-paid-one-1bh4",
+"source": "dev.to"
+},
+{
+"title": "Cursor broke my app? How to undo AI changes safely",
+"summary": "If Cursor broke your app, stop prompting and go back to the last version that worked. Use Cursor's checkpoint restore for the most recent agent turn, or Git ( git stash or git restore . ) if you made a commit before the change. Once the app runs again, redo the change in smaller steps and check each",
+"link": "https://dev.to/aerfan/cursor-broke-my-app-how-to-undo-ai-changes-safely-n5p",
+"source": "dev.to"
+},
+{
+"title": "Forgejo Tutorial: Self-Host Your Git Forge and CI",
+"summary": "Forgejo is the community fork of Gitea: a lightweight, self-hosted Git forge with issues, pull requests and Actions-compatible CI. Running your own forge is easy to start and easy to run badly — this tutorial covers the operating decisions that matter. Key points from the full tutorial: Choose LTS o",
+"link": "https://dev.to/devopsjobupdates/forgejo-tutorial-self-host-your-git-forge-and-ci-3c4p",
+"source": "dev.to"
+},
+{
+"title": "chezmoi Tutorial: Dotfiles Across Machines, Templated",
+"summary": "Dotfiles drift. The laptop, the workstation and the server all end up with slightly different shell, Git and editor configs, and nobody remembers which one is right. chezmoi manages dotfiles as a templated source state, so one repository produces the right files on every machine. Key points from the",
+"link": "https://dev.to/devopsjobupdates/chezmoi-tutorial-dotfiles-across-machines-templated-1akd",
+"source": "dev.to"
+},
+{
+"title": "找出哪一次提示詞修改讓 Claude 代理變差，要讀 73 個字元還是 4,297 個，用 osFoundry 式的 diff 量了一次",
+"summary": "任務是這樣的：一個跑在 Claude 上的代理有五個已儲存的版本，回覆在中途某處變差了，你得找出是哪一次提示詞修改讓代理變差，然後退回一個版本。下面這次執行用一個虛構的代理把整件事做完，並計算在四種儲存方式下，每一步需要人讀多少文字。只用 Python 標準函式庫，不到一秒就跑完，輸出原樣貼上。 這個代理負責回答瑜伽教室課表的問題。它的定義有多數代理都有的欄位：系統提示詞（376 個字元、6 行）、工具清單、步數上限、模型。第一版之後做了四次修改： 步驟 修改備註 實際改了什麼 v1 → v2 add search.read 工具清單 v2 → v3 never promise a spot ",
+"link": "https://dev.to/bbt-zh/zhao-chu-na-ci-ti-shi-ci-xiu-gai-rang-claude-dai-li-bian-chai-yao-du-73-ge-zi-yuan-huan-shi-4297-ge-yong-osfoundry-shi-de-diff-liang-liao-ci-37b6",
+"source": "dev.to"
+},
+{
+"title": "Tesser: Every Coding Agent and Worktree Gets Its Own Cloud Machine",
+"summary": "Tesser launched on Product Hunt on 31 December 2026 with 86 upvotes. It gives every coding agent and worktree its own cloud machine. What problem does that solve? Run three agents on one laptop and they fight over CPU, ports, and files. Separate machines mean one agent can install packages or run te",
+"link": "https://dev.to/arhan_khan/tesser-every-coding-agent-and-worktree-gets-its-own-cloud-machine-4ino",
+"source": "dev.to"
+},
+{
+"title": "From shipping code to checking it: my 2026 in 12 months",
+"summary": "On January 24, I published I built a Cursor Skill that ships code . On December 26, I published Same Git commit, different code: does that passing test still count? . Those two titles tell a story I couldn't see in a contribution graph. In January I wanted to get from a description to a working app.",
+"link": "https://dev.to/olegkoval/from-shipping-code-to-checking-it-my-2026-in-12-months-11mk",
+"source": "dev.to"
+},
+{
+"title": "The GitHub API doesn't have your contribution graph. I parsed 365 cells of HTML instead.",
+"summary": "I wanted a year in review built from data instead of memory. The GitHub REST API will tell you about repositories, commits and stars. It will not tell you what the green squares say, and the green squares are the only part of the year that looks like a picture. So I fetched the profile page and pars",
+"link": "https://dev.to/mxnxsh/the-github-api-doesnt-have-your-contribution-graph-i-parsed-365-cells-of-html-instead-1kho",
+"source": "dev.to"
+},
+{
+"title": "Packaging a Reproducible Paper Repository: GitHub Releases, Zenodo DOIs & Automated Citation Verification",
+"summary": "Every camera-ready week exposes the same quiet flaw in computational paper repositories: the PDF submitted to the venue and the code sitting on main diverge within forty-eight hours. A co-author tweaks a hyperparameter for one final ablation, regenerates fig3.pdf locally without re-running the build",
+"link": "https://dev.to/drrabbitai/packaging-a-reproducible-paper-repository-github-releases-zenodo-dois-automated-citation-32of",
+"source": "dev.to"
+},
+{
+"title": "Show DEV: opencode-sync – sync your OpenCode setup across machines via your own GitHub repo",
+"summary": "I use OpenCode on more than one machine, and every new one starts with the same manual ritual: re-add MCP servers, copy AGENTS.md , dig API keys out of the password manager, and try to remember which skills I actually use. Copying ~/.config/opencode into a dotfiles repo works right up until you acci",
+"link": "https://dev.to/racfor4k/show-dev-opencode-sync-sync-your-opencode-setup-across-machines-via-your-own-github-repo-5c3a",
+"source": "dev.to"
+},
+{
+"title": "Go Email Sending Domain Inspection — Customer Notification Backend Delivery State",
+"summary": "The useful decision is to treat domain inspection as evidence collection, not as a yes/no gate. For a fintech contact form, record what DNS said, when it said it, and how that observation affected queue routing. Keep that record separate from delivery state. A valid SPF record can support a send att",
+"link": "https://dev.to/nilsberg2187/go-email-sending-domain-inspection-customer-notification-backend-delivery-state-25m6",
+"source": "dev.to"
+},
+{
+"title": "2027 Media Report Email Domain Inventory — Go Delivery-State Runbook",
+"summary": "The operational constraint is template ownership: a report attachment can be generated correctly and still be sent from an unapproved domain. For a media notification backend, list the sending domains first, record an explicit outcome, and let the service own validation and authorization. Infrai's e",
+"link": "https://dev.to/ellsworthpierce7528/2027-media-report-email-domain-inventory-go-delivery-state-runbook-aam",
+"source": "dev.to"
+},
+{
+"title": "Email Sending Domain Recovery: 3 Backend Audit Boundaries for Payment Receipts",
+"summary": "For a customer notification backend, list the email sending domain inventory separately from explicit delivery state. A settled payment needs one receipting intent, an auditable sender configuration, and a recoverable delivery outcome. The least complex design keeps those records separate. Its opera",
+"link": "https://dev.to/wilhelmknight8435/email-sending-domain-recovery-3-backend-audit-boundaries-for-payment-receipts-jp8",
+"source": "dev.to"
+},
+{
+"title": "Eval-Driven Hybrid Search: How an LLM Judge Took the Top Result from 72% to 86% Relevant",
+"summary": "Tur is a travel marketplace for tours and experiences with 900K monthly users. Its product search was purely lexical: a query found a product only if its words appeared in the product. Synonyms, natural phrases (\"where to see the stars\") and words that only appear in descriptions returned nothing, e",
+"link": "https://dev.to/horacio_parisotto/eval-driven-hybrid-search-how-an-llm-judge-took-the-top-result-from-72-to-86-relevant-3am0",
+"source": "dev.to"
+},
+{
+"title": "Go Receipt Delivery Checks: Explicit Email Suppression State in a Notification Backend",
+"summary": "Short answer: check GET /v1/email/suppression/check/{email} before marking a paid order receipt deliverable, and persist the business decision beside the payment record. For this developer-tools workflow, the operation is a practical integration point because it is plain REST: a Go worker can call i",
+"link": "https://dev.to/thomasmoore5082/go-receipt-delivery-checks-explicit-email-suppression-state-in-a-notification-backend-33ii",
+"source": "dev.to"
+},
+{
+"title": "I'm starting a programming blog",
+"summary": "Hi!!, My name is Juan Pablo, I am a system Engineer from Colombia and I have four years of experience building software for a banks with Java, Spring Boot, COBOL, SQL and others technologies. I'm starting this blog to become a better programmer, then I want to improve my skills in code and software,",
+"link": "https://dev.to/juan_pablo_avila/im-starting-a-programming-blog-4ien",
+"source": "dev.to"
+},
+{
+"title": "Lean Manufacturing Principles for Java Engineering Teams",
+"summary": "Lean manufacturing was born on the Toyota factory floor in the decades after the Second World War. Its core idea is simple to state and hard to practice: deliver exactly what the customer needs, when they need it, with as little waste as possible. Software teams borrowed much of this vocabulary (Kan",
+"link": "https://dev.to/said_olano/lean-manufacturing-principles-for-java-engineering-teams-1nk",
+"source": "dev.to"
+},
+{
+"title": "🔥 Welding Processes in Manufacturing: Parameters, Procedures, and Weld Traceability with Java",
+"summary": "Welding is a process problem, not only a craft Welding looks like a craft skill when you watch one skilled welder lay a clean bead. In a manufacturing environment, it becomes a process problem. A plant may run hundreds of welds per shift across robots, manual stations, and several product families. ",
+"link": "https://dev.to/said_olano/welding-processes-in-manufacturing-parameters-procedures-and-weld-traceability-with-java-2chn",
+"source": "dev.to"
+},
+{
+"title": "Your PR looks fine. Production won't.",
+"summary": "Java / Spring Boot developers, I've seen production break after a normal-looking deployment: connection pool quietly reduced in prod config a migration that locked a table timeouts removed, then a slow downstream filled the pool Code review missed it because the code itself looked fine. The danger w",
+"link": "https://dev.to/rajeshtakkella/your-pr-looks-fine-production-wont-5hmk",
+"source": "dev.to"
+},
+{
+"title": "Why == Sometimes Says True for Java Strings",
+"summary": "Here are two lines that look almost the same: String x = \"hello\"; String y = \"hello\"; String z = new String(\"hello\"); System.out.println((x == y) + \" \" + (x == z) + \" \" + x.equals(z)); true false true Compiled and run on JDK 21.0.13, this is the real output. All three variables hold the same text, a",
+"link": "https://dev.to/juste_pakou/why-sometimes-says-true-for-java-strings-3cof",
+"source": "dev.to"
+},
+{
+"title": "Why Shopify Predictive Search Shows Old Results",
+"summary": "A shopper searches for “cap,” changes their mind and types “jacket.” The search field now says jacket, but the dropdown suddenly shows caps. Refreshing the page fixes the problem. On a fast connection, it may never happen at all. This can be a race condition: two search requests are in flight, and t",
+"link": "https://dev.to/tarun_narwariya_a88f13137/why-shopify-predictive-search-shows-old-results-2pod",
+"source": "dev.to"
+},
+{
+"title": "How to Simulate a Planet Crossing Its Star in JavaScript",
+"summary": "Almost three quarters of the planets we know around other stars were found the same way: the star got a little darker for a few hours, and then it did it again. You can calculate that dip yourself in under 40 lines of JavaScript, and it comes out surprisingly close to what telescopes measured. This ",
+"link": "https://dev.to/logicencoder/how-to-simulate-a-planet-crossing-its-star-in-javascript-154c",
+"source": "dev.to"
+},
+{
+"title": "Undo and Redo in a Canvas Drawing App: History Stacks, Memory, and the Snapshot Trap",
+"summary": "Every canvas drawing tool eventually needs undo. It sounds like a small feature. It is not. Undo is where a drawing app stops being a demo and starts being a product, because users draw, make a mistake, and expect one keystroke to fix it. There are three common ways to implement it, and two of them ",
+"link": "https://dev.to/jafar_hussain_f0f2717a369/undo-and-redo-in-a-canvas-drawing-app-history-stacks-memory-and-the-snapshot-trap-3hbc",
+"source": "dev.to"
+},
+{
+"title": "Building Interactive Music Tools with JavaScript: Audio, MIDI and Musical Timing",
+"summary": "Most developers work with text, images, databases and user interfaces. Music technology introduces an entirely different dimension to software development: sound and time. A musical application must not only respond correctly to user input but also respond at the right moment. Even small timing inco",
+"link": "https://dev.to/swapniltiwari/building-interactive-music-tools-with-javascript-audio-midi-and-musical-timing-6jp",
+"source": "dev.to"
+},
+{
+"title": "A retired sterilizer billed and a certificate expired 41 days ago: six records a steam sterilizer contractor needs",
+"summary": "Friday, 1 January 2027, 07:40. At a twenty-two-person steam sterilizer service, validation and repair contractor, the owner opens an email from the practice manager of CL-208 , the five-surgery dental group on route RT-03 , a client since April 2025, with three benchtop autoclaves in daily use and a",
+"link": "https://dev.to/aibiz_automation/a-retired-sterilizer-billed-and-a-certificate-expired-41-days-ago-six-records-a-steam-sterilizer-2fj8",
+"source": "dev.to"
+},
+{
+"title": "I Built an Expense Tracker That Doesn't Want Your Bank Details",
+"summary": "Managing money shouldn't feel like another project on your to-do list. You spend ₹200 here, ₹500 there, and somehow the month ends with one question: Where did all my money go? I wanted a simple way to track expenses, understand my spending, and know how much I could safely spend. So I built MNYBOXD",
+"link": "https://dev.to/sharveshar/i-built-an-expense-tracker-that-doesnt-want-your-bank-details-92c",
+"source": "dev.to"
+},
+{
+"title": "Daily growing challenges on Android: keep the user's setting and reset temporary state on read",
+"summary": "We're building ReClaim , a minimalist Android launcher on Google Play . Users can hide apps and websites behind a challenge, such as solving math problems or holding a button. An earlier article covered those unlock challenges in Jetpack Compose. This one is about an optional setting called Add one ",
+"link": "https://dev.to/tryreclaim/daily-growing-challenges-on-android-keep-the-users-setting-and-reset-temporary-state-on-read-23n4",
+"source": "dev.to"
+},
+{
+"title": "Is React Native still a good choice in 2027?",
+"summary": "My answer is no. If I’m starting a mobile app in 2027, I think it’s absurd to embed a JavaScript engine, build a rendering and interoperability layer around it, then sign up to maintain that entire stack so I can call APIs the phone already provides. I can build closer to those APIs and share my cod",
+"link": "https://dev.to/nathanfallet/is-react-native-still-a-good-choice-in-2027-hne",
+"source": "dev.to"
+},
+{
+"title": "VPNs, Android 17, and Local Wi-Fi Transfers: Kotlin Fixes",
+"summary": "Turn on a VPN on your phone, and local Wi-Fi file sharing often drops to 0 devices. Both devices connect to the same router, yet UDP discovery stays silent and direct uploads time out. I hit this problem while building Send Nearby, a LocalSend Protocol -compatible transfer engine inside ARZHIVA (Kot",
+"link": "https://dev.to/erfanhita/vpns-android-17-and-local-wi-fi-transfers-kotlin-fixes-5cm1",
+"source": "dev.to"
+},
+{
+"title": "Building MedCare: an Android health app with Kotlin, Jetpack Compose and Firebase",
+"summary": "MedCare is the Android project I use when I want to practise a health-shaped app instead of another brochure website. The public repository is a Kotlin app with sign-in, appointments, a health profile, medication reminders, a hospital directory, and payments. It is a learning build, not a hospital s",
+"link": "https://dev.to/paulosamo/building-medcare-an-android-health-app-with-kotlin-jetpack-compose-and-firebase-2og9",
+"source": "dev.to"
+},
+{
+"title": "I built a tool to move from Windows to Linux without starting over",
+"summary": "Installing Linux takes 20 minutes. Making it feel like your own PC takes weeks. So I made ditch-windows : it packs your things on Windows and unpacks them on Linux. What it moves On Linux Files Back in Documents, Pictures and so on, even if your Linux translates the folder names Apps The same app fr",
+"link": "https://dev.to/its_mithunsrinivasan/i-built-a-tool-to-move-from-windows-to-linux-without-starting-over-2lfl",
+"source": "dev.to"
+},
+{
+"title": "shedix OS: an operating system for coding agents",
+"summary": "The systems I knew were made for a person at a desk. My coding agents needed one made for them. So the computers I built for them run their own: shedix OS, built on Ubuntu 24.04. What does an agent need from a system? Not a wallpaper. It needs its tools there when it starts, nothing that gets in its",
+"link": "https://dev.to/arnav_gupta_7575/shedix-os-an-operating-system-for-coding-agents-524",
+"source": "dev.to"
+},
+{
+"title": "أول جلسة Metasploit: الترتيب اللي بيمنعك تضيع في اللاب",
+"summary": "أول مرة تفتح Metasploit، الشاشة بتديك إحساس إن فيه ألف حاجة تعملها. الحقيقة إن الشغل كله خمس خطوات، والباقي تفاصيل بتتعلمها مع الوقت. اللي بيوقّع المبتدئ مش الأداة، هو إنه بيبدأ من غير ترتيب: بيدور على استغلال، بيشغله، مش بيشتغل، فيقفل ويجرب واحد تاني. الترتيب ده هو اللي بيمنع اللفة دي. كله جوه لاب ",
+"link": "https://dev.to/minamagdyrushdy/wl-jls-metasploit-ltrtyb-lly-bymnk-tdy-fy-llb-27bp",
+"source": "dev.to"
+},
+{
+"title": "Does removing background noise improve speech-to-text accuracy? An FFmpeg experiment",
+"summary": "A recording has a low hum under every word. You can remove part of that hum with FFmpeg in one command. But will the transcript contain fewer mistakes? That's a different question. This small, reproducible experiment separates the two questions: measure the change in the audio, then compare what a f",
+"link": "https://dev.to/waveformdispatch/does-removing-background-noise-improve-speech-to-text-accuracy-an-ffmpeg-experiment-1ppk",
+"source": "dev.to"
+},
+{
+"title": "Training a LoRA from a Local Quantized GGUF",
+"summary": "You may be able to train a LoRA directly from an existing local GGUF, but this depends on the trainer, model architecture, and quantization type it supports. Commands such as save_pretrained_gguf() describe how a model is exported after training, while load_in_4bit=True does not prove that an existi",
+"link": "https://dev.to/mtbdorion/training-a-lora-from-a-local-quantized-gguf-3gap",
+"source": "dev.to"
+},
+{
+"title": "Scaling Down: Why Smaller Models Often Beat Massive LLMs",
+"summary": "Most engineering teams default to the largest available model because it feels safer. If a model has more parameters, it should handle edge cases better, write cleaner code, and fail less in production. That assumption ignores latency budgets and infrastructure bills. Deploying a massive model for r",
+"link": "https://dev.to/puneet_khandelwal_429a72e/scaling-down-why-smaller-models-often-beat-massive-llms-40in",
+"source": "dev.to"
+},
+{
+"title": "Extract Embedded Images from a PDF Document for Customer Workflow Verification (Node.js Method)",
+"summary": "Short answer: extract the embedded image streams, redact at the PDF object level, then reopen the produced file and prove that both the expected assets and the redaction markers are present. Rendering every page to PNG is slower and can leave the original personal data embedded in the file. For a ma",
+"link": "https://dev.to/thalynrift3485/extract-embedded-images-from-a-pdf-document-for-customer-workflow-verification-nodejs-method-3gel",
+"source": "dev.to"
+},
+{
+"title": "Naive JavaScript URL Allowlists Fail 6 of 12 Phishing Vectors Before DNS Runs",
+"summary": "Most browser link checkers begin as a three-line shortcut: parse the string with new URL() , lowercase parsed.hostname , and check ALLOWLIST.some(d => host.endsWith(d)) . It sails through happy-path QA in five minutes and waves phishing links straight into production. While auditing a zero-network b",
+"link": "https://dev.to/tshelton_eng/naive-javascript-url-allowlists-fail-6-of-12-phishing-vectors-before-dns-runs-1m5p",
+"source": "dev.to"
+},
+{
+"title": "Event Notification Email Deliverability Troubleshooting Explained (3 Node.js Checks)",
+"summary": "Short answer: for a media SaaS receipt, verify the sending domain and DKIM first, then check suppression and poll delivery events; this is the fastest path to useful evidence across US, EU, and South America. For a media SaaS that sends an order receipt after payment settles, that sequence catches c",
+"link": "https://dev.to/wilfredknight8447/event-notification-email-deliverability-troubleshooting-explained-3-nodejs-checks-4egk",
+"source": "dev.to"
+},
+{
+"title": "Send Backend Product Analytics Events in Batches Without Double Counting Retried Checkouts",
+"summary": "The hard part of batching backend analytics is the trust boundary, not the POST request. If a checkout retry can cross that boundary twice, the dashboard reports two purchases. I use a stable business outcome ID, validate in the backend, and treat the batch response as a reconciliation result. That ",
+"link": "https://dev.to/urbandonovan1576/send-backend-product-analytics-events-in-batches-without-double-counting-retried-checkouts-3bkm",
+"source": "dev.to"
+},
+{
+"title": "Download Hyperliquid historical data to CSV using the TypeScript SDK",
+"summary": "Hyperliquid keeps a rolling window of candles for each chart interval. At one minute, 5,000 candles is about 3.5 days. At one hour, the same count is nearly seven months. If you want Hyperliquid historical data for a backtest that spans longer than that, start saving the candles now and add to the s",
+"link": "https://dev.to/algotradingdaisy/download-hyperliquid-historical-data-to-csv-using-the-typescript-sdk-1j4b",
+"source": "dev.to"
+},
+{
+"title": "SuperAgent now speaks OpenAI Codex and Claude Code",
+"summary": "SuperAgent now has OpenAI Codex and Claude Code plugins alongside the OpenCode and DeepSeek Harness ones. Same local-first memory + lossless archive core, now packaged for two more agent harnesses. OpenAI Codex: https://github.com/byjameson/SuperAgent-Codex Claude Code: https://github.com/byjameson/",
+"link": "https://dev.to/mycute_97b39c4e34027570f9/superagent-now-speaks-openai-codex-and-claude-code-2kal",
+"source": "dev.to"
+},
+{
+"title": "How DbBackup proves a SQL Server backup works, step by step",
+"summary": "In my last post I changed one letter in a backup and SQL Server still called the file valid. The only way to be sure was to restore it and check the data. I didn't want to do that by hand every night, so I wrote a .NET library for it. It's called DbBackup , it's free, and this post is about what it ",
+"link": "https://dev.to/rahib_khan/how-dbbackup-proves-a-sql-server-backup-works-step-by-step-1l9a",
+"source": "dev.to"
+},
+{
+"title": "Another Day, Another Attempt to Convince People to Look at My GitHub Repository",
+"summary": "I promise this isn't a startup pitch deck. I've been building DevKit , a local-first developer diagnostics CLI in Rust. The idea: deterministic diagnostics, dependency checks, regression baselines, CI-friendly behaviour, and optional local AI explanations. I've spent quite a bit of time building it,",
+"link": "https://dev.to/startupcafe/another-day-another-attempt-to-convince-people-to-look-at-my-github-repository-kpf",
+"source": "dev.to"
+},
+{
+"title": "DevKit Has Escaped Into Another Community. Send Help.",
+"summary": "Remember that Rust CLI I've been building? Yeah, it's still alive. I've been working on DevKit , a local-first developer diagnostics tool. It catches project issues, checks dependency consistency, manages diagnostic baselines, inspects ports, and optionally uses Ollama for AI explanations. I've been",
+"link": "https://dev.to/thethirdcup/devkit-has-escaped-into-another-community-send-help-5ei7",
+"source": "dev.to"
+},
+{
+"title": "Show DEV: Build and share your agents securely with Semagentic",
+"summary": "As I poked around building my own agents, the idea of having someone else's code that can literally talk to me constantly looking, reading and running things on my computer scared the heck out of my daylight. As a system software engineer by trade (I spent years building Windows from the inside), th",
+"link": "https://dev.to/metarooster/show-dev-build-and-share-your-agents-securely-with-semagentic-48da",
+"source": "dev.to"
+},
+{
+"title": "im glad ai hasnt taken my job",
+"summary": "This is a submission for the DEV New Year Challenge: Build Your 2026 Archive Considering how much time I spent in 2026 trying to get AI to do my job for me, I should probably mention that I really like my job. I hadn't published anything on DEV since September 2021 and when I finally got around to w",
+"link": "https://dev.to/kaleman15/im-glad-ai-hasnt-taken-my-job-1g2k",
+"source": "dev.to"
+},
+{
+"title": "I Still Want to Type the Code",
+"summary": "You know the kind of week I mean. A ticket comes in, you paste it into something, a diff comes out and the tests are green. You skim 600 lines you didn't write, type \"LGTM\", and somebody does the same for you an hour later. By Friday plenty has shipped, and you'd struggle to say which part of it was",
+"link": "https://dev.to/eliasjpr/i-still-want-to-type-the-code-457",
+"source": "dev.to"
+},
+{
+"title": "A Guide to Email Sending Domain Listing for Expiring Password Resets",
+"summary": "A customer notification backend should list its email sending domains as an administrative evidence check, then track password-reset delivery separately. An inventory result cannot establish that a shopper received a message before its short expiry. For an e-commerce reset flow, the useful result is",
+"link": "https://dev.to/mordecainilsson7582/a-guide-to-email-sending-domain-listing-for-expiring-password-resets-243i",
+"source": "dev.to"
+},
+{
+"title": "Python Email Domain Checks: 3 Records Preserving Explicit Delivery State",
+"summary": "Require separate evidence for the sending domain, recipient eligibility, and message outcome before a fintech notification backend labels an email delivered. A successful domain lookup proves that the lookup succeeded; it doesn't prove that a customer received a statement notification. Short answer:",
+"link": "https://dev.to/yvessterling6854/python-email-domain-checks-3-records-preserving-explicit-delivery-state-2mmo",
+"source": "dev.to"
+},
+{
+"title": "OpenCode vs Hermes Agent: is a second try worth the API cost?",
+"summary": "OpenCode passed 2,002 of 2,003 checks on a pandas sorting bug . The one it missed was a union of categorical indexes whose categories were in different orders. Hermes Agent passed all 2,003. That single test decided whether a second coding agent bought us anything at all. What did the second agent f",
+"link": "https://dev.to/nodecodeai/opencode-vs-hermes-agent-is-a-second-try-worth-the-api-cost-403o",
+"source": "dev.to"
+},
+{
+"title": "Building UI Design Templates with v0: From Prompt to Component System",
+"summary": "Generative user interface tools like v0 have changed how frontend engineers prototype layouts. Instead of drawing static rectangles in a canvas tool and translating them to code later, you can describe requirements in text and immediately inspect functional React components styled with Tailwind CSS.",
+"link": "https://dev.to/promptedsite/building-ui-design-templates-with-v0-from-prompt-to-component-system-305e",
+"source": "dev.to"
+},
+{
+"title": "Dark Mode in TanStack Start: Adding a System Button (Thanks to the Comments)",
+"summary": "The comments on my last dark mode post found real gaps. The fix for most of them is one feature: a System button that hands control back to the device. Thank you to everyone who commented and tested the idea harder than I did. The challenges addressed so far There was no way back to the system theme",
+"link": "https://dev.to/wadethomastt/dark-mode-in-tanstack-start-adding-a-system-button-thanks-to-the-comments-4mj6",
+"source": "dev.to"
+},
+{
+"title": "A disabled button can pass the wrong Playwright test",
+"summary": "An assertion that a button is disabled tells us about semantics. It doesn't necessarily establish that the application won't execute an action. In a small React/TypeScript lab, an ARIA-only disabled button still incremented a local counter on Enter and Space. A CSS pointer-only guard blocked mouse c",
+"link": "https://dev.to/nima000006/a-disabled-button-can-pass-the-wrong-playwright-test-2mgj",
+"source": "dev.to"
+},
+{
+"title": "From Radix UI to Base UI: Why We Chose a New Foundation for Dory",
+"summary": "We recently moved the controls in Dory’s workbench and plugin UI from Radix UI to Base UI. The pull request changed 362 files , adding 9,005 lines of code and removing 11,354. Put the two versions of Dory side by side and you might have a hard time telling them apart. Why spend that much effort on a",
+"link": "https://dev.to/dory-nemo/from-radix-ui-to-base-ui-why-we-chose-a-new-foundation-for-dory-4bmf",
+"source": "dev.to"
+},
+{
+"title": "The Real Reasons React Refs Come Back Null",
+"summary": "Every React dev has hit this at some point: you attach a ref , you console.log it on mount, and you get null . You add a null check, move on with your life, and never actually find out why it happened. Then it happens again in a different component and the null check doesn't save you this time becau",
+"link": "https://dev.to/renato_silva_71eef0fc385f/the-real-reasons-react-refs-come-back-null-2apd",
+"source": "dev.to"
+},
+{
+"title": "Yes, It's Another DevKit Post. I Promise I Have Other Hobbies.",
+"summary": "At this point, DevKit and I are probably spending more time together than I spend sleeping. Anyway, here's another update. I've been working on DevKit , a local-first developer diagnostics CLI written in Rust. And this time, I've got a small milestone: I've closed all the currently open issues excep",
+"link": "https://dev.to/necoz/yes-its-another-devkit-post-i-promise-i-have-other-hobbies-2gmo",
+"source": "dev.to"
+},
+{
+"title": "Busqué P-256 en mis certificados y lo encontré en mi SSH",
+"summary": "Mi Mac y GitHub soportan el mismo intercambio de llaves poscuántico para SSH. Aun así, cuando me conecto, se ponen de acuerdo en P-256: ssh -v -T git@github.com 2 >& 1 | grep 'kex: algorithm' debug1: kex: algorithm: ecdh-sha2-nistp256 Hasta hace poco esa línea no habría tenido nada de raro. Pero el ",
+"link": "https://dev.to/aledpolo/busque-p-256-en-mis-certificados-y-lo-encontre-en-mi-ssh-3338",
+"source": "dev.to"
+},
+{
+"title": "Zero-Retention Document Security: In-Memory Auditing for Contracts [Dec 31 19:53]",
+"summary": "As developers, we love the ergonomics of modern Large Language Models. Need to parse a messy invoice PDF, extract liability clauses from a 50-page vendor contract, or summarize medical instructions? Drag and drop into a cloud AI dashboard, and you get structured JSON in seconds. The catch? You just ",
+"link": "https://dev.to/olehpohudin/zero-retention-document-security-in-memory-auditing-for-contracts-dec-31-1953-46a5",
+"source": "dev.to"
+},
+{
+"title": "Verify Exchange rebuilds before restoration",
+"summary": "Verify Exchange rebuilds before restoration The Group-IB report describes Exchange activity during CaravanCrawler, but it does not identify affected hosts. External visibility can inform restoration checks; it cannot certify that a rebuilt service is clean or patched. Make return-to-service evidence",
+"link": "https://dev.to/zachariahwhitfield/verify-exchange-rebuilds-before-restoration-22pm",
+"source": "dev.to"
+},
+{
+"title": "Day 2/30: JOINs, and How a Join Can Inflate Your Numbers",
+"summary": "By the Data & AI Lab team · 30 Days to Data Analyst Interview Ready · Day 2 of 30 (free) Yesterday we started every question by clarifying the definition. Today we look at JOINs, one of the most common SQL topics in Data Analyst interviews, and at a mistake that produces a number that looks reasonab",
+"link": "https://dev.to/dataailab/day-230-joins-and-how-a-join-can-inflate-your-numbers-2018",
+"source": "dev.to"
+},
+{
+"title": "How to show what an UPDATE will change before it runs",
+"summary": "You write an UPDATE, check the WHERE twice, run it, and see \"412 rows affected\". You expected 4. I built an open source database client, DB Studio, partly to stop that moment. Here is how its preview works, and where it doesn't. Let the database work it out My first question was how to know the new ",
+"link": "https://dev.to/just_ritik/how-to-show-what-an-update-will-change-before-it-runs-1em9",
+"source": "dev.to"
+},
+{
+"title": "Google Play closed test link not working? Run these checks",
+"summary": "You send the closed test link to your testers. One says the app is not available. Another sees no install button. Meanwhile, Play Console shows 0 testers. Before you change anything in your build, check three things. Is the tester signed in with the Google account on your list? Is your release avail",
+"link": "https://dev.to/almasumdev/google-play-closed-test-link-not-working-run-these-checks-2nke",
+"source": "dev.to"
+},
+{
+"title": "7 things to check in your APK/AAB before uploading it to Google Play",
+"summary": "Small mistakes in a release build are easy to miss. Here's a short checklist to go through before you upload. Version code: Is it higher than the last release? Signing: Did you use the right key? Target SDK: Does it meet Google Play's current requirement? Debug mode: Is it off? Permissions: Did an S",
+"link": "https://dev.to/bulbul/7-things-to-check-in-your-apkaab-before-uploading-it-to-google-play-aag",
+"source": "dev.to"
+},
+{
+"title": "The health check that said \"alive\" for a dead agent",
+"summary": "We had a check with one job: tell us whether an AI agent was still alive. It passed every test. The agent that built it said the work was done. Then a second agent reviewed it, and the review failed. What was wrong The check accepted timestamps from the future. With a clock running ahead, a dead age",
+"link": "https://dev.to/girardellibaptista/the-health-check-that-said-alive-for-a-dead-agent-12h9",
+"source": "dev.to"
+},
+{
+"title": "Building ShipTrack: a shipping management system where follow-up alerts find you",
+"summary": "Building ShipTrack I'm Abdelrahman Mostafa, a full-stack developer from Shebin El-Kom, Egypt. ShipTrack is a complete Arabic shipping management system built with Next.js and TypeScript. Live: https://shipping-management-system-navy.vercel.app Source: https://github.com/Abdelrahman30612/shipping-man",
+"link": "https://dev.to/abdulrahman_mustafa_09376/building-shiptrack-a-shipping-management-system-where-follow-up-alerts-find-you-1296",
+"source": "dev.to"
+},
+{
+"title": "I built a 68KB live flight radar using public ADS-B APIs (no ads, no logins)",
+"summary": "Hey guys! I built JetStalker because I wanted a super light, clean way to see what's flying over my house without ads/logins (for my TV browser) It locks onto a live plane and follows it like an in-seat airplane map, with real-time route progress, built-in radio, and shareable commercial flight link",
+"link": "https://dev.to/dmytro_lozynskyi/i-built-a-68kb-live-flight-radar-using-public-ads-b-apis-no-ads-no-logins-2fli",
+"source": "dev.to"
+},
+{
+"title": "Wiring a Fail-Closed Macro Kill-Switch Across Bun, TypeScript, and Multi-LLM Agents (Gemini, GPT-5, DeepSeek, Qwen, Kimi, Claude)",
+"summary": "If your automated trading stack relies on an XML economic calendar, you only know when a macro print is scheduled. The second CPI, NFP, or FOMC Minutes hit the wire, a static calendar goes blind: it cannot tell a TypeScript bot or an LLM agent whether price action settled into directional macro drif",
+"link": "https://dev.to/forexnewsradar/wiring-a-fail-closed-macro-kill-switch-across-bun-typescript-and-multi-llm-agents-gemini-gpt-5-3odd",
+"source": "dev.to"
+},
+{
+"title": "Building Volt Store: a complete Arabic e-commerce experience, customer side and admin side",
+"summary": "Building Volt Store I'm Abdelrahman Mostafa, a full-stack developer from Shebin El-Kom, Egypt. Volt Store is a complete Arabic electronics store built with Next.js and TypeScript, with a customer storefront and a full admin dashboard. Live: https://volt-store-ivory.vercel.app Source: https://github.",
+"link": "https://dev.to/abdulrahman_mustafa_09376/building-volt-store-a-complete-arabic-e-commerce-experience-customer-side-and-admin-side-3b2a",
+"source": "dev.to"
+},
+{
+"title": "Why Facebook share links break in video tools — and a safer checklist",
+"summary": "If you have ever pasted a Facebook video link into a browser tool and received a vague error, the problem is often the link itself, not the video. Facebook uses several public URL shapes, and they do not all carry the same information. The link shapes you will see facebook.com/watch?v=... for a stan",
+"link": "https://dev.to/games_for_kids/why-facebook-share-links-break-in-video-tools-and-a-safer-checklist-4a26",
+"source": "dev.to"
+},
+{
+"title": "Request History and the Rate Limit: How Many Attempts Should Be Allowed?",
+"summary": "AI disclosure: This article was prepared with AI assistance. By Ibrahim Moustafa, Noor4Tech. The summary in three lines: the request history says what a single request cannot: which route is called too often, and which door is knocked on without pause. Session twenty-six is about reading a set of re",
+"link": "https://dev.to/noor4tech/request-history-and-the-rate-limit-how-many-attempts-should-be-allowed-cai",
+"source": "dev.to"
+},
+{
+"title": "Why has the US banned Chinese cars?",
+"summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
+"link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
+"source": "feeds.bbci.co.uk"
+},
+{
+"title": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
+"summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
+"link": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
+"source": "feeds.bbci.co.uk"
+},
+{
+"title": "Household energy bills forecast to fall in spring - but by just 1%",
+"summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
+"link": "https://www.bbc.co.uk/news/articles/cr1eegddg6ewo?at_medium=RSS&at_campaign=rss",
+"source": "feeds.bbci.co.uk"
+},
+{
+"title": "Bet365 boss gets £276m payout but profits fall",
+"summary": "The payout for Denise Coates, who founded the firm in 2000, comes as profits drop by about 50%.",
+"link": "https://www.bbc.co.uk/news/articles/cw8rrgvepl5zo?at_medium=RSS&at_campaign=rss",
+"source": "feeds.bbci.co.uk"
+},
+{
+"title": "Watch: Rose Parade volunteers react to historic postponement due to weather",
+"summary": "Officials have postponed the Rose Parade, a nationally televised event in California watched by millions of Americans on New Year's Day, for the first time in its 137-year history.",
+"link": "https://www.bbc.co.uk/news/videos/cqj99eprpv42o?at_medium=RSS&at_campaign=rss",
+"source": "feeds.bbci.co.uk"
+},
+{
+"title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
+"summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
+"link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
+"source": "feeds.bbci.co.uk"
+},
+{
+"title": "Storm Eric to bring snow and strong winds in new year as warnings issued for parts of UK",
+"summary": "Some snow, ice and strong winds are in the forecast as people get ready to celebrate the new year.",
+"link": "https://www.bbc.co.uk/weather/articles/crvgg8jelg1xo?at_medium=RSS&at_campaign=rss",
+"source": "feeds.bbci.co.uk"
+},
+{
+"title": "Yellow weather warning for icy surfaces across NI on NYE",
+"summary": "The warning comes into force at 18:00 GMT on Thursday and is valid until 11:00 on Friday.",
+"link": "https://www.bbc.co.uk/news/articles/cw622g3z2mggo?at_medium=RSS&at_campaign=rss",
+"source": "feeds.bbci.co.uk"
+},
+{
+"title": "Every new Democrat in the House has campaign money from people at Anthropic",
+"summary": "Article URL: https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic Comments URL: https://news.ycombinator.com/item?id=51137223 Points: 192 # Comments: 104",
+"link": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+"source": "hnrss.org"
+},
+{
+"title": "River-1-Base (2.66T-parameter open-weight model)",
+"summary": "Article URL: https://river.ai/river-1-base Comments URL: https://news.ycombinator.com/item?id=51136885 Points: 47 # Comments: 5",
+"link": "https://river.ai/river-1-base",
+"source": "hnrss.org"
+},
+{
+"title": "Packages.ubuntu.com certificate expired on 12/30/2026",
+"summary": "Article URL: https://packages.ubuntu.com/ Comments URL: https://news.ycombinator.com/item?id=51136376 Points: 64 # Comments: 24",
+"link": "https://packages.ubuntu.com/",
+"source": "hnrss.org"
+},
+{
+"title": "Most frontier labs are tracking you, and you cannot stop them",
+"summary": "Article URL: https://awfulaitools.com/blog Comments URL: https://news.ycombinator.com/item?id=51135759 Points: 338 # Comments: 145",
+"link": "https://awfulaitools.com/blog",
+"source": "hnrss.org"
+},
+{
+"title": "Nimony 6.0.0 – The final evolution of Nim",
+"summary": "Article URL: https://nimony.org/version_6_0_0.html Comments URL: https://news.ycombinator.com/item?id=51135159 Points: 88 # Comments: 22",
+"link": "https://nimony.org/version_6_0_0.html",
+"source": "hnrss.org"
+},
+{
 "title": "what does morton downey jr. say in piper's pit on wrestlemania v",
 "summary": "downey says, \"one time.\" then he says something undecipherable, followed by \"long hair, skirt.\" What does he say before \"long hair, skirt\"? at about 17:54 of this https://www.dailymotion.com/video/x1vxekc",
 "link": "https://movies.stackexchange.com/questions/134715/what-does-morton-downey-jr-say-in-pipers-pit-on-wrestlemania-v",
@@ -3891,468 +4797,6 @@
 "title": "Lollipop Graphs Maximize Cover Time",
 "summary": "arXiv:2612.47276v1 Announce Type: new Abstract: Which connected simple graph on $n$ vertices takes the longest to cover by simple random walk? Feige proved that the maximum expected cover time is asymptotic to $4n^3/27$. A lollipop, which is a clique with a path attached at one vertex, achieves this",
 "link": "https://arxiv.org/abs/2612.47276",
-"source": "rss.arxiv.org"
-},
-{
-"title": "How many Fourier levels determine a random Boolean function?",
-"summary": "arXiv:2612.47375v1 Announce Type: new Abstract: In this paper, we will study how large $d$ must be for the Fourier coefficients of degree at most $d$ to distinguish a Boolean function from every other Boolean function. We call the least such $d$ the Fourier determination degree of the function. Buil",
-"link": "https://arxiv.org/abs/2612.47375",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Closing the OR-Library instances of the 0-1 Multidimensional Knapsack Problem with 30 constraints and 250 variables by parallel resolution search",
-"summary": "arXiv:2612.48590v1 Announce Type: new Abstract: The OR-Library contains thirty instances of the 0-1 Multidimensional Knapsack Problem with 30 constraints and 250 variables. Seven of them were solved in 2010; the other twenty-three had been open since 1998. We prove all thirty optimal, twenty-three o",
-"link": "https://arxiv.org/abs/2612.48590",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Interval Graph Testing",
-"summary": "arXiv:2612.48883v1 Announce Type: new Abstract: A graph is an interval graph if its vertices can be assigned intervals on the real line so that two vertices are adjacent if and only if their intervals intersect. We study the problem of testing whether a graph is an interval graph in the dense graph ",
-"link": "https://arxiv.org/abs/2612.48883",
-"source": "rss.arxiv.org"
-},
-{
-"title": "A Polynomial Time Algorithm for Minimizing Submodular Functions on Modular Lattices",
-"summary": "arXiv:2612.47210v1 Announce Type: cross Abstract: In this paper, we consider the minimization problem of submodular functions on products of modular lattices. We present a strongly polynomial time algorithm for this problem, extending the result by Fujishige et al. on polynomial solvability of minim",
-"link": "https://arxiv.org/abs/2612.47210",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Peeling-Based Recovery of Planted Cliques in Vertex-Partitioned Secure Multiparty Computation",
-"summary": "arXiv:2612.47320v1 Announce Type: new Abstract: The Densest $k$-Subgraph problem (DkS) asks to compute a set of at most $k$ vertices that induces the maximum possible edge weight. We study a semi-random variant of this problem in which a planted set of $k$ vertices induces a clique, cross edges are ",
-"link": "https://arxiv.org/abs/2612.47320",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Optimal Online Metric Matching on the Line",
-"summary": "arXiv:2612.47451v1 Announce Type: new Abstract: Online minimum-cost metric matching was introduced more than three decades ago by Kalyanasundaram and Pruhs and, independently, by Khuller, Mitchell, and Vazirani, who gave a $(2n-1)$-competitive algorithm for every metric, including the line. On the l",
-"link": "https://arxiv.org/abs/2612.47451",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Nearly Tight Bounds for Asymmetric Trading Prophets via Two-Sided OCRS",
-"summary": "arXiv:2612.47460v1 Announce Type: new Abstract: The Asymmetric Trading Prophet (ATP) is a model initiated by Aggarwal, Gupta, Wang, and Zhao (EC'26), which challenges an online trader to maximize profit by buying and selling assets under stochastic prices and capacity constraints, generalizing class",
-"link": "https://arxiv.org/abs/2612.47460",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Parallel Exact All-Pairs Shortest Paths",
-"summary": "arXiv:2612.47483v1 Announce Type: new Abstract: We give a deterministic CREW PRAM algorithm for exact all-pairs shortest paths that works for both directed and undirected graphs, with real (possibly negative) edge weights. On a graph with $n$ vertices and $m$ edges, it uses $O(nm\\log^3 n)$ work and ",
-"link": "https://arxiv.org/abs/2612.47483",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Precision-Aware Training of Binary-Weight Classifiers on Coupled-Oscillator Ising Chips",
-"summary": "arXiv:2612.47238v1 Announce Type: new Abstract: Coupled-oscillator Ising chips have been developed as compact, low-power CMOS solvers for combinatorial optimization, yet their native quadratic energy over $\\pm 1$ spins also maps directly to squared-error training of binary-weight models. Leveraging ",
-"link": "https://arxiv.org/abs/2612.47238",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Making AI Governance Enforceable through Policy-as-Code Runtime Controls for Financial LLMs",
-"summary": "arXiv:2612.47399v1 Announce Type: new Abstract: We investigate how responsible-AI principles can be translated into enforceable runtime controls through Policy-as-Code: versioned, executable policies that assess generated claims for groundedness, numerical consistency, uncertainty, and decision boun",
-"link": "https://arxiv.org/abs/2612.47399",
-"source": "rss.arxiv.org"
-},
-{
-"title": "A Cycle-Level Simulator for FTQC Architecture Exploration",
-"summary": "arXiv:2612.47623v1 Announce Type: cross Abstract: Fault-tolerant quantum computing (FTQC) requires coordinated control, communication, error decoding, and runtime processing. This paper presents a cycle-level simulator for exploring FTQC system architectures. The simulator models these functions as ",
-"link": "https://arxiv.org/abs/2612.47623",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Q-COORD: Region-Parallel Quantum Circuit Optimization Framework for Distributed Quantum Computing",
-"summary": "arXiv:2612.47985v1 Announce Type: cross Abstract: Distributed quantum computing enables the execution of circuits that exceed the qubit capacity of a single quantum processor. However, efficiently reducing the weighted cost of local and remote gates remains challenging for large-scale quantum circui",
-"link": "https://arxiv.org/abs/2612.47985",
-"source": "rss.arxiv.org"
-},
-{
-"title": "CraneGuard: A Geometric Interference and Clearance Analysis Tool for Multi-Crane Operations on Constrained Construction Sites",
-"summary": "arXiv:2612.48267v1 Announce Type: cross Abstract: Tower crane planning in densely built urban areas requires balancing crane working coverage with safe distances between cranes. However, planners often lack interactive tools for testing crane arrangements and identifying potential conflicts before p",
-"link": "https://arxiv.org/abs/2612.48267",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Descriptional Complexity Aspects of Computationally Complete Matrix Forbidding Grammars",
-"summary": "arXiv:2612.48904v1 Announce Type: new Abstract: Matrix grammars are one of the first approaches ever proposed in regulated rewriting, prescribing that rules have to be applied in a certain order. Semi- conditional grammars introduced the notion of permitting and forbidding con- texts in context-free",
-"link": "https://arxiv.org/abs/2612.48904",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Rotary Transformers Recognize No New Regular Languages",
-"summary": "arXiv:2612.47198v1 Announce Type: cross Abstract: We prove that rotary position embeddings do not change the class of regular languages that a causal Transformer of fixed numerical precision can recognize. This holds for every schedule of algebraic frequencies, and therefore for the standard schedul",
-"link": "https://arxiv.org/abs/2612.47198",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Temporal Logics on Finite Traces: Automata-Theoretic Reasoning and Synthesis",
-"summary": "arXiv:2612.48065v1 Announce Type: cross Abstract: Linear Temporal Logic on finite traces (LTLf) provides a natural declarative language for specifying tasks, constraints, and desired behaviors over finite executions. In this paper, we develop an automata-theoretic approach to reasoning and synthesis",
-"link": "https://arxiv.org/abs/2612.48065",
-"source": "rss.arxiv.org"
-},
-{
-"title": "The Alternation Hierarchy of First-Order Logic on Words is Decidable",
-"summary": "arXiv:2501.14899v3 Announce Type: replace Abstract: We show that for any $i>0$, it is decidable, given a regular language, whether it is expressible in the $\\Sigma_i[<]$ fragment of first-order logic $\\mathrm{FO}[<]$ on ordered positions with letter predicates. The same holds for Boolean combination",
-"link": "https://arxiv.org/abs/2501.14899",
-"source": "rss.arxiv.org"
-},
-{
-"title": "WiGS: WiFi-Informed Gaussian Splatting for Physically Grounded Reconstruction and Relighting",
-"summary": "arXiv:2612.47329v1 Announce Type: cross Abstract: Physically based inverse rendering with Gaussian splatting estimates geometry, materials, and illumination to enable relighting. However, conductors and dielectrics can exhibit similar appearances under limited illumination, leading to ambiguous mate",
-"link": "https://arxiv.org/abs/2612.47329",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Spacetimer: Space-Time Video Reshooting from Correspondence Alone",
-"summary": "arXiv:2612.47338v1 Announce Type: cross Abstract: Video models can reshoot a video along a new camera path, but each output frame still shows the same instant as its input frame. We introduce Spacetimer, which follows a new camera path and a time map (the source instant each output frame shows), ena",
-"link": "https://arxiv.org/abs/2612.47338",
-"source": "rss.arxiv.org"
-},
-{
-"title": "ShaderArt: Image-Conditioned Shader Code Generation with Vision-Language Models",
-"summary": "arXiv:2612.47350v1 Announce Type: cross Abstract: Vision-language models can now translate an image directly into working code, from UI mockups to vector graphics, but one visual domain resists this progress: shaders, the small GPU programs that compute per-pixel color. We show that state-of-the-art",
-"link": "https://arxiv.org/abs/2612.47350",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Horizon4D: Scaling Text-Driven 4D Mesh Generation with Compact Trajectory Voxel Latents",
-"summary": "arXiv:2612.47492v1 Announce Type: cross Abstract: Generating realistic 4D mesh animations from text is a significant challenge in 3D content creation. While recent methods achieve promising results, they struggle to generate spatially and temporally complex motions over long sequences. In this paper",
-"link": "https://arxiv.org/abs/2612.47492",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Learning Nash Equilibria in Unknown Game Trees with Bandit Feedback",
-"summary": "arXiv:2612.47225v1 Announce Type: new Abstract: We study two-player zero-sum extensive-form games in which neither player knows the tree and each sees only its own trajectory and rewards. We propose depth-adaptive FTRL, which sets learning rates from estimated reach probabilities and the number of d",
-"link": "https://arxiv.org/abs/2612.47225",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Improved Budget-Feasible Mechanisms for Submodular Valuations: Beating 4 Deterministically in Linear Time",
-"summary": "arXiv:2612.47310v1 Announce Type: new Abstract: The problem of designing budget-feasible mechanisms (BFMs) for submodular valuation functions has been extensively studied for more than a dozen years. In this NP-hard problem, a buyer aims to procure goods or services from multiple strategic sellers u",
-"link": "https://arxiv.org/abs/2612.47310",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Asymptotically Optimal Epistemic Groupwise Maximin Share Allocations",
-"summary": "arXiv:2612.47461v1 Announce Type: new Abstract: We study the fair allocation of indivisible items when each agent knows her own bundle but not those of the others. Epistemic groupwise maximin share fairness (EGMMS) requires that for every agent, the remaining items can be distributed among the other",
-"link": "https://arxiv.org/abs/2612.47461",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Advancing Revenue Certificates for DSIC Auction Design",
-"summary": "arXiv:2612.47965v1 Announce Type: new Abstract: We study the problem of computing tighter revenue upper bounds for dominant-strategy incentive compatible (DSIC) auctions. We construct scores on each fixed-rival type space and bound their expected feasible maximum by finite sums. A local correction a",
-"link": "https://arxiv.org/abs/2612.47965",
-"source": "rss.arxiv.org"
-},
-{
-"title": "EFX and Pareto Optimality for Personalized Bivalued Goods",
-"summary": "arXiv:2612.48002v1 Announce Type: new Abstract: We study the allocation of indivisible goods when each agent assigns one of two positive values to each good. Both values may depend on the agent. Jin and Tao (arXiv:2507.18251) and Byrka, Malinka, and Ponitka (arXiv:2507.14957) proved that an allocati",
-"link": "https://arxiv.org/abs/2612.48002",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Finishing Is Not Learning: Massive Personalized Learning as a Loop Between Learner, Teacher, and AI",
-"summary": "arXiv:2612.47352v1 Announce Type: new Abstract: Online courses, recommendation feeds, and AI chatbots can each reach millions of learners. Each also has its own sign of success: a lesson watched, another video played, a homework problem answered. None of these shows that anyone has learned. We argue",
-"link": "https://arxiv.org/abs/2612.47352",
-"source": "rss.arxiv.org"
-},
-{
-"title": "\"I Can Make Anything\": How Vibe Coding Shapes Co-Design Dynamics with Children",
-"summary": "arXiv:2612.47427v1 Announce Type: new Abstract: Children in co-design encounter a gap between their design ideas and what they can build. Bridging this gap often required adult technical mediation, which limited children's ability to direct the artifact. We present a five-session exploratory study i",
-"link": "https://arxiv.org/abs/2612.47427",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Spatial Life of Tropes: Embodying Narrative Meaning with Everyday Objects in Mixed Reality",
-"summary": "arXiv:2612.47690v1 Announce Type: new Abstract: Understanding stories is an active, embodied process, yet how bodily actions can convey narrative meaning in Mixed Reality remains underexplored. To bridge this gap, we turn to tropes, narrative schemas whose meanings can be expressed through metaphori",
-"link": "https://arxiv.org/abs/2612.47690",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Configuring AI Learning Peers: How AI Competence and Agency Shape Learning, Relationships, and Collaboration",
-"summary": "arXiv:2612.47716v1 Announce Type: new Abstract: AI agents can participate in collaborative learning as peers, solving problems alongside learners. Such AI peers can differ in the accuracy of their task knowledge (competence) and in how much control they take over shared work (agency). Yet how these ",
-"link": "https://arxiv.org/abs/2612.47716",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Calibration-free fabric wearable motion capture across users and body scales",
-"summary": "arXiv:2612.47891v1 Announce Type: new Abstract: Wearable motion-capture systems require subject-specific calibration and generalize poorly across users and body scales, limiting their use in daily life and across diverse users. We demonstrate calibration-free motion reconstruction using a scalable a",
-"link": "https://arxiv.org/abs/2612.47891",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Reason2Vec: Dense Retrievers Can Teach Themselves with LLM Reasoning",
-"summary": "arXiv:2612.47471v1 Announce Type: new Abstract: Retrievers for reasoning-intensive search get their strongest results by calling a large language model (LLM) for every query, either to write out the reasoning behind the query or to search as an agent. We study whether a dense retriever can instead l",
-"link": "https://arxiv.org/abs/2612.47471",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Query Expansion with Knowledge Graphs via Activation Steering in Dense Retrievers",
-"summary": "arXiv:2612.47634v1 Announce Type: new Abstract: Query expansion helps retrieval by adding external knowledge to the query. Knowledge graphs (KGs) offer such knowledge as individual facts. However, expansion knowledge is often appended to the query. The appended text can dilute the original query and",
-"link": "https://arxiv.org/abs/2612.47634",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Choosing Pseudonym Scope for Text Deduplication",
-"summary": "arXiv:2612.47996v1 Announce Type: new Abstract: Different pseudonyms for the same name can hide shared wording across copies of a court judgment. We test matching on 1,268 judgments and 400 constructed copies. All releases use document-specific pseudonyms. At a similarity cutoff of 0.70, original te",
-"link": "https://arxiv.org/abs/2612.47996",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Replacing Serial Denoising with Parallel Mixtures for Generative Recommendation",
-"summary": "arXiv:2612.48268v1 Announce Type: new Abstract: The dominant generative recommenders rely on serial decoding. They either emit discrete semantic identifiers (SIDs) autoregressively or recover them via multi-step denoising. Discrete diffusion improves generation consistency under bidirectional contex",
-"link": "https://arxiv.org/abs/2612.48268",
-"source": "rss.arxiv.org"
-},
-{
-"title": "CMR: Content-Anchored Selective Memory Retrieval for Long-Sequence Recommendation",
-"summary": "arXiv:2612.48366v1 Announce Type: new Abstract: Long interaction histories are cheap to store and expensive to read. A user's record may hold thousands of entries, most of which bear on none of the next clicks, and every identifier in it is tied to the catalog that issued it. We study next-item pred",
-"link": "https://arxiv.org/abs/2612.48366",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Smoothed OFDM: An Alternative Waveform for Sidelobe Suppression in Wideband Communications",
-"summary": "arXiv:2612.47299v1 Announce Type: new Abstract: In wideband orthogonal frequency division multiplexing (OFDM), the computational cost of many sidelobe suppression methods increases with the number of active subcarriers. Windowed OFDM (W-OFDM) processes only the symbol edges, but extending the roll-o",
-"link": "https://arxiv.org/abs/2612.47299",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Adaptive Greedy-Bayesian PSWF Channel Estimation for Far-Field Wavenumber-Bandlimited MIMO Channels",
-"summary": "arXiv:2612.47481v1 Announce Type: new Abstract: Discrete prolate spheroidal sequences (DPSSs) are an efficient basis for wavenumber-bandlimited MIMO channels. A recent channel estimator based on prolate spheroidal wave functions (PSWF-CE) uses their concentration eigenvalues only to truncate the bas",
-"link": "https://arxiv.org/abs/2612.47481",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Order-Optimal Bounds and Randomized Constructions for Analog Codes with Growing Redundancy",
-"summary": "arXiv:2612.47641v1 Announce Type: new Abstract: We study real linear analog codes against bounded background perturbations and sparse outlying errors. For a real linear code $\\cC$, the parameter $\\Gamma_m(\\cC)$ is crucial to the correction of $\\tau$ outliers and the detection of $\\sigma$ additional ",
-"link": "https://arxiv.org/abs/2612.47641",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Causal Discovery from Batched Marginal Tables: Information loss, sharp thresholds and finite-sample recovery",
-"summary": "arXiv:2612.47709v1 Announce Type: new Abstract: Each batch of independent observations is released as several marginal tables. They share the same rows, but the row identifiers are lost. We prove a uniform two-sided comparison between the Bhattacharyya distance of two such releases and a weighted su",
-"link": "https://arxiv.org/abs/2612.47709",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Neural Calibration of Priors for Circuit-Level Quantum LDPC Decoding",
-"summary": "arXiv:2612.47748v1 Announce Type: new Abstract: We propose a syndrome-conditioned framework for the calibration of priors used in the decoding of error syndromes for quantum low-density parity-check (qLDPC) codes to increase both accuracy and speed. The method exploits a spacetime graph neural netwo",
-"link": "https://arxiv.org/abs/2612.47748",
-"source": "rss.arxiv.org"
-},
-{
-"title": "EchoVerse: Learning a Probabilistic Volume-Time Analog for Echocardiographic Ejection Fraction",
-"summary": "arXiv:2612.47216v1 Announce Type: new Abstract: Bedside diagnosis is probabilistic: how much a finding should revise a prior belief depends not only on its value but on the reliability of the process that produced it. Automated echocardiography often returns left ventricular ejection fraction (EF) a",
-"link": "https://arxiv.org/abs/2612.47216",
-"source": "rss.arxiv.org"
-},
-{
-"title": "CrashBoxNet and CrashBoxSim: A Neural Full-Field Surrogate and an Open Dataset for Progressive Crushing",
-"summary": "arXiv:2612.47239v1 Announce Type: new Abstract: Resource-efficient representation of transient dynamic structural response under axial crushing is challenging for simulations and data-driven models. Nonlinear deformations, progressive folding, and contact are difficult for full-field surrogates, whi",
-"link": "https://arxiv.org/abs/2612.47239",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Lost in Discretization: Which Conservation Laws Survive Gradient Steps?",
-"summary": "arXiv:2612.47272v1 Announce Type: new Abstract: Gradient flow on a deep linear network preserves the Gram differences between adjacent layers, called balances. We prove that the balances determine every continuous local conservation law common to all smooth losses on the product wherever the balance",
-"link": "https://arxiv.org/abs/2612.47272",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Pedagogical RL: Teaching Models to Teach Themselves with Privileged Information",
-"summary": "arXiv:2612.47284v1 Announce Type: new Abstract: Typical LLM post-training algorithms operate $\\textit{on-policy}$, and can therefore be notoriously sample-inefficient on tasks beyond the LLM's capabilities. They rely on $\\textit{privileged information}$ (e.g., labeled final answer or execution feedb",
-"link": "https://arxiv.org/abs/2612.47284",
-"source": "rss.arxiv.org"
-},
-{
-"title": "A Proof Search based Decision Procedure for Pseudo-transitive and Pseudo-dense Modal Logics",
-"summary": "arXiv:2612.48662v1 Announce Type: new Abstract: We consider the classical modal logics that are obtained from $\\mathsf K$ by adding the axiom saying that $\\Box^mA$ implies $\\Box^nA$. Such an axiom is called pseudo-transitive for $m n$. For both cases we present a proof search algorithm using a one-s",
-"link": "https://arxiv.org/abs/2612.48662",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Context-Freeness of Lambek Grammars with Finite Atomic Assumptions",
-"summary": "arXiv:2612.48941v1 Announce Type: new Abstract: We prove that finitely many atomic assumptions \\({p_1,\\ldots,p_k\\seq q}\\), \\(k\\geq1\\), preserve the context-freeness of Lambek grammars, answering a question of Buszkowski. We allow recursive assumptions and also treat the calculus with brackets. To ea",
-"link": "https://arxiv.org/abs/2612.48941",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Tautologies, the liar, and powers of two in a Goldbach-type {\\L}ukasiewicz matrix",
-"summary": "arXiv:2612.47246v1 Announce Type: cross Abstract: In \"{\\L}ukasiewicz's Logics and Prime Numbers\" A. S. Karpenko characterises primes, prime powers, even and odd numbers by finite logical matrices of {\\L}ukasiewicz type, and proposes a matrix whose tautologies should exist exactly for even numbers th",
-"link": "https://arxiv.org/abs/2612.47246",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Fast and Trustworthy Minimum Cost Flows",
-"summary": "arXiv:2612.47309v1 Announce Type: cross Abstract: We present a \\textit{fast and trustworthy} solver for minimum cost flows utilising certificate checking, formal verification of programs and heuristics in common minimum cost flow algorithms. We first use a theorem prover to formally verify the mathe",
-"link": "https://arxiv.org/abs/2612.47309",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Linear Constraint Systems: Operator Satisfiability and Contextuality",
-"summary": "arXiv:2612.47354v1 Announce Type: cross Abstract: Operator satisfiability provides a non-commutative relaxation of classical constraint satisfaction and arises naturally in the study of non-local games. However, its complexity differs sharply from that of the classical problem, even for systems of l",
-"link": "https://arxiv.org/abs/2612.47354",
-"source": "rss.arxiv.org"
-},
-{
-"title": "When cooperative LLM agents self-organize into inefficient societies",
-"summary": "arXiv:2612.47199v1 Announce Type: new Abstract: Large language model (LLM) agents increasingly collaborate on shared tasks and act on behalf of individual users. As these agents interact and self-organize, they face a longstanding problem in social science: individual motivations can become misalign",
-"link": "https://arxiv.org/abs/2612.47199",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Win the Whole, Not Every Individual: Efficient Compression of a Multi-Agent System",
-"summary": "arXiv:2612.47318v1 Announce Type: new Abstract: Multi-agent systems are a powerful paradigm for tackling complex tasks by coordinating specialized large language model (LLM) agents that reason independently toward shared goals. Compared to a single model, hosting multiple foundation models simultane",
-"link": "https://arxiv.org/abs/2612.47318",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Whose Word Is Worth Checking? Verification and Expressed Support in LLM Agent Societies",
-"summary": "arXiv:2612.47323v1 Announce Type: new Abstract: Prior work shows how large language model agents weigh conflicting reports. Whose claims will they pay to verify, and what do they say when they skip verification? We varied six speaker attributes across 4,992 pairs of simulated towns. In each pair, th",
-"link": "https://arxiv.org/abs/2612.47323",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Once the Model Reasons, Multi-Agent Structure Adds Little over Majority Voting",
-"summary": "arXiv:2612.47592v1 Announce Type: new Abstract: When several calls to one language model answer the same question, how much does coordination add over majority voting? Many comparisons change the model, the agents and the budget together. We vary the reasoning effort of gpt-5-nano from minimal to hi",
-"link": "https://arxiv.org/abs/2612.47592",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Strategic Deception in Human--AI Multiagent Systems",
-"summary": "arXiv:2612.47633v1 Announce Type: new Abstract: In environments where agents pursue competing goals, success depends not only on what they say, but also on how they communicate, deceive, and influence others. Large language models can produce convincing social behavior, yet it remains unclear whethe",
-"link": "https://arxiv.org/abs/2612.47633",
-"source": "rss.arxiv.org"
-},
-{
-"title": "ProCal-Omni: Zero-Eviction Calibration for Duration-Driven Modality Starvation in Audio-Visual LLMs",
-"summary": "arXiv:2612.48325v1 Announce Type: new Abstract: Audio-visual Omnimodal Large Language Models (Omni-LLMs) pair linear acoustic streams with capped visual frame budgets. This tokenization asymmetry reverses modality dominance across clip duration. Dense visual patches dilute sparse speech cues in shor",
-"link": "https://arxiv.org/abs/2612.48325",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Compiling Omni-Modality via Unified Programmatic Representation",
-"summary": "arXiv:2612.48314v1 Announce Type: cross Abstract: Multimodal large language models are moving toward omni-modality, where a system comprehends and generates content across arbitrary combinations of modalities. This requires understanding and generation to work in synergy, so that content inferred fr",
-"link": "https://arxiv.org/abs/2612.48314",
-"source": "rss.arxiv.org"
-},
-{
-"title": "GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations",
-"summary": "arXiv:2612.48515v1 Announce Type: cross Abstract: In this report, we introduce GroovaMusic, an end-to-end music generation agent comprising two components: Composer and Producer. Composer, an automated inference harness, converts multimodal user requests into model-specific style prompts and structu",
-"link": "https://arxiv.org/abs/2612.48515",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Divide and Conquer: Mixture-of-Bottleneck Experts in Informative Ordinal Space for Video-based Multimodal Sentiment Analysis",
-"summary": "arXiv:2609.18470v3 Announce Type: replace Abstract: Video-based multimodal sentiment analysis (MSA) combines textual, acoustic, and visual information from videos of people speaking. However, existing methods often treat sentiment prediction as a single task and do not fully account for the differen",
-"link": "https://arxiv.org/abs/2609.18470",
-"source": "rss.arxiv.org"
-},
-{
-"title": "TIGeR: Unifying Text-to-Image Generation and Retrieval with Large Multimodal Models",
-"summary": "arXiv:2406.05814v3 Announce Type: replace-cross Abstract: How humans can effectively and efficiently acquire images has always been a perennial question. A classic solution is text-to-image retrieval from an existing database; however, the limited database typically lacks creativity. By contrast, re",
-"link": "https://arxiv.org/abs/2406.05814",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Robust $H(\\mathrm{div})$-Conforming Splitting Schemes for the Incompressible Navier--Stokes Equations",
-"summary": "arXiv:2612.47581v1 Announce Type: cross Abstract: This work establishes a higher-order $H(\\mathrm{div})$-conforming consistent splitting method for the incompressible Navier--Stokes equations. The formulation combines Raviart--Thomas finite elements for the velocity with a discontinuous pressure app",
-"link": "https://arxiv.org/abs/2612.47581",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Effect of genuine diversity-driven multiobjectivisation of individual-level operator selection in single-objective SHADE",
-"summary": "arXiv:2612.47740v1 Announce Type: cross Abstract: Differential Evolution algorithms are susceptible to premature population convergence due to loss of diversity. Although adaptive operator selection can mitigate this issue, balancing fitness improvement and diversity preservation remains challenging",
-"link": "https://arxiv.org/abs/2612.47740",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Boosting FP64 Linear Algebra on Intel Xeon with AMX via the Ozaki-II Scheme",
-"summary": "arXiv:2612.49098v1 Announce Type: cross Abstract: Dense linear algebra on Intel Xeon processors has long relied on AVX-512 for double-precision (FP64) arithmetic. A dual-socket server with two 32-core Xeon Gold 6548Y+ processors peaks at 5.12 TFLOPS at the base clock, of which oneMKL sustains 4.05 T",
-"link": "https://arxiv.org/abs/2612.49098",
-"source": "rss.arxiv.org"
-},
-{
-"title": "QuasiP: A COCO-Based Toolbox for Continuation of Quasi-periodic Solutions in Nonlinear ODEs",
-"summary": "arXiv:2612.47197v1 Announce Type: new Abstract: We introduce a COCO-based toolbox for numerical continuation of quasi-periodic solutions in first and second-order nonlinear ODEs. It enables the computation of quasi-periodic solution branches with torus-doubling characteristics for both autonomous an",
-"link": "https://arxiv.org/abs/2612.47197",
-"source": "rss.arxiv.org"
-},
-{
-"title": "The shape perturbation approach for microscopic geometrical random variations in the stochastic homogenization of elastic materials",
-"summary": "arXiv:2612.47262v1 Announce Type: new Abstract: We are concerned with the quantification of shape uncertainty in the microstructure of composite materials. We consider a porous material, where the individual holes are randomly perturbed but the underlying statistics is periodic. We linearize the eff",
-"link": "https://arxiv.org/abs/2612.47262",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Sparse by design: block preconditioners for gated extreme learning machines",
-"summary": "arXiv:2612.47275v1 Announce Type: new Abstract: Extreme learning machines (ELMs) reduce the training of a physics-informed network for a linear differential problem to a single linear least-squares problem. The resulting matrix is dense and ill-conditioned, hence difficult to solve: a dense factoriz",
-"link": "https://arxiv.org/abs/2612.47275",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Asymptotic convergence of nonlinear GMRES: sharp rates and irregular residual behavior",
-"summary": "arXiv:2612.47292v1 Announce Type: new Abstract: To address the open problem of characterizing the asymptotic convergence of extrapolation methods, we study nonlinear GMRES near a solution and show that its long-term convergence can be considerably more subtle than its step-by-step residual minimizat",
-"link": "https://arxiv.org/abs/2612.47292",
-"source": "rss.arxiv.org"
-},
-{
-"title": "A propagation condition for uniform boundary observability of semi-discrete wave equations in one dimension",
-"summary": "arXiv:2612.47355v1 Announce Type: new Abstract: We study which space semi-discretizations of the one-dimensional wave equation are uniformly observable from the boundary when the mesh is refined. We take a nodal approach that considers schemes with one repeated cell, and we prove general theorems ba",
-"link": "https://arxiv.org/abs/2612.47355",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Synchronous Cooperation of Optimizers: A method-agnostic framework for hybridizing population-based optimization methods",
-"summary": "arXiv:2612.47271v1 Announce Type: new Abstract: Most hybrid metaheuristics are tailored to specific optimization method combinations. In this paper we study Synchronous Cooperation of Optimizers (SynCO), a novel parameter-free scheme implemented as part of the Python library Indago, that combines co",
-"link": "https://arxiv.org/abs/2612.47271",
-"source": "rss.arxiv.org"
-},
-{
-"title": "StreamDNA: Zero-Retrain Scaling, Activity-Normalized Plasticity, and Event-Driven Metabolic Digital Phylogeny from a 1-KB Two-Cell Genome",
-"summary": "arXiv:2612.47639v1 Announce Type: new Abstract: Can an evolved local learning rule transfer to larger networks and unfamiliar bodies without retraining? We study five generations of StreamDNA using three evolutionary seeds per arm. Widening a frozen 2,560-byte rule from 64 to 2,048 units per hidden ",
-"link": "https://arxiv.org/abs/2612.47639",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Quantum-Inspired Optimization for Heterogeneous Drone Swarm Allocation in Complex Mountainous Terrain",
-"summary": "arXiv:2612.48063v1 Announce Type: new Abstract: Coordinated deployment of heterogeneous uncrewed aerial vehicle (UAV) swarms for suppression of enemy air defenses (SEAD) requires solving two tightly coupled problems: generating terrain-masked flight trajectories through mountainous topography and al",
-"link": "https://arxiv.org/abs/2612.48063",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Fully asynchronous simulation of sparse spiking networks",
-"summary": "arXiv:2612.48624v1 Announce Type: new Abstract: Conventional Spiking Neural Network (SNN) simulators use a globally synchronised, time-stepped execution model: neuron states advance in discrete time steps, after which spikes generated during the step are communicated to all connected neurons before ",
-"link": "https://arxiv.org/abs/2612.48624",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Version Fencing and Cost Bounds for Long-Lived Connection Migration Under Topology Churn",
-"summary": "arXiv:2612.47554v1 Announce Type: new Abstract: Cloud-native gateways carry millions of WebSocket connections holding session state on back-end instances. When autoscaling, rolling updates or failures change the instance set, consistent-hash ownership moves and some connections must migrate, yet mes",
-"link": "https://arxiv.org/abs/2612.47554",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Precise Measurement of Real-Time Video Conferencing User Experience with Only Volumetric Characteristics",
-"summary": "arXiv:2612.47700v1 Announce Type: new Abstract: Video conferencing platforms have become essential tools for remote collaboration and online meetings in business, education, and personal settings. Network operators and enterprise IT departments are increasingly demanding visibility into the user exp",
-"link": "https://arxiv.org/abs/2612.47700",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Learning Restless Matchings: Dynamic-Oracle Regret and Efficient Approximation",
-"summary": "arXiv:2612.47885v1 Announce Type: new Abstract: We propose Cyclic-Cover Match (CCM) for learning to assign users to channels whose independent Markov states evolve even when unobserved. CCM repeatedly plays matchings that cover all edges, estimates their transition laws, and uses the estimates to pl",
-"link": "https://arxiv.org/abs/2612.47885",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Toward Efficient LLM Agents for Emulator-Based Network Experiment Automation",
-"summary": "arXiv:2612.48025v1 Announce Type: new Abstract: Agent-driven scientific experimentation is emerging across domains such as chemistry, biology, and materials, yet each tool class imposes its own execution discipline. Network experimentation requires more than one-shot topology or configuration synthe",
-"link": "https://arxiv.org/abs/2612.48025",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Silent Mixed-Record Linkage in Network Security Telemetry: Packet-Truth Evaluation of Flow and Alert Correlation Under Observability Contracts",
-"summary": "arXiv:2612.48033v1 Announce Type: new Abstract: Network monitoring and security operations routinely join flow-export records with intrusion-detection alerts and treat a single surviving match as a same-session label. Export interfaces leave cross-source session identity to implementations, so ident",
-"link": "https://arxiv.org/abs/2612.48033",
 "source": "rss.arxiv.org"
 }
 ]
