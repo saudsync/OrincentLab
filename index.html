@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>OrincentLab</title>
 <style>
-:root{--paper:#f3f7fb;--line:#d5e2ef;--ink:#17336b;--margin:#d9485f;--box:#fff;--on:#fff;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--paper:#14233a;--line:#24395a;--ink:#e3edfb;--margin:#ff8093;--box:#1c2f4b;--on:#14233a;color-scheme:dark}}
+:root{--paper:#efe6d0;--line:#dccfae;--ink:#2b2418;--margin:#a8321f;--box:#fbf6e8;--on:#fbf6e8;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--paper:#15130f;--line:#2c2820;--ink:#eadfc4;--margin:#e8705a;--box:#211e17;--on:#15130f;color-scheme:dark}}
 *{box-sizing:border-box}
-body{margin:0;height:100dvh;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font:16px/28px Georgia,serif}
+body{margin:0;height:100dvh;display:flex;flex-direction:column;background:var(--paper);color:var(--ink);font:16px/28px "Courier New",monospace}
 header,nav,.row{display:flex;gap:8px;padding:8px 12px}
 header{justify-content:space-between;border-bottom:2px solid var(--margin)}
 h1{margin:0;font-size:24px}
@@ -26,17 +26,27 @@ section.show{display:flex;flex-direction:column;gap:8px}
 textarea{width:100%;min-height:84px}
 progress{width:100%}
 pre{white-space:pre-wrap;margin:0}
+h1{letter-spacing:2px;text-transform:uppercase}
+nav{gap:4px}nav button{padding:6px 2px;font-size:13px}
+.case{background:var(--box);border:1px solid var(--line);border-left:5px solid var(--margin);padding:8px 10px}
+.case b{text-transform:uppercase}.warn{color:var(--margin)}.case button{margin:6px 8px 0 0}
 </style>
 </head>
 <body>
 <header><h1>OrincentLab</h1><span id="stat">Nothing taught yet</span></header>
 <nav>
-<button data-t="chat" aria-pressed="true">Chat</button>
-<button data-t="teach" aria-pressed="false">Teach</button>
-<button data-t="train" aria-pressed="false">Upgrade</button>
-<button data-t="coin" aria-pressed="false">Crypto</button>
+<button data-t="hunt" aria-pressed="true">Hunt</button>
+<button data-t="chat" aria-pressed="false">Ask</button>
+<button data-t="teach" aria-pressed="false">Evidence</button>
+<button data-t="train" aria-pressed="false">Train</button>
+<button data-t="coin" aria-pressed="false">Desk</button>
 </nav>
-<section id="chat" class="show">
+<section id="hunt" class="show">
+<p>Open cases from the top 250 coins. A lead is something to investigate, not a reason to buy.</p>
+<div id="when"></div>
+<div id="cases"></div>
+</section>
+<section id="chat">
 <div id="log" aria-live="polite"></div>
 <div class="row"><input id="msg" placeholder="Ask, calculate, or type: help"><button id="send" class="main">Send</button></div>
 </section>
@@ -237,9 +247,31 @@ async function crawl(start,count,seen,onPage,keepGoing){
 //UI
 const $=id=>document.getElementById(id);
 function stat(){$("stat").textContent=data.qa.length+" answers, "+(data.notes.length+feed.length)+" notes"}
+let leads=[];
+async function loadCases(get){const l=await get("leads.json");if(l){leads=l.coins;$("when").textContent="Last hunt: "+new Date(l.at).toLocaleString()}drawCases()}
+const caseScore=c=>c.clues.reduce((t,k)=>t+((data.taste||{})[k]||0),c.clues.length-c.warnings.length);
+function drawCases(){
+  const box=$("cases");box.textContent="";
+  if(!leads.length){box.textContent="No cases yet. They appear after the Learn workflow runs on GitHub.";return}
+  const add=(to,tag,text,cls)=>{const e=document.createElement(tag);e.textContent=text;if(cls)e.className=cls;to.append(e);return e};
+  const junk=data.junk||[];
+  for(const c of leads.filter(x=>!junk.includes(x.id)).sort((a,b)=>caseScore(b)-caseScore(a)).slice(0,15)){
+    const card=add(box,"div","","case");
+    add(card,"b",c.name);add(card,"div","Rs "+c.price.toLocaleString("en-IN")+", 24h "+c.day.toFixed(1)+"%, 7d "+c.week.toFixed(1)+"%");
+    add(card,"div","Clues: "+c.clues.join(", "));
+    if(c.warnings.length)add(card,"div","Warning: "+c.warnings.join(", "),"warn");
+    for(const[label,v]of[["Interesting",1],["Junk",-1]])add(card,"button",label).onclick=()=>{
+      data.taste=data.taste||{};for(const k of c.clues)data.taste[k]=(data.taste[k]||0)+v;
+      if(v<0)data.junk=junk.concat(c.id).slice(-100);
+      else{const note="Case "+c.name+". Marked interesting. Clues: "+c.clues.join(", ")+". Warnings: "+(c.warnings.join(", ")||"none")+".";if(!data.notes.includes(note))data.notes.push(note)}
+      persist();drawCases();
+    };
+  }
+}
 async function loadRepo(){
   const get=async f=>{try{const r=await fetch("knowledge/"+f,{cache:"no-cache"});return r.ok?await r.json():null}catch(e){return null}};
   const items=await get("data.json"),brain=await get("brain.json");
+  await loadCases(get);
   if(items)feed=items.map(i=>i.title+" ["+i.source+"]. "+i.summary);
   if(brain&&(!net||net.fromRepo))net=brain;
   stat();

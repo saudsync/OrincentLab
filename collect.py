@@ -59,8 +59,34 @@ def fetch(url):
 def load(path, default):
     return json.load(open(path)) if os.path.exists(path) else default
 
+def judge(c):
+    day = c.get("price_change_percentage_24h_in_currency") or 0
+    week = c.get("price_change_percentage_7d_in_currency") or 0
+    turnover = (c.get("total_volume") or 0) / (c.get("market_cap") or 1)
+    clues, warnings = [], []
+    if turnover > 0.15: clues.append("heavy trading")
+    if day > 8: clues.append("jumped today")
+    if week > 20: clues.append("strong week")
+    if day < -10: clues.append("sharp drop")
+    if day > 25 or week > 60: warnings.append("very fast rise, pump and dump risk")
+    if turnover > 1: warnings.append("volume above market value")
+    if (c.get("market_cap_rank") or 999) > 150: warnings.append("smaller coin")
+    return {"id": c["id"], "name": c["name"], "price": c.get("current_price") or 0,
+            "day": day, "week": week, "clues": clues, "warnings": warnings}
+
+def hunt():
+    url = ("https://api.coingecko.com/api/v3/coins/markets?vs_currency=inr&order=market_cap_desc"
+           "&per_page=250&page=1&price_change_percentage=24h,7d")
+    try:
+        coins = [j for j in map(judge, json.loads(fetch(url))) if j["clues"]]
+        json.dump({"at": int(time.time() * 1000), "coins": coins}, open("knowledge/leads.json", "w"))
+        print(len(coins), "crypto leads")
+    except Exception as error:
+        print("Hunt failed, keeping old leads:", error)
+
 def main():
     os.makedirs("knowledge", exist_ok=True)
+    hunt()
     state = load("knowledge/state.json", {"next": 0})
     items = load("knowledge/data.json", [])
     urls, seen = sources(), {i["link"] for i in items}
