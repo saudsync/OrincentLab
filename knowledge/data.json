@@ -1,5 +1,803 @@
 [
 {
+"title": "MontageBench: Can Agents Recreate Applications from Screen Recordings Alone?",
+"summary": "arXiv:2612.49163v1 Announce Type: new Abstract: Coding agents now build complete applications; recreating one tests whether they also understand software. Existing benchmarks, however, either let agents query a reference or rebuild one page from one video; neither tests recreation from screen record",
+"link": "https://arxiv.org/abs/2612.49163",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Beyond the Kernel: An Empirical Study of Sliding-Window Attention Defects in LLM Inference Engines",
+"summary": "arXiv:2612.49167v1 Announce Type: new Abstract: Sliding-window attention and attention sinks have become standard in open-weight language models, and every major inference engine has had to retrofit them into its kernels, key-value caches and speculative decoding paths. We report what is, to our kno",
+"link": "https://arxiv.org/abs/2612.49167",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Framed or Unframed? What D-POAF Adds to AI Coding Agents: Context, Traceability and Governed Adaptation",
+"summary": "arXiv:2612.49169v1 Announce Type: new Abstract: AI coding agents can deliver functional code from brief prompts, but organisations also need traceable decisions, verification records, and governed adaptation. We evaluate four D-POAF phases on two author-designed Python projects with frozen hidden te",
+"link": "https://arxiv.org/abs/2612.49169",
+"source": "rss.arxiv.org"
+},
+{
+"title": "My Code vs. Our Code: The Many Facets of Code Quality Across Individual and Team Contexts",
+"summary": "arXiv:2612.49242v1 Announce Type: new Abstract: Code quality is fundamental to software engineering, yet its multidimensional nature makes it difficult to define and measure. As artificial intelligence (AI) expands our capacity to produce software, understanding which quality attributes are associat",
+"link": "https://arxiv.org/abs/2612.49242",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Information Placement and Collective Inference in Networks",
+"summary": "arXiv:2612.49798v1 Announce Type: new Abstract: Collective inference depends not only on how agents are connected, but also on where their information is located. We investigate this relationship in decentralized inference, where agents exchange private information to estimate a shared hidden state.",
+"link": "https://arxiv.org/abs/2612.49798",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Competing for Communities: Strategic Seeding of Rival Contagions on Block-Structured Random Networks",
+"summary": "arXiv:2612.49570v1 Announce Type: cross Abstract: Political parties, public-health agencies and firms often allocate outreach across communities rather than across individuals. We study two rivals who split seeding budgets across the communities of a sparse stochastic block model, after which their ",
+"link": "https://arxiv.org/abs/2612.49570",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Parallax: Simulating Organizational AI Adoption Across Many Worlds",
+"summary": "arXiv:2612.30254v2 Announce Type: replace-cross Abstract: When leaders introduce an intervention, such as a new incentive, policy or tool, its effect on behaviour is difficult to predict. Large language model (LLM) agent simulations have been proposed as one way to explore such questions, yet it rem",
+"link": "https://arxiv.org/abs/2612.30254",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Guaranteeing System-Level Properties in Genetic Circuits with Feedback",
+"summary": "arXiv:2612.49234v1 Announce Type: new Abstract: Synthetic genetic circuits are engineered by connecting modules together by their inputs and outputs. Shared cellular resources required for gene expression, however, create unwanted coupling between modules, leading to implicit feedback. Hence, even c",
+"link": "https://arxiv.org/abs/2612.49234",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Time-Consistent Moment Certificates for Chance-Constrained Stopping",
+"summary": "arXiv:2612.49261v1 Announce Type: new Abstract: We study finite Markov decision processes with binary continue/stop actions under a probabilistic budget constraint on the cumulative cost before stopping. To avoid intractable distributional analysis, we develop a tractable, distribution-free certific",
+"link": "https://arxiv.org/abs/2612.49261",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Microwave Inactivation of Respiratory Viruses: An Overall Assessment",
+"summary": "arXiv:2612.49423v1 Announce Type: new Abstract: The possibility of inactivating airborne respiratory viruses (such as H1N1 and H3N2, followed by the much more damaging SARS-CoV-2), has created a significant interest. The early papers (2009) by Taiwan University assumed a Structure Resonant Energy Tr",
+"link": "https://arxiv.org/abs/2612.49423",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Stochastic Model Predictive Control with Bilinear Gaussian Process-Koopman Models",
+"summary": "arXiv:2612.49444v1 Announce Type: new Abstract: Gaussian Process (GP) models provide principled uncertainty quantification for learning-based control, but multi-step prediction is computationally expensive and generally results in non-Gaussian distributions. GP-Koopman models avoid this by placing G",
+"link": "https://arxiv.org/abs/2612.49444",
+"source": "rss.arxiv.org"
+},
+{
+"title": "From One Request to a Planning Report: A Multi-Agent LLM Workflow for Large-Load Interconnection Studies across Steady-State, Phasor and EMT Tools",
+"summary": "arXiv:2612.49457v1 Announce Type: new Abstract: Transmission interconnection studies for large loads, such as data center campuses, typically require multiple engineering specialists and simulation tools. This work demonstrates an end-to-end autonomous transmission planning framework driven by large",
+"link": "https://arxiv.org/abs/2612.49457",
+"source": "rss.arxiv.org"
+},
+{
+"title": "An Adaptive Grouped-Heterogeneity Estimator for Cross-Sectional Data",
+"summary": "arXiv:2612.49268v1 Announce Type: new Abstract: This paper proposes a new estimator for cross-sectional regression models in which slope coefficients vary with a discrete covariate whose support may be large. The estimator forms an exponentially weighted average of least squares estimates across val",
+"link": "https://arxiv.org/abs/2612.49268",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Heterogeneous Dynamics and Treatment Effects in Staggered Designs without Parallel Trends",
+"summary": "arXiv:2612.49313v1 Announce Type: new Abstract: Difference-in-differences designs identify treatment effects under parallel trends, an assumption that may fail when units select into treatment timing based on how their untreated outcomes evolve. I study staggered adoption when untreated outcomes fol",
+"link": "https://arxiv.org/abs/2612.49313",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Regularized Demand Inversion with Sampling Zeros",
+"summary": "arXiv:2612.49692v1 Announce Type: new Abstract: Demand estimation often requires inversion of a demand system to recover unobserved product-specific demand shocks. Zero observed market shares make standard inversion undefined. We propose regularized demand inversion, which subtracts a quadratic dema",
+"link": "https://arxiv.org/abs/2612.49692",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Online Learning with Semiparametric Stochastic Approximation",
+"summary": "arXiv:2612.49820v1 Announce Type: new Abstract: We study online estimation and inference using stochastic gradient descent (SGD) for semiparametric models where observations arrive sequentially. The model combines a finite-dimensional parameter of interest with an infinite-dimensional nuisance funct",
+"link": "https://arxiv.org/abs/2612.49820",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Proxy VARs with Cross-Shock Leakage",
+"summary": "arXiv:2612.50860v1 Announce Type: new Abstract: In proxy VARs, the instruments for different structural shocks are often constructed from the same source, or are measures of policies that are decided jointly. We study identification when instruments for one shock may be correlated with other shocks ",
+"link": "https://arxiv.org/abs/2612.50860",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Markov Perfect Industry Dynamics with Deep Learning",
+"summary": "arXiv:2612.49269v1 Announce Type: new Abstract: Dynamic oligopoly models are central to assessing how competition and government policies shape the evolution of market structure. Their empirical application, however, has been constrained by the computational complexity of solving Markov perfect equi",
+"link": "https://arxiv.org/abs/2612.49269",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Multiskilling Training and Staffing Responses to Automation: Evidence from the Korean Workplace Panel Survey, 2015-2023",
+"summary": "arXiv:2612.49505v1 Announce Type: new Abstract: Do establishments that train workers for multiple tasks respond differently to automation? I link each of 9,760 establishment-year observations in the Korean Workplace Panel Survey for 2017-2023 to the preceding survey wave. Establishments with prior m",
+"link": "https://arxiv.org/abs/2612.49505",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Can GDP Reporting Calendars Make Economic Shocks Appear Delayed? Evidence from Tropical Cyclones and Weather Shocks",
+"summary": "arXiv:2612.49586v1 Announce Type: new Abstract: Matching storms to annual GDP by calendar year can make an immediate fall in output appear a year late. We document the months covered by annual GDP and use storm histories to measure this timing error. In quarterly data for 24 economies, we impose a l",
+"link": "https://arxiv.org/abs/2612.49586",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Degressive Pricing: Theory and Evidence from China's Railways",
+"summary": "arXiv:2612.49602v1 Announce Type: new Abstract: China's 1997 railway pricing rules prescribe degressive pricing. We show that this principle, together with scale consistency and fare boundedness, characterizes a family of power rules on lines with at least four stops. A trip's share of the full-rout",
+"link": "https://arxiv.org/abs/2612.49602",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Homicides, Labor Markets, and Climate Shocks in Ecuador, 2018-2026: Inferential Evidence from a Province-Month Panel",
+"summary": "arXiv:2612.49684v1 Announce Type: new Abstract: This paper examines the relationship between labor market conditions and lethal violence in Ecuador using a balanced panel of 24 provinces and 104 months (January 2018-August 2026). We combine official homicide records, population projections, labor-fo",
+"link": "https://arxiv.org/abs/2612.49684",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Characterizing Core Nonemptiness through Asymptotic Balancedness in TU-Games with Infinitely Many Players",
+"summary": "arXiv:2612.49517v1 Announce Type: new Abstract: This paper studies balancedness, asymptotic balancedness, and core nonemptiness in transferable utility games with infinitely many players, including games with restricted cooperation. We extend the standard notion of balancedness and introduce asympto",
+"link": "https://arxiv.org/abs/2612.49517",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Competitive Agentic Shopping May Hurt Consumers",
+"summary": "arXiv:2612.49572v1 Announce Type: new Abstract: LLM shopping agents can help consumers discover products, assess product fit, and increasingly purchase on their behalf. However, we show that they need not benefit consumers when sellers strategically choose whether to grant agents access and then set",
+"link": "https://arxiv.org/abs/2612.49572",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Optimal Transparency in Graphon Games",
+"summary": "arXiv:2612.49945v1 Announce Type: new Abstract: This paper studies optimal transparency in a graphon extension of the beauty contest model. Agents may differ in whose forecasts they wish to match and how strongly. A policymaker maximizes aggregate forecast accuracy by choosing the precision of her a",
+"link": "https://arxiv.org/abs/2612.49945",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Optimal Performance Ratings under Ability Signaling",
+"summary": "arXiv:2612.50037v1 Announce Type: new Abstract: A principal designs a performance rating to motivate effort from agents with career concerns and private information about their ability. The rating maps an agent's effort to a possibly stochastic signal. The market infers ability from the signal, and ",
+"link": "https://arxiv.org/abs/2612.50037",
+"source": "rss.arxiv.org"
+},
+{
+"title": "How Much of the Teacher Survives? Student Capacity and Transfer Data in Distilling Anti-Spoofing Capability from XLS-R",
+"summary": "arXiv:2612.49651v1 Announce Type: new Abstract: Large self-supervised speech models learn general-purpose representations that, although never trained on spoofed audio, support strong audio deepfake detection. It remains unclear how much of this anti-spoofing capability can be distilled into substan",
+"link": "https://arxiv.org/abs/2612.49651",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Interaction Models: Foundations, Advances, and Opportunities",
+"summary": "arXiv:2612.51085v1 Announce Type: new Abstract: Real-time interaction requires models to continuously process incoming information and adapt their behavior even while speaking or executing tasks. Full-duplex interaction provides the foundation for this capability and raises a central question: When ",
+"link": "https://arxiv.org/abs/2612.51085",
+"source": "rss.arxiv.org"
+},
+{
+"title": "A 60.6 mW 0.386 mm^2 Automatic Speech Recognition Accelerator with K/V Local Token Merging and Phase-Aware Scheduling",
+"summary": "arXiv:2612.50550v1 Announce Type: cross Abstract: Transformer-based models have revolutionized Automatic Speech Recognition (ASR) with high accuracy, but their deployment on edge devices is severely constrained by both the matrix-multiplication workload and data movement. This paper presents a low-p",
+"link": "https://arxiv.org/abs/2612.50550",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Sparse-ILT Densities for Spectroscopy: Recovering Lifetime Distributions in Standard-FOV Clinical PET",
+"summary": "arXiv:2612.49470v1 Announce Type: new Abstract: Positron annihilation lifetime spectroscopy could complement PET imaging within the same acquisition by providing information on tissue oxygenation and molecular-scale structure relevant to cancer characterization, but is challenging on clinical scanne",
+"link": "https://arxiv.org/abs/2612.49470",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Learning from Events: Class-Incremental Object Detection on NPU-Enabled Microcontrollers",
+"summary": "arXiv:2612.50336v1 Announce Type: new Abstract: Event cameras enable energy-efficient visual sensing, yet adapting event-based object detectors to new classes on resource-constrained microcontrollers remains challenging. This work evaluates class-incremental event-based object detection by combining",
+"link": "https://arxiv.org/abs/2612.50336",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Should I Drill or Should I Scan? Optimal Visual Search Strategies in Volumetric Medical Images",
+"summary": "arXiv:2612.49638v1 Announce Type: cross Abstract: Radiologists search through volumetric stacks of image slices for signs of disease. Because reading time is limited, radiologists develop efficient strategies. They scroll through slices while maintaining gaze (drilling), make multiple eye movements ",
+"link": "https://arxiv.org/abs/2612.49638",
+"source": "rss.arxiv.org"
+},
+{
+"title": "SAIS-Net: Structure-Aware Instance Segmentation Network for Robotic Embryo Biopsy",
+"summary": "arXiv:2612.49814v1 Announce Type: cross Abstract: Accurate identification and localization of individual blastomeres and robotic micromanipulation end-effectors are essential for robotic cleavage-stage embryo biopsy in preimplantation genetic testing (PGT). However, dense blastomere overlap, indisti",
+"link": "https://arxiv.org/abs/2612.49814",
+"source": "rss.arxiv.org"
+},
+{
+"title": "OccluAfford: Structure-Aware Affordance Learning for Deformable Object Manipulation under Self-Occlusion",
+"summary": "arXiv:2612.50029v1 Announce Type: cross Abstract: Deformable objects exhibit high degrees of freedom, complex deformations, and frequent self-occlusion during multi-stage manipulation. For relatively large cloth objects, self-occlusion obscures potential grasp regions and their spatial relationships",
+"link": "https://arxiv.org/abs/2612.50029",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Pilot Energy Allocation for Near-Field Physical-Layer Authentication and Range Sensing",
+"summary": "arXiv:2612.49264v1 Announce Type: new Abstract: Near-field physical-layer authentication (PLA) exploits spatial variations in spherical wavefronts to distinguish legitimate transmitters from impersonators. However, the authentication performance depends on the accuracy of both the stored enrollment ",
+"link": "https://arxiv.org/abs/2612.49264",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Wireless Sensing for Sleep Bruxism Monitoring: What Radar Measures and What Needs Validation",
+"summary": "arXiv:2612.49575v1 Announce Type: new Abstract: Sleep bruxism involves jaw-muscle activity during sleep. Grinding moves the jaw and deforms the overlying skin, whereas sustained clenching may involve limited jaw displacement. Facial electrodes can make repeated overnight assessments burdensome. Rada",
+"link": "https://arxiv.org/abs/2612.49575",
+"source": "rss.arxiv.org"
+},
+{
+"title": "3DCKMDiff: Efficient 3D CKM Construction for Low-Altitude Urban Environments via 2D Diffusion and Environmental Fine-Tuning",
+"summary": "arXiv:2612.49670v1 Announce Type: new Abstract: Channel knowledge map (CKM) is a promising technology to enable environment-aware low-altitude wireless networks, by providing location-specific channel priors in complex environments. However, constructing high-quality 3D CKMs for low-altitude applica",
+"link": "https://arxiv.org/abs/2612.49670",
+"source": "rss.arxiv.org"
+},
+{
+"title": "A Review of Interpretable AI for Anti-Jamming and Clutter Suppression in Digital Array Radar",
+"summary": "arXiv:2612.49714v1 Announce Type: new Abstract: Anti-jamming and clutter suppression in digital array radar are increasingly challenged by complex electromagnetic environments and cognitive electronic warfare. The performance of conventional analytical methods is limited by model mismatch, whereas p",
+"link": "https://arxiv.org/abs/2612.49714",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Uniqueness and Optimal Sampling Sets in the Paley--Wiener Space of Cographs",
+"summary": "arXiv:2612.49937v1 Announce Type: new Abstract: We address the calculation of uniqueness sets of bandlimited signals defined on cographs. Exploiting the cotree representation of a cograph, we show that the bandwidth of the Paley--Wiener space propagates through the cotree by subtraction alone, and t",
+"link": "https://arxiv.org/abs/2612.49937",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Integer homology of random flag complexes and bouquets of 3-spheres",
+"summary": "arXiv:2612.49161v1 Announce Type: new Abstract: Let $X(n,p)$ be the flag complex of the Erd\\H{o}s-R\\'enyi graph $G(n,p)$. We prove that for every fixed $\\varepsilon>0$ and $K>0$, if $p\\ge n^{-2/7+\\varepsilon}$ then $H_2(X(n,p);\\mathbb{Z})=0$ with probability at least $1-n^{-K}$. Combined with Malen'",
+"link": "https://arxiv.org/abs/2612.49161",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Improved bounds for multiple covering codes via parity and spectral methods",
+"summary": "arXiv:2612.49172v1 Announce Type: new Abstract: Classical lower bounds count the covering balls, but often lose information about their overlaps. For simple radius-one coverings we combine local parity constraints with the least eigenvalue of a multigraph whose edge multiplicities measure ball inter",
+"link": "https://arxiv.org/abs/2612.49172",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Revisiting the tropical Riemann-Roch theorem",
+"summary": "arXiv:2612.49202v1 Announce Type: new Abstract: In 2007, the author and Norine asked whether the Riemann--Roch formula for graphs could be interpreted as the computation of an Euler characteristic, and whether there is an analogue of Serre duality for graphs. We give a positive answer to both questi",
+"link": "https://arxiv.org/abs/2612.49202",
+"source": "rss.arxiv.org"
+},
+{
+"title": "A proof of Ishikawa's determinant formulas for half-turn symmetric alternating sign matrices",
+"summary": "arXiv:2612.49267v1 Announce Type: new Abstract: Ishikawa conjectured two determinant formulas for the refined enumeration of half-turn symmetric alternating sign matrices, one for even orders and the other for odd orders. We prove both formulas by establishing divisibility properties of a common fam",
+"link": "https://arxiv.org/abs/2612.49267",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Locally Sparse, Globally Complex: Hidden Dimension in Height-Two Posets",
+"summary": "arXiv:2612.49316v1 Announce Type: new Abstract: Deleting comparabilities can increase the dimension of a poset dramatically: the complete bipartite poset $K_{n,n}$ has dimension $2$, but deleting a perfect matching from it produces the standard example $S_n$ of dimension $n$. The \\emph{hidden dimens",
+"link": "https://arxiv.org/abs/2612.49316",
+"source": "rss.arxiv.org"
+},
+{
+"title": "High-Dimensional Geometry and Smoothed Complexity of Frank--Wolfe Dynamics",
+"summary": "arXiv:2612.49211v1 Announce Type: new Abstract: Let $K$ be the convex hull of $m$ points in $\\mathbb{R}^d$. For a variational inequality on $K$, each call to the Frank-Wolfe linear minimization oracle can be implemented by comparing $m$ inner products. How many calls suffice to attain a prescribed a",
+"link": "https://arxiv.org/abs/2612.49211",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Longitudinal Flight-Control Testing of a Fixed-Wing Vehicle Using Predictive Cost Adaptive Control",
+"summary": "arXiv:2612.49248v1 Announce Type: new Abstract: Autopilots for fixed-wing aircraft are typically designed based on linearized aerodynamic models consisting of stability and control derivatives obtained from wind-tunnel testing. The resulting local controllers are then pieced together using gain sche",
+"link": "https://arxiv.org/abs/2612.49248",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Stochastic Convex Optimization with One-Point Feedback Breaking the Cubic Barrier on Every Convex Body",
+"summary": "arXiv:2612.49284v1 Announce Type: new Abstract: How many noisy function values are needed to minimize a convex function of $d$ variables? In the one-point model each query returns a single value with fresh randomness, and only the final recommendation is judged. For unit second moment, Bubeck et al.",
+"link": "https://arxiv.org/abs/2612.49284",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Stepsize-Based Acceleration of Gradient Descent with Unknown Smoothness Constants",
+"summary": "arXiv:2612.49304v1 Announce Type: new Abstract: We study gradient descent with exact gradients for convex optimization under different smoothness assumptions. Our stepsize rules require no prior knowledge of the smoothness constants, the initial distance to a minimizer or the iteration horizon. One ",
+"link": "https://arxiv.org/abs/2612.49304",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Duality and Regularity for the Br\\\"odinger problem",
+"summary": "arXiv:2612.49370v1 Announce Type: new Abstract: We study the Br\\\"odinger problem on the torus \\(\\mathbb T^d\\), which seeks the path law closest in relative entropy to a reference diffusion subject to a prescribed marginal at every time. Using the stochastic control formulation and passing to the lim",
+"link": "https://arxiv.org/abs/2612.49370",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Sharp identification bounds for diffusion rates in cyclic relative measurements",
+"summary": "arXiv:2612.49237v1 Announce Type: new Abstract: Two Brownian sources can exchange diffusion rates without altering the joint observation law. Summing readings round a cycle cancels vertex offsets but not a common field, whose summed response lies at distance \\(\\rho\\) from the reference span. Under a",
+"link": "https://arxiv.org/abs/2612.49237",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Strip confinement probabilities and equilibrium measures for elliptic Ginibre ensembles",
+"summary": "arXiv:2612.49298v1 Announce Type: new Abstract: We determine the planar equilibrium measure of the elliptic Ginibre potential confined in a strip with two arbitrary walls, allowing either wall to be infinite. For the Ginibre case with one hard wall, Armstrong, Serfaty and Zeitouni in 2014 characteri",
+"link": "https://arxiv.org/abs/2612.49298",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Determinantal and Pfaffian representations of $p$-adic eigenvalue correlations",
+"summary": "arXiv:2612.49314v1 Announce Type: new Abstract: We determine when the correlations of the $\\mathbb{Q}_p$-valued eigenvalues of an $n\\times n$ matrix with independent additive Haar entries in $\\mathbb{Z}_p$ admit a determinantal or Pfaffian representation. On every nonempty open ball in $\\mathbb{Z}_p",
+"link": "https://arxiv.org/abs/2612.49314",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Convergence of Stationary Markov Perfect Equilibria in Finite-State Ergodic Games",
+"summary": "arXiv:2612.49337v1 Announce Type: new Abstract: We study the convergence problem in finite-state ergodic mean-field games. Under the Lasry-Lions monotonicity condition, we prove that symmetric stationary Markov perfect equilibria converge to the unique stationary mean-field equilibrium. Although fin",
+"link": "https://arxiv.org/abs/2612.49337",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Cycle statistics of butterfly permutations",
+"summary": "arXiv:2612.49419v1 Announce Type: new Abstract: Butterfly permutations are generated by cyclic block shifts on a rooted tree, and in the binary case they arise from Gaussian elimination with partial pivoting (GEPP) on random butterfly matrices. For prime arity $p$, they form a $p$-Sylow subgroup of ",
+"link": "https://arxiv.org/abs/2612.49419",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Integrated minimum mean-square error and entropic optimal transport",
+"summary": "arXiv:2612.49174v1 Announce Type: new Abstract: For a square-integrable random vector $X$, let $M(X)$ denote the minimum mean-square error (MMSE) in estimating $X$ from $uX+Z$, integrated over $u>0$, where $Z$ is independent standard Gaussian noise. Let $G(X)$ be the maximal Gaussian correlation of ",
+"link": "https://arxiv.org/abs/2612.49174",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Replenishment Timing and the Value of Information Sharing",
+"summary": "arXiv:2612.49223v1 Announce Type: new Abstract: A retailer's replenishment rule determines both when goods arrive and what the supplier can learn from orders. We study how the timing of replenishment responses to demand shapes retailer inventory performance, supplier forecast accuracy, and the value",
+"link": "https://arxiv.org/abs/2612.49223",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Best-arm identification from pooled counts with imperfect matching",
+"summary": "arXiv:2612.49275v1 Announce Type: new Abstract: We study how to identify the better of two treatments when outcomes carry no treatment labels. Each pair of cohorts receives complementary treatment quotas and yields two separate success counts. The Bernoulli gap is constant, but the baseline probabil",
+"link": "https://arxiv.org/abs/2612.49275",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Asymptotic (in)consistency of the method of mixtures and Bayesian plug-in betting",
+"summary": "arXiv:2612.49406v1 Announce Type: new Abstract: The method of mixtures and the plug-in method are two standard ways to construct test supermartingales. We examine the asymptotic (expected) growth rates of the mixture supermartingale and various Bayesian plug-in supermartingales. Under some fairly st",
+"link": "https://arxiv.org/abs/2612.49406",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Can causal inference be fixed?",
+"summary": "arXiv:2612.49417v1 Announce Type: new Abstract: Causal inference is a sprawling topic, and it hard to identify a common thread beyond counterfactualism. %which is not needed \\parencite{dawid2000}. Another common theme is random sampling, with population relative frequency as probability and populati",
+"link": "https://arxiv.org/abs/2612.49417",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Functional ANOVA Regression with a Frozen Tabular Foundation Model",
+"summary": "arXiv:2612.49434v1 Announce Type: cross Abstract: We use a frozen tabular foundation model, Kumo Small, to build a regression model whose predictions can be read directly from a set of curves and surfaces. Each call to Kumo uses one or two predictors. Functional analysis of variance separates the ma",
+"link": "https://arxiv.org/abs/2612.49434",
+"source": "rss.arxiv.org"
+},
+{
+"title": "ChainIT Agentic Complete Commerce: Runtime Provable Identity, Authority, Compliance, and Governed Execution for AI-Initiated Commerce",
+"summary": "arXiv:2612.50030v1 Announce Type: cross Abstract: AI agents can now find products, compare terms and initiate payments for the businesses they serve, but a valid signature or API request does not establish that an agent acted within authority a verified person or organization gave it, against curren",
+"link": "https://arxiv.org/abs/2612.50030",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Optimal Retirement and Annuitization via Stochastic Vitality",
+"summary": "arXiv:2612.49526v1 Announce Type: new Abstract: Traditional lifecycle models commonly rely on age-based mortality laws, which do not fully capture uncertainty in individual health dynamics. This paper develops a vitality-based mortality framework in which death occurs when a latent health reserve is",
+"link": "https://arxiv.org/abs/2612.49526",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Continuous-time informed trading with a back-runner: transaction costs restore Nash",
+"summary": "arXiv:2612.50130v1 Announce Type: new Abstract: We study a Kyle--Back model in which an additional back-runner privately observes a noisy signal of the informed trader's orders, initialized by Yang and Zhu (The Review of Financial Studies, 2020) in the discrete-time context. In Deng et al. (2026), i",
+"link": "https://arxiv.org/abs/2612.50130",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Social Cost of Carbon in a Deterministic Climate-Economy Equilibrium Model",
+"summary": "arXiv:2612.51177v1 Announce Type: new Abstract: What if carbon policy required, starting today, that the atmospheric carbon stock never increase? We study this mandate in a brown-green extension of the climate-economy model of Golosov et al. [\"Optimal taxes on fossil fuel in general equilibrium\", Ec",
+"link": "https://arxiv.org/abs/2612.51177",
+"source": "rss.arxiv.org"
+},
+{
+"title": "The Cost of Waiting When Mean Reversion Fails to Pay What Investors Capture after Execution and Costs",
+"summary": "arXiv:2612.49486v1 Announce Type: cross Abstract: A pairs trade buys one of two similar assets when it appears undervalued and sells the other. It earns a profit if the gap between their prices closes, a movement known as mean reversion. This paper examines how much of such a recovery an investor ca",
+"link": "https://arxiv.org/abs/2612.49486",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Volatility Drag in Short-Maturity Options on Leveraged Exchange-Traded Funds",
+"summary": "arXiv:2612.49610v1 Announce Type: cross Abstract: This paper studies short-maturity options on leveraged exchange-traded funds (LETFs). Although the effect of volatility drag on LETF returns is well understood, less is known about its impact on option prices. We first establish a new scaling rule th",
+"link": "https://arxiv.org/abs/2612.49610",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Real Returns, Misleading Lessons: Experience Mirage in Financial LLM Agents",
+"summary": "arXiv:2612.45911v2 Announce Type: replace-cross Abstract: We identify experience mirage in financial large language model (LLM) agents: even real trading experiences can provide unreliable or harmful guidance. Combining statistical analyses with controlled interventions, our multi-year evaluations a",
+"link": "https://arxiv.org/abs/2612.45911",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Risk and ambiguity in linear credibility",
+"summary": "arXiv:2612.49758v1 Announce Type: new Abstract: In classical linear credibility, one combines two predictors of a policyholder's future risk premium: the collective premium and the individual claim average. In practice, however, the collective premium can be misspecified, historical claims can be af",
+"link": "https://arxiv.org/abs/2612.49758",
+"source": "rss.arxiv.org"
+},
+{
+"title": "IID diversification and convexity of risk measures",
+"summary": "arXiv:2612.50212v1 Announce Type: new Abstract: Convexity and quasi-convexity of risk measures are commonly interpreted as a preference for diversification. The simplest and most natural scenario for diversification is that over a pool of independent and identically distributed (iid) risks, which wi",
+"link": "https://arxiv.org/abs/2612.50212",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Nature Protecting Benchmarks",
+"summary": "arXiv:2612.51027v1 Announce Type: new Abstract: Building on the established framework of EU Climate Benchmarks, this report proposes minimum standards for three voluntary nature benchmarks: the Nature Impact Transition Benchmark (NITB), the Nature Protection Benchmark (NPB)and the Sustainable Nature",
+"link": "https://arxiv.org/abs/2612.51027",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Certifying Backup Quality in Solver Auctions: Optimal Nested Calibration Paths",
+"summary": "arXiv:2612.50316v1 Announce Type: new Abstract: In solver auctions, used by decentralized exchanges such as CoW Protocol, several solvers compete to execute an order. If the best response is not executed, what matters is whether other responses are present and close in quality. The same question ari",
+"link": "https://arxiv.org/abs/2612.50316",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Stability of Linear Models Under Temporal Aggregation",
+"summary": "arXiv:2612.50470v1 Announce Type: new Abstract: Linear factor models dominate the field of empirical asset pricing and are largely considered a successful framework even though testing for model adequacy is uncommon in empirical research. This paper develops a probabilistic argument under the assump",
+"link": "https://arxiv.org/abs/2612.50470",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Asymmetric Zumbach Feedback in Quadratic Hawkes Processes: Stationarity and Crash Barriers",
+"summary": "arXiv:2612.49985v1 Announce Type: new Abstract: We study quadratic Hawkes processes in which rising and falling trends feed activity with different coefficients. With this sign split, an eigenvalue replaces the sum of Hawkes mass and quadratic coefficient. For single-exponential kernels, unpredictab",
+"link": "https://arxiv.org/abs/2612.49985",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Priority Fees and Hedge Design in Cross-Venue Arbitrage between Centralized and Decentralized Exchanges",
+"summary": "arXiv:2612.50312v1 Announce Type: new Abstract: Arbitrage between centralized (CEX) and decentralized (DEX) exchanges is often modelled as if both legs were executed simultaneously at quoted prices. In practice, the CEX leg can be filled immediately, while the DEX leg waits for block inclusion. We s",
+"link": "https://arxiv.org/abs/2612.50312",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Optimal Execution Games with Power-Law Transient Impact",
+"summary": "arXiv:2612.50826v1 Announce Type: new Abstract: We study $N$-player optimal execution games with transient price impact generated by the power-law kernel $K_\\alpha(t)=t^{-\\alpha}$, $\\alpha\\in(0,1)$. In contrast to bounded-kernel models like Obizhaeva-Wang, the power singularity induces an admissible",
+"link": "https://arxiv.org/abs/2612.50826",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Improving Observability of Merchant Vessel Daily Operational Reports using Physics-informed methods and sequential Bayesian estimation",
+"summary": "arXiv:2612.49544v1 Announce Type: new Abstract: Routine daily vessel reports provide a sparse but longitudinal record of propulsion, fuel consumption, loading and environmental conditions. A fundamental question is whether successive daily observations provide sufficient information to assess vessel",
+"link": "https://arxiv.org/abs/2612.49544",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Testing the Proportionality Assumption of an Offset When Exposure Is a Number of Persons: Poisson Regression Controlling for Age and Sex Composition",
+"summary": "arXiv:2612.49718v1 Announce Type: cross Abstract: Entering log exposure as an offset in a count regression assumes that the expected count is proportional to exposure, that is, that the coefficient of log exposure, $b_1$, equals 1. When exposure is a number of persons, such as household size, their ",
+"link": "https://arxiv.org/abs/2612.49718",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Conditional Value-at-Risk Information Gain for Risk-Aware Bayesian Optimal Experimental Design",
+"summary": "arXiv:2612.51162v1 Announce Type: new Abstract: Bayesian optimal experimental design typically maximizes the expected information gain (EIG), which averages the information gain over all possible outcomes. However, a design that is highly informative on average can still have a sizable chance of an ",
+"link": "https://arxiv.org/abs/2612.51162",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Compound Determinant Criteria for Optimal Experimental Design",
+"summary": "arXiv:2612.50308v1 Announce Type: cross Abstract: We identify a class of compound determinant criteria for experimental design that admits a unified theoretical and computational treatment. By taking arithmetic means of generalized variances for parameter systems of the same dimension, we recover th",
+"link": "https://arxiv.org/abs/2612.50308",
+"source": "rss.arxiv.org"
+},
+{
+"title": "A Study of the Nonlinear Dynamics of Alternating Least Squares as Applied to Bayesian Subspace Identification",
+"summary": "arXiv:2612.50603v1 Announce Type: cross Abstract: This report characterizes the nonlinear dynamics associated with the Alternating Least squares approach to Bayesian subspace identification. The fixed points of this dynamics are characterized. The linearized dynamics is then employed to compute the ",
+"link": "https://arxiv.org/abs/2612.50603",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Where curvature matters in adaptive estimation of nested expectations",
+"summary": "arXiv:2612.50848v1 Announce Type: cross Abstract: In nested simulation, a scenario can be sampled repeatedly to estimate its conditional mean. We study how to allocate observations across scenarios when estimating a measure of dispersion. The target is the mean payoff plus the smallest expected conv",
+"link": "https://arxiv.org/abs/2612.50848",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Comment on \"Variance Reduction for Independent Metropolis\"",
+"summary": "arXiv:2612.50989v1 Announce Type: cross Abstract: We explore variance reduction in Independent Metropolis for Binary spaces $\\{0,1\\}^p$ that arise in Bayesian Variable Selection and show that substantial reductions are possible with careful choices of the proposal distribution.",
+"link": "https://arxiv.org/abs/2612.50989",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Fast Total Variation Denoising for Point Process Intensity Estimation",
+"summary": "arXiv:2612.49456v1 Announce Type: new Abstract: We propose a total-variation regularized estimator for point-process intensities that avoids the typical time-binning. For the zeroth-order case, we obtain a weighted one-dimensional TV denoising formulation, enabling efficient computation with existin",
+"link": "https://arxiv.org/abs/2612.49456",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Node--Frequency Spectral Analysis of Multivariate Locally Stationary Graph Processes",
+"summary": "arXiv:2612.49552v1 Announce Type: new Abstract: We propose a formulation of multivariate locally stationary graph processes using node-varying graph filters with coefficients that vary smoothly across the graph. Based on this formulation, we introduce a node-frequency spectral matrix that jointly ch",
+"link": "https://arxiv.org/abs/2612.49552",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Addressing Selection Bias in Stepped Wedge Designs: Application to a Pragmatic Trial for Managing Posttraumatic Stress Disorder",
+"summary": "arXiv:2612.49564v1 Announce Type: new Abstract: In stepped wedge cluster randomized trials, individuals are often enrolled after their cluster's treatment condition is known, and data are available only for the recruited sample. In the TSOS pragmatic trial, implementation of the intervention could i",
+"link": "https://arxiv.org/abs/2612.49564",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Designing Interleaving Experiments for Online Platforms",
+"summary": "arXiv:2612.49622v1 Announce Type: new Abstract: We study interleaving designs as an alternative to standard user-side A/B testing for comparing assortment recommendation algorithms. By merging items from treatment and control assortments into a common display, interleaving leverages within-user comp",
+"link": "https://arxiv.org/abs/2612.49622",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Sufficient Conditions for the Identifiability of Exponential-Family Recognition-Parametrised Models",
+"summary": "arXiv:2612.49199v1 Announce Type: new Abstract: For animals and other agents that experience their environments only through their senses, the most relevant properties of the world are rarely directly measurable. Instead, they must be discovered and tracked from sensory inputs. Statistically, the ob",
+"link": "https://arxiv.org/abs/2612.49199",
+"source": "rss.arxiv.org"
+},
+{
+"title": "A Fast Algorithm for the Most Influential Subset Selection Problem",
+"summary": "arXiv:2612.49371v1 Announce Type: new Abstract: Robustness to small changes in training data is a key aspect of machine learning model trustworthiness. One way to assess such robustness is by the most influential subset selection (MISS) problem. MISS seeks a subset of $k$ training samples whose remo",
+"link": "https://arxiv.org/abs/2612.49371",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Neural Measure Spaces for Bayesian Inverse Problems in Infinite Dimensions",
+"summary": "arXiv:2612.49379v1 Announce Type: new Abstract: In this work we introduce neural measure spaces generated by neural operators, and we use them to approximate probability measures on infinite-dimensional spaces arising in Bayesian inverse problems for partial differential equations with random field ",
+"link": "https://arxiv.org/abs/2612.49379",
+"source": "rss.arxiv.org"
+},
+{
+"title": "Wasserstein guarantees for DDIM with randomized score estimators",
+"summary": "arXiv:2612.49447v1 Announce Type: new Abstract: We study two discretizations of the Ornstein--Uhlenbeck probability flow ODE with randomized score estimators. We bound the Wasserstein distance of order two between the target and the output law of each sampler. Our condition on the conditional covari",
+"link": "https://arxiv.org/abs/2612.49447",
+"source": "rss.arxiv.org"
+},
+{
+"title": "A Coupled-Graph Theory of Foundation-Model Post-Training: Composition, Self-Training, and Inference",
+"summary": "arXiv:2612.49660v1 Announce Type: new Abstract: The order of two fine-tuning stages can change a model's predictions. When a model generates its own training data, each update also changes the distribution that drives the next one. We represent these dependencies in a graph whose interventions read ",
+"link": "https://arxiv.org/abs/2612.49660",
+"source": "rss.arxiv.org"
+},
+{
+"title": "The latest and efficient to treat water is it nanoadsorbents technologies? [closed]",
+"summary": "I want to understand this can anyone help me to find the latest technologies to treat water with heavy metals...what is the best and latest??",
+"link": "https://academia.stackexchange.com/questions/229389/the-latest-and-efficient-to-treat-water-is-it-nanoadsorbents-technologies",
+"source": "academia.stackexchange.com"
+},
+{
+"title": "Seeking PhD Application Advice",
+"summary": "I need help with something: Last year, I applied to a DPhil at Oxford and got an offer, but it was unfunded so I couldn’t go. I’m planning to reapply, but I was wondering if anyone could think this out with me: The department I’m applying for requires two writing samples, do I use the same ones as l",
+"link": "https://academia.stackexchange.com/questions/229387/seeking-phd-application-advice",
+"source": "academia.stackexchange.com"
+},
+{
+"title": "Is it possible to pursue pure mathematical research as a lifelong career without obtaining a tenure-track university position?",
+"summary": "I am an undergraduate mathematics student considering a PhD in pure mathematics or theoretical computer science. I want to pursue fundamental research purely out of intellectual curiosity, without needing to justify its practical or industrial relevance. However, given how competitive tenure-track u",
+"link": "https://academia.stackexchange.com/questions/229382/is-it-possible-to-pursue-pure-mathematical-research-as-a-lifelong-career-without",
+"source": "academia.stackexchange.com"
+},
+{
+"title": "The remnants of my old major (an F and electives in that major) remains in the transcript of my new major. Will this affect me poorly in Masters apps?",
+"summary": "I enrolled to the film department of my university in 2024-2025 academic year. In the second term my previously existing mental health issues finally evolved to major depression for a myriad of reasons. That year, I passed to the second year with an F. I elected to take a gap year instead as whilst ",
+"link": "https://academia.stackexchange.com/questions/229380/the-remnants-of-my-old-major-an-f-and-electives-in-that-major-remains-in-the-t",
+"source": "academia.stackexchange.com"
+},
+{
+"title": "Do you find that exposing to lots of unrelated information could be a disservice to you in the long run when working on your research?",
+"summary": "I read some information online suggesting that exposing ourselves to lots of different information could harm our brain. I wonder if any researchers, professors, lecturers or postgraduate students have been trying to block out extra or unrelated information to help with their work? For instance, onl",
+"link": "https://academia.stackexchange.com/questions/229375/do-you-find-that-exposing-to-lots-of-unrelated-information-could-be-a-disservice",
+"source": "academia.stackexchange.com"
+},
+{
+"title": "How should an autonomous drone decide when to trust visual SLAM over GPS?",
+"summary": "I am affiliated with Zenatech , Inc. which works on autonomous drone technology for enterprise and safety use cases. I am asking this to understand how such claims should be evaluated, not to promote a product. Many AI drone companies describe their systems as \"autonomous\" and \"safe\", but those word",
+"link": "https://ai.stackexchange.com/questions/51923/how-should-an-autonomous-drone-decide-when-to-trust-visual-slam-over-gps",
+"source": "ai.stackexchange.com"
+},
+{
+"title": "Is generalizable prompt optimization possible without relying on another LLM?",
+"summary": "I've spent the past few months developing a local prompt optimization engine based on a hybrid architecture combining NLP, symbolic reasoning, and probabilistic inference. I currently have a working prototype integrated into a Chromium extension, with all processing running locally. While I've achie",
+"link": "https://ai.stackexchange.com/questions/51920/is-generalizable-prompt-optimization-possible-without-relying-on-another-llm",
+"source": "ai.stackexchange.com"
+},
+{
+"title": "Can the token count reported by an LLM API reveal which tokenizer (and model family) it uses?",
+"summary": "I want to understand how much can be learned about a language model from the outside, using only normal, documented API access. Many chat-completion APIs return a token count in the response (for example a usage field with prompt_tokens ). Since different model families use different tokenizers, the",
+"link": "https://ai.stackexchange.com/questions/51919/can-the-token-count-reported-by-an-llm-api-reveal-which-tokenizer-and-model-fam",
+"source": "ai.stackexchange.com"
+},
+{
+"title": "How can I ensure LLM-generated answers are strictly grounded in RAG source documents?",
+"summary": "Closed. This question is not about programming or software development. It is not currently accepting answers. This question does not appear to be about a specific programming problem, a software algorithm, or software tools primarily used by programmers. You can edit the question so it's on-topic o",
+"link": "https://ai.stackexchange.com/questions/51915/how-can-i-ensure-llm-generated-answers-are-strictly-grounded-in-rag-source-docum",
+"source": "ai.stackexchange.com"
+},
+{
+"title": "Can artificial neural networks (ANNs) perform induction (in the philosophical/epistemological sense of the term)?",
+"summary": "Deep learning / artificial neural networks (ANNs) are simply curve fitting / regression (albeit with billions of parameters). Lane & Dyshel, Natural Language Processing in Action §9.1.2: When all is said and done, the deepest of the deep learning models are nothing more than a clever stacking of wha",
+"link": "https://ai.stackexchange.com/questions/51914/can-artificial-neural-networks-anns-perform-induction-in-the-philosophical-ep",
+"source": "ai.stackexchange.com"
+},
+{
+"title": "Inaccessible Account Verification Process for Genuine Device Owners Using Google Find My Device (Find Hub) When Their Mobile Phone Is Lost or Stolen",
+"summary": "FORMAL COMPLAINT AND REQUEST FOR IMPROVEMENT Subject: Inaccessible Account Verification Process for Genuine Device Owners Using Google Find My Device (Find Hub) When Their Mobile Phone Is Lost or Stolen To, Google India Grievance Redressal Team Dear Sir/Madam, I would like to bring your attention to",
+"link": "https://android.stackexchange.com/questions/267169/inaccessible-account-verification-process-for-genuine-device-owners-using-google",
+"source": "android.stackexchange.com"
+},
+{
+"title": "Can Google backup restore SMS and RCS history to a new phone without a factory reset?",
+"summary": "When setting up a new Android phone, Google backup offers to restore SMS history, but the restore prompt seems to appear only during first setup. If the new phone was already set up without restoring, is there a supported way to restore the old phone's SMS and RCS history afterward without factory r",
+"link": "https://android.stackexchange.com/questions/267168/can-google-backup-restore-sms-and-rcs-history-to-a-new-phone-without-a-factory-r",
+"source": "android.stackexchange.com"
+},
+{
+"title": "What can an Android notification listener app actually capture, and what does it miss?",
+"summary": "I am trying to understand the real limits of Android's notification listener access before relying on it for any kind of record-keeping on a phone I own. If an app is granted notification access, does it receive every notification exactly as displayed, including the full message text in messaging ap",
+"link": "https://android.stackexchange.com/questions/267167/what-can-an-android-notification-listener-app-actually-capture-and-what-does-it",
+"source": "android.stackexchange.com"
+},
+{
+"title": "Why do RCS messages in Google Messages sometimes not appear in SMS backup exports?",
+"summary": "I have been testing Android message backup exports and I keep hitting an inconsistency I want to understand properly. Plain SMS and MMS conversations show up in the export as expected. Some RCS conversations that are clearly visible in Google Messages either do not appear at all, or appear with only",
+"link": "https://android.stackexchange.com/questions/267163/why-do-rcs-messages-in-google-messages-sometimes-not-appear-in-sms-backup-export",
+"source": "android.stackexchange.com"
+},
+{
+"title": "Why do scheduled SMS backup exports miss messages, and is there a way to back up texts in real time instead?",
+"summary": "I've been comparing Android SMS backup options and I keep hitting the same gap. Scheduled export tools (the ones that write an XML/CSV file every few hours or once a day) only capture whatever is on the phone at export time. A message that arrives and is deleted before the next scheduled export neve",
+"link": "https://android.stackexchange.com/questions/267159/why-do-scheduled-sms-backup-exports-miss-messages-and-is-there-a-way-to-back-up",
+"source": "android.stackexchange.com"
+},
+{
+"title": "EMP Doomsday backup iPhone [closed]",
+"summary": "I am preparing for a catastrophic EMP event and will add a backup cell phone to my list of items to my Farady bag. It is possible to lose use of a cell phone during an EMP event, as it fries anything with an antennae, including cell phones. I am planning to store a Starlink Mini as internet backup a",
+"link": "https://apple.stackexchange.com/questions/489708/emp-doomsday-backup-iphone",
+"source": "apple.stackexchange.com"
+},
+{
+"title": "rsync command results in one missed time stamp",
+"summary": "El Capitan 10.11 rsync v2.6.9 I ran rsync -rt with source folder on the boot drive (HFS+) and the destination folder on an external exfat formatted drive (connected via USB). The process completed. I glanced through the list of what files and folders written and it looked ok. I then ran the identica",
+"link": "https://apple.stackexchange.com/questions/489706/rsync-command-results-in-one-missed-time-stamp",
+"source": "apple.stackexchange.com"
+},
+{
+"title": "Script SophosRemoval.sh ends with syntax error",
+"summary": "On a new Mac we deleted the Sophos Programm directory instead of using the uninstaller. On this page in the \"What to do?\" section we found the SophosRemoval.sh script to remove Sophos. Unfortunately the script ended with an error: inocybe-2-1:Desktop sennb$ sudo sh SophosRemoval.sh Do you want to pr",
+"link": "https://apple.stackexchange.com/questions/489704/script-sophosremoval-sh-ends-with-syntax-error",
+"source": "apple.stackexchange.com"
+},
+{
+"title": "Upgrading to Specific, Older Version of watchOS",
+"summary": "I have an iPhone 16 Pro Max and an Apple Watch Series 9. I avoided updating past iOS 18 but finally did install iOS 26 at the end of November. After the update, I started receiving notifications on my phone that my watch required an update to work properly and I noticed things like the audio playbac",
+"link": "https://apple.stackexchange.com/questions/489699/upgrading-to-specific-older-version-of-watchos",
+"source": "apple.stackexchange.com"
+},
+{
+"title": "Calendar uses wrong “home” location",
+"summary": "I have long tried to change the default address in iCalendar, to no avail. At some point my neighbour’s address became the default “home” address when I a new appointment listing. (We share a backyard fence on my north / his south property line), his address is on the opposite street due north of us",
+"link": "https://apple.stackexchange.com/questions/489694/calendar-uses-wrong-home-location",
+"source": "apple.stackexchange.com"
+},
+{
+"title": "I purchased aduino pro mini for a project and now when i am trying to upload it shows error and i have only one day to submit and it's not working [duplicate]",
+"summary": "This is the Error message: Sketch uses 2392 bytes (7%) of program storage space. Maximum is 30720 bytes. Global variables use 151 bytes (7%) of dynamic memory, leaving 1897 bytes for local variables. Maximum is 2048 bytes. Error: programmer is not responding Warning: attempt 1 of 10: not in sync: re",
+"link": "https://arduino.stackexchange.com/questions/102350/i-purchased-aduino-pro-mini-for-a-project-and-now-when-i-am-trying-to-upload-it",
+"source": "arduino.stackexchange.com"
+},
+{
+"title": "MPU6050 and ESP32CAM",
+"summary": "When I connect an MPU sensor to my ESP32-CAM, the Wi-Fi immediately disconnects. The ESP32-CAM works perfectly without the MPU. I've tried different wiring methods, with and without a breadboard, but the problem persists. What could be causing this issue, and how can I fix it?",
+"link": "https://arduino.stackexchange.com/questions/102348/mpu6050-and-esp32cam",
+"source": "arduino.stackexchange.com"
+},
+{
+"title": "I'm looking for an inexpensive, small solenoid that can extend the plunger to multiple lengths; where would I find such a thing?",
+"summary": "Adafruit sells a simple push-pull solenoid I am not sure fits my needs. My project requires several small wheels, with no fewer than three such solenoids mounted upon each one's rim; the solenoids must quickly extend and retract to at least eight different positions. Where would I be able to purchas",
+"link": "https://arduino.stackexchange.com/questions/102346/im-looking-for-an-inexpensive-small-solenoid-that-can-extend-the-plunger-to-mu",
+"source": "arduino.stackexchange.com"
+},
+{
+"title": "How do I stop an LED flickering when I power an Arduino project from a USB port?",
+"summary": "I have a small Arduino project with an LED, and the LED flickers when I power the Arduino from a USB port on my computer. The LED is steady when I use a different power source. Why does this happen, and what can I do to stop the flickering? I would like to understand whether it is a power problem, a",
+"link": "https://arduino.stackexchange.com/questions/102343/how-do-i-stop-an-led-flickering-when-i-power-an-arduino-project-from-a-usb-port",
+"source": "arduino.stackexchange.com"
+},
+{
+"title": "Execution stops after a while on Arduino Nano Every & Arduino Nano ESP32",
+"summary": "One of my Arduino boards would stall after a while, not sending text to the serial communication. It looked as if execution had simply stopped. I have reproduced the bug on both an Arduino Nano Every and an Arduino Nano ESP32, with this code: uint16_t deled = 1000; // ms uint16_t derled = 0; int val",
+"link": "https://arduino.stackexchange.com/questions/102336/execution-stops-after-a-while-on-arduino-nano-every-arduino-nano-esp32",
+"source": "arduino.stackexchange.com"
+},
+{
+"title": "Jupiter is not a planet [closed]",
+"summary": "I propose to reconsider the status of Jupiter, it is not a planet or a brown dwarf in its properties, I propose the term \"beige dwarf\" for objects from 10 earth masses to 13 Jupiter masses, I know that this name is similar to another term, but I came up with this name until I found out about this pr",
+"link": "https://astronomy.stackexchange.com/questions/62724/jupiter-is-not-a-planet",
+"source": "astronomy.stackexchange.com"
+},
+{
+"title": "Observer at the core of a collapsing star",
+"summary": "Inspired by this answer https://astronomy.stackexchange.com/a/62720/14434 to the question A Question About the Nature of Black-Hole Singularities I was wondering what we could do with non-static, non-vacuum solutions to the conditions at the core of a collapsing star destined to end up as a black ho",
+"link": "https://astronomy.stackexchange.com/questions/62721/observer-at-the-core-of-a-collapsing-star",
+"source": "astronomy.stackexchange.com"
+},
+{
+"title": "A Question About the Nature of Black-Hole Singularities",
+"summary": "I have been following lectures and documentaries on black holes with great interest. Although I am not an expert in astrophysics or General Relativity, I have a background in engineering and applied mathematics, which encourages me to explore some of the physical and mathematical concepts behind the",
+"link": "https://astronomy.stackexchange.com/questions/62717/a-question-about-the-nature-of-black-hole-singularities",
+"source": "astronomy.stackexchange.com"
+},
+{
+"title": "Planet X and planet Y",
+"summary": "Scientists, I have a few questions about Planet X and Planet Y. Regarding Planet X Does it actually orbit the Sun? I drew 4 positions for the Sun, Planet X and Sedna. About Planet Y Could it have been Triton, now the Neptune’s moon? Or perhaps was it destroyed by the asteroids it attracted? I say th",
+"link": "https://astronomy.stackexchange.com/questions/62712/planet-x-and-planet-y",
+"source": "astronomy.stackexchange.com"
+},
+{
+"title": "Subdwarfs exist due to low metallicity. Is there a category for the reverse with high metallicity?",
+"summary": "Rigil Kentaurus/ Alpha Centauri A is the same spectral type as the Sun, despite being 1.5 solar luminosities in brightness. My understanding is that this is primarily due to higher metallicity, with the extra ~billion years of life also playing a part (although I have also seen people say that spect",
+"link": "https://astronomy.stackexchange.com/questions/62707/subdwarfs-exist-due-to-low-metallicity-is-there-a-category-for-the-reverse-with",
+"source": "astronomy.stackexchange.com"
+},
+{
+"title": "Looking for recent fighter aircraft aerodynamic and mass data",
+"summary": "For my project, I need aerodynamic and mass data for a fighter aircraft, published within the last 10 years. I am going to work on climb simulation. Could anyone point me to an available source? Thanks.",
+"link": "https://aviation.stackexchange.com/questions/117774/looking-for-recent-fighter-aircraft-aerodynamic-and-mass-data",
+"source": "aviation.stackexchange.com"
+},
+{
+"title": "What does the \"continue circling\" in a steady red signal for NORDO aircraft actually mean?",
+"summary": "As the question states, I am wondering what you're actually supposed to do when receiving this signal. We learn the \"continue circling\" phrase by heart, but is there an actual consensus on what that entails? Are you circling at circuit/pattern altitude? Are you going 500ft above circuit/pattern alti",
+"link": "https://aviation.stackexchange.com/questions/117769/what-does-the-continue-circling-in-a-steady-red-signal-for-nordo-aircraft-actu",
+"source": "aviation.stackexchange.com"
+},
+{
+"title": "Symbology on 747-400 hydraulic display",
+"summary": "I have been looking at various pictures of the hydraulic synoptic display on the 747-400 and -8, and I am seeing some symbology at the top of the display in these pictures that appears to appear in different situations, but I can't tell what those situations might be. Note the symbology at the top o",
+"link": "https://aviation.stackexchange.com/questions/117765/symbology-on-747-400-hydraulic-display",
+"source": "aviation.stackexchange.com"
+},
+{
+"title": "What happens to an F-16's hydraulic systems if a wing is damaged?",
+"summary": "Is it in public domain what happens to an F-16 as it loses its wing, i.e. parts of the wing? Does it have valves (flow fuses?) that shut off hydraulic fluid loss, like the F-15? Where are these valves located? How much of its wing can disappear before hydraulic fluid loss is not possible to stop? Do",
+"link": "https://aviation.stackexchange.com/questions/117762/what-happens-to-an-f-16s-hydraulic-systems-if-a-wing-is-damaged",
+"source": "aviation.stackexchange.com"
+},
+{
+"title": "Calculating the center of gravity of a paper airplane",
+"summary": "I'm working on a science fair experiment to test how the center of gravity (CG) affects the pitch, stability, duration, and distance of a paper airplane. The flights will be recorded and analyzed using the OSP Tracker. I want to know how I could apply the CG formula to a paper airplane to first calc",
+"link": "https://aviation.stackexchange.com/questions/117759/calculating-the-center-of-gravity-of-a-paper-airplane",
+"source": "aviation.stackexchange.com"
+},
+{
+"title": "Could someone be infected with HIV-X4 alone?",
+"summary": "HIV uses either CCR5 or CXCR4 cooreceptor to access target cells. CCR5 is expressed on a wider range of cells including T cells and myeloid cells (monocytes, macrophages, and dendritic cells), while CXCR4 is only found on T cells but of a much larger percentage than CCR5 (96% vs 25%). HIV-R5 is typi",
+"link": "https://biology.stackexchange.com/questions/120890/could-someone-be-infected-with-hiv-x4-alone",
+"source": "biology.stackexchange.com"
+},
+{
+"title": "Does any present prokaryote photosynthesise?",
+"summary": "This question comes from my AP bio course: Which of the following is CORRECT about photosynthesis? (A) Light independent reactions occur in thylakoids. (B) Some prokaryotes also make their own food through photosynthesis. (C) Chlorophylls freely diffuse in the stroma of chloroplasts. (D) Electrons a",
+"link": "https://biology.stackexchange.com/questions/120886/does-any-present-prokaryote-photosynthesise",
+"source": "biology.stackexchange.com"
+},
+{
+"title": "How do I make a nurbs path scale inversely along a single axis, using geometry nodes or another technique?",
+"summary": "I am trying to model hair for my character model using nurbs paths with another looped path attached to them, as is detailed in many tutorials, but as I scale the path to make it wider it increases in size along all axes. In real life, hair behaves in the exact opposite way, so I want it to be thinn",
+"link": "https://blender.stackexchange.com/questions/351120/how-do-i-make-a-nurbs-path-scale-inversely-along-a-single-axis-using-geometry-n",
+"source": "blender.stackexchange.com"
+},
+{
+"title": "What is a good way to create the surface of a bowl of noodles",
+"summary": "Is there a good procedural way in blender to create the surface of a noodle bowl that has natural looking noodles curves like in the image above? I've made this current version of the noodle bowl by following CGMatter's Noodles without interesctions tutorial , and while its an amazing technique, The",
+"link": "https://blender.stackexchange.com/questions/351119/what-is-a-good-way-to-create-the-surface-of-a-bowl-of-noodles",
+"source": "blender.stackexchange.com"
+},
+{
+"title": "Artifact Issue with Spherical Layers",
+"summary": "I’m having trouble figuring out why (in Cycles 3.6.0), my traditional setup of a simple layer weight based atmosphere at 1.005 times the size of the texture underneath is causing a crease to form on the planet, especially in the top right of my texture. On the outside of it, it cuts to a very low re",
+"link": "https://blender.stackexchange.com/questions/351117/artifact-issue-with-spherical-layers",
+"source": "blender.stackexchange.com"
+},
+{
+"title": "Wyrmspan - Play a Dragon for Free meaning",
+"summary": "A number of cards and abilities give you the opportunity to \"Play a Dragon from your hand for free\". But we're not actually sure what this means. On pg11 of the rules are additional notes, that have (if anything) confused us further. ABILITIES FOR PLAYING A DRAGON OR CAVE CARD AT A DISCOUNT OR FREE:",
+"link": "https://boardgames.stackexchange.com/questions/65695/wyrmspan-play-a-dragon-for-free-meaning",
+"source": "boardgames.stackexchange.com"
+},
+{
+"title": "Does anyone have a idea which game this card board token belongs to?",
+"summary": "I found this stray token while cleaning up. Does someone know what game it belongs to.",
+"link": "https://boardgames.stackexchange.com/questions/65694/does-anyone-have-a-idea-which-game-this-card-board-token-belongs-to",
+"source": "boardgames.stackexchange.com"
+},
+{
 "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
 "summary": "From making stablecoins part of everyday life to preparing blockchains for quantum computing, crypto executives share their priorities for the year ahead.",
 "link": "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -4000,803 +4798,5 @@
 "summary": "I'm new to illustrator and am having trouble creating a gear shape. I would like for there to be no divide between the teeth and the wheel itself, and would also like to add an outline around only the outside of the shape (drawn in orange). I'm aware of the method of duplicating shapes but trying to",
 "link": "https://graphicdesign.stackexchange.com/questions/172368/how-can-you-remove-parts-of-a-stroke-in-adobe-illustrator-and-add-an-outline-to",
 "source": "graphicdesign.stackexchange.com"
-},
-{
-"title": "Can't get rid of all the background color inside of letters when creating a vector in inkscape",
-"summary": "I'm trying to creating vector in inkscape with no background. I imported the photo,selected, went ti Path/Trace Bitmap, then went over on right and selected Multicolor, then color, selected No bckgrd,Speckles then hit apply.I moved vector image over, selected and deleted original image, moved vector",
-"link": "https://graphicdesign.stackexchange.com/questions/172359/cant-get-rid-of-all-the-background-color-inside-of-letters-when-creating-a-vect",
-"source": "graphicdesign.stackexchange.com"
-},
-{
-"title": "Why do colors look different on screen compared to printed flyers, and how can designers avoid this?",
-"summary": "I often notice that flyer designs look vibrant and accurate on screen, but the final printed output appears darker, duller, or slightly different in color. I understand that screens use RGB and print uses CMYK, but I’m looking for a clearer, practical explanation of what specifically causes these di",
-"link": "https://graphicdesign.stackexchange.com/questions/170827/why-do-colors-look-different-on-screen-compared-to-printed-flyers-and-how-can-d",
-"source": "graphicdesign.stackexchange.com"
-},
-{
-"title": "Illustrator and InDesign give different values when converting between RGB and CMYK",
-"summary": "For context, I'm taking a logo that was originally made for web in RGB and creating a print design with it... so naturally I want to convert the colors to CMYK. Now, when I look at the colors in Illustrator, it very clearly shows one color with both RGB and CMYK values, right? #EDDBAF, which amounts",
-"link": "https://graphicdesign.stackexchange.com/questions/169208/illustrator-and-indesign-give-different-values-when-converting-between-rgb-and-c",
-"source": "graphicdesign.stackexchange.com"
-},
-{
-"title": "How do I remove the background when the same color is part of the image? How do I sharpen the image?",
-"summary": "This logo is going to be used for embroidery. I need the black background removed. I’m newer to photoshop and having a hard time. I have tried using color range but that removes the black that’s in the logo which I need to stay. I also need help sharpening the image. The pool sticks and some lines i",
-"link": "https://graphicdesign.stackexchange.com/questions/167144/how-do-i-remove-the-background-when-the-same-color-is-part-of-the-image-how-do",
-"source": "graphicdesign.stackexchange.com"
-},
-{
-"title": "Do Long-Term Studies Measure Cumulative Tooth-Tissue Loss After Veneer Repairs?",
-"summary": "Do Long-Term Studies of Ceramic Veneers Assess Marginal Microleakage and Bruxism-Related Biomechanical Outcomes? Ceramic laminate veneers are often evaluated through aesthetic results, restoration survival, and reported complications. However, these outcomes do not necessarily establish the long-ter",
-"link": "https://medicalsciences.stackexchange.com/questions/35125/do-long-term-studies-measure-cumulative-tooth-tissue-loss-after-veneer-repairs",
-"source": "health.stackexchange.com"
-},
-{
-"title": "why do multiple health sites say masturbation is safe and harmless along with associating worse effect on moral incorguence?",
-"summary": "There are multiple sites which say masturbation is safe and harmless. Even Australian federal govt. encouraged it (1) But my question is higher orgasm is associated with increase in DHT as shown here (2) Correlation does not prove causation but there is observable documented impact of DHT in libido ",
-"link": "https://medicalsciences.stackexchange.com/questions/35118/why-do-multiple-health-sites-say-masturbation-is-safe-and-harmless-along-with-as",
-"source": "health.stackexchange.com"
-},
-{
-"title": "I need to help Differentiating ACL injury from meniscal pathology on MRI following rotational knee trauma",
-"summary": "I’m an MD–PhD student with an academic interest in the radiological differentiation of acute ligamentous and meniscal injuries following rotational knee trauma. The attached anonymised MRI images demonstrate several interesting features across coronal, sagittal and axial sequences. My preliminary ob",
-"link": "https://medicalsciences.stackexchange.com/questions/35112/i-need-to-help-differentiating-acl-injury-from-meniscal-pathology-on-mri-followi",
-"source": "health.stackexchange.com"
-},
-{
-"title": "Which uncommon, low-dose oral compounds rapidly cross the BBB and clear the human brain within 24 hours?",
-"summary": "(Just to clarify upfront, this is strictly a thought experiment for a sci-fi novel, not medical advice.) I don't come from a medical background, so sorry if I'm not using the exact right terms here. I'm working on a thought experiment for a sci-fi novel where periodic physical pulses reset everyone'",
-"link": "https://medicalsciences.stackexchange.com/questions/35110/which-uncommon-low-dose-oral-compounds-rapidly-cross-the-bbb-and-clear-the-huma",
-"source": "health.stackexchange.com"
-},
-{
-"title": "How is the penetration depth of proton therapy controlled?",
-"summary": "Conventional radiotherapy uses X-rays, which attenuates gradually in human tissues. Proton beams on the other hand stop almost abruptly at a particular depth, where the local radiation dosage reaches the maximum. Such a penetration pattern greatly reduces the collateral damage, but also makes aiming",
-"link": "https://medicalsciences.stackexchange.com/questions/35108/how-is-the-penetration-depth-of-proton-therapy-controlled",
-"source": "health.stackexchange.com"
-},
-{
-"title": "Was the Constitution of 1789 evidence of fraud covering treason in wartime? [closed]",
-"summary": "The answer is painfully obvious when the evidence isn't omitted during the investigation. \"Richard Henry Lee: We live in an enlightened age. People will understand us. To accommodate, has left out the words 9 and 13. Will consent they may be put out. The doctrine of salus populi [is] dangerous. [It]",
-"link": "https://history.stackexchange.com/questions/81523/was-the-constitution-of-1789-evidence-of-fraud-covering-treason-in-wartime",
-"source": "history.stackexchange.com"
-},
-{
-"title": "Why was a slave 30 shekels?",
-"summary": "Exodus indicates a slave that was gored by an ox, the ox is stoned and the master is paid 30 shekels by the owner of the dead ox. Why 30 shekels? Edit, addressing commentators: Book of exodus is the most read book of all time, it has been copied intact/verbatim for nearly 3000 years, lists a price o",
-"link": "https://history.stackexchange.com/questions/81521/why-was-a-slave-30-shekels",
-"source": "history.stackexchange.com"
-},
-{
-"title": "Is this a 125-year-old advertisement for dildos?",
-"summary": "In the April 13, 1901, edition of the National Police Gazette (p. 13, col. 2), I came across the following advertisement for \"Rubber Novelties\" by the Peck Publishing Company of New York. Immediately below it, the same company advertises a book entitled Confessions of a Typewriter , which it describ",
-"link": "https://history.stackexchange.com/questions/81518/is-this-a-125-year-old-advertisement-for-dildos",
-"source": "history.stackexchange.com"
-},
-{
-"title": "Could ancient humans have made computers out of fluidic logic or marbles? [closed]",
-"summary": "In theory, computers could be made out of fluids or marbles. Could a very smart Ancient Egyptian or Roman person have been able invent such a computer? I feel like they could have been used to calculate pyramid building geometry or crop rotation?",
-"link": "https://history.stackexchange.com/questions/81517/could-ancient-humans-have-made-computers-out-of-fluidic-logic-or-marbles",
-"source": "history.stackexchange.com"
-},
-{
-"title": "Is Jim Tully's Beggars of Life (1924) a fictionalized memoir or a genuine autobiography?",
-"summary": "I have been reading firsthand accounts of American hobo culture during the late nineteenth and early twentieth centuries, including Jim Tully's Beggars of Life (1924) and Jack Black's You Can't Win (1926). I was under the impression that Beggars of Life , originally subtitled A Hobo Autobiography , ",
-"link": "https://history.stackexchange.com/questions/81513/is-jim-tullys-beggars-of-life-1924-a-fictionalized-memoir-or-a-genuine-autobi",
-"source": "history.stackexchange.com"
-},
-{
-"title": "Why does every hairdresser tell me my natural hair colour is \"light brown\" when I ask them? [closed]",
-"summary": "In winter, my roots grow out light brown they say. I see dark brown :( and my dad says I'm a brunette, but he's not a hair professional :( How can I find out what my REAL natural hair colour actually is? And what is my actual shade ? natural ? primary ash ?",
-"link": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when",
-"source": "interpersonal.stackexchange.com"
-},
-{
-"title": "After flushing a public toilet should one lift the seat, lid, or neither?",
-"summary": "Does this depend on whether the toilet is a disabled toilet, parents room, or gendered? On one hand if you dont lift anything you prevent people coming in to do something other than expel bodily wastes from dropping objects into the toilet, but most people coming in will have to lift the lid; if you",
-"link": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither",
-"source": "interpersonal.stackexchange.com"
-},
-{
-"title": "How can I gradually move an online romantic relationship with a shy person towards meeting in person?",
-"summary": "I've been romantically texting with Hannah for two years. I'd like to meet her in person for a low-pressure coffee or walk, but she says she's extremely shy about meeting up... or having phone calls, or even sending voice notes. Assuming her shyness is genuine and as debilitating as it appears, how ",
-"link": "https://interpersonal.stackexchange.com/questions/31182/how-can-i-gradually-move-an-online-romantic-relationship-with-a-shy-person-towar",
-"source": "interpersonal.stackexchange.com"
-},
-{
-"title": "Shortened version of Indian names",
-"summary": "I'm more-or-less a country bumpkin who works with quite a few people from India and interact with them on a daily basis. I very much value being polite and always appreciate it when someone asks me if I would like to be addressed as Pete or Peter - I've gotta imagine that if I said, \"most people cal",
-"link": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names",
-"source": "interpersonal.stackexchange.com"
-},
-{
-"title": "How can I get the other person’s consent with a high success rate and take a photo of their outfit?",
-"summary": "I saw that the other person was wearing a really nice shirt, but it wasn’t easy to find. I wanted to add it to my collection, but I was just hoping to take a picture of it. So I tried asking them, “Can I take a picture of this special shirt? (The one you’re wearing.)” But they said no.",
-"link": "https://interpersonal.stackexchange.com/questions/31162/how-can-i-get-the-other-person-s-consent-with-a-high-success-rate-and-take-a-pho",
-"source": "interpersonal.stackexchange.com"
-},
-{
-"title": "How to transmit pulses from RFM95 to an ESP32?",
-"summary": "Would like to use RFM95/ESP32 to transmit 1 to 10 Hz, 5 V pulses to another ESP32 for processing. Only 4 pulses will be required to be counted. HOW?",
-"link": "https://iot.stackexchange.com/questions/8337/how-to-transmit-pulses-from-rfm95-to-an-esp32",
-"source": "iot.stackexchange.com"
-},
-{
-"title": "Ikea DIRAGERA HubS not working with matter would a 3rd party router fix that?",
-"summary": "To start with- I've done ALL the standard troubleshooting (Ikea has that list). I've narrowed it down to my ISP modem which is Telus t3200M. I have tried messing with every setting that's relevant. The only change I've managed, is when pairing, it went from setting up connection and stalling to devi",
-"link": "https://iot.stackexchange.com/questions/8336/ikea-diragera-hubs-not-working-with-matter-would-a-3rd-party-router-fix-that",
-"source": "iot.stackexchange.com"
-},
-{
-"title": "Merlin Slide 600 + Shelley Uni",
-"summary": "After reading the manual, I had the gate installer use the Merlin Slide 600. The plan was to use a Shelly Uni to do the automation. The alternative was to use MyQ, which the forums say that the manufacturer actively blocks attempts at automation. This was the plan. When I got back home, and the inst",
-"link": "https://iot.stackexchange.com/questions/8330/merlin-slide-600-shelley-uni",
-"source": "iot.stackexchange.com"
-},
-{
-"title": "How can I remotely monitor water tank levels using a radar sensor and LoRa?",
-"summary": "I am working on a water-level monitoring system for an overhead water tank. The system needs to measure the level without physical contact with the water and transmit readings over a long distance to a cloud dashboard. I am considering a radar level sensor with LoRa communication. The deployment may",
-"link": "https://iot.stackexchange.com/questions/8329/how-can-i-remotely-monitor-water-tank-levels-using-a-radar-sensor-and-lora",
-"source": "iot.stackexchange.com"
-},
-{
-"title": "Why are the shelleys failing",
-"summary": "I am running H.A. in a NUC and using a ZStick 10 Pro. Things have been running well for a while. All of a sudden, ever Shelley Wave 2PM fails to include and exhibits a brick like behaviour., The interview stops on NodeInfo or ProtocolInfo . Restarting the NUC does nothing Unplugging and replugging t",
-"link": "https://iot.stackexchange.com/questions/8318/why-are-the-shelleys-failing",
-"source": "iot.stackexchange.com"
-},
-{
-"title": "Why did Sir Maurice Byers contend that appellate lawyers should not advocate ‘about what went wrong’ in an inferior court?",
-"summary": "i question the emboldened quotation below. But soon, he was a regular junior to the leonine Sir Maurice Byers, the leading advocate of his generation; and under Byers’ tutelage, Gummow became a fixture in the High Court, especially in intellectual property cases. Years later, in retirement, Gummow r",
-"link": "https://law.stackexchange.com/questions/118236/why-did-sir-maurice-byers-contend-that-appellate-lawyers-should-not-advocate-ab",
-"source": "law.stackexchange.com"
-},
-{
-"title": "What crime(s) in Georgia could carry a sentence of 25 years imprisonment with possibility of parole after 5 years?",
-"summary": "At the end of the 2017 film Baby Driver , which takes place in Atlanta, Georgia, the protagonist, Baby, is sentenced to 25 years in prison with possibility of parole after 5 years. Clearly he was not convicted solely of armed robbery, since under Georgia code 16-8-41(b) , the only possible prison te",
-"link": "https://law.stackexchange.com/questions/118235/what-crimes-in-georgia-could-carry-a-sentence-of-25-years-imprisonment-with-po",
-"source": "law.stackexchange.com"
-},
-{
-"title": "Why do “[a]lmost all appeals have only one or two or, at most, three good issues”?",
-"summary": "I quote “Forget the Windup and Make the Pitch: Some Suggestions for Writing More Persuasive Factums”. The Honourable John. I. Laskin J.A.. The Advocates’ Society Journal (Summer 1999), at p. 11 . Laskin J.A. judged on the Ontario Court of Appeal in Canada from 1994 to 2018. Listing too many issues i",
-"link": "https://law.stackexchange.com/questions/118234/why-do-almost-all-appeals-have-only-one-or-two-or-at-most-three-good-issues",
-"source": "law.stackexchange.com"
-},
-{
-"title": "Do parties to a lawsuit often explicitly argue to a district or circuit court that a Supreme Court precedent was incorrect and should be overruled?",
-"summary": "My understanding is that this is the typically path by which a Supreme Court precedent gets overruled: A district court judge hears a case to which a binding Supreme Court precedent applies. The judge rules in accordance with the precedent. The losing party successfully appeals up to the circuit cou",
-"link": "https://law.stackexchange.com/questions/118229/do-parties-to-a-lawsuit-often-explicitly-argue-to-a-district-or-circuit-court-th",
-"source": "law.stackexchange.com"
-},
-{
-"title": "Investing in exchange-traded fund (ETFs) and 26 USC §1092",
-"summary": "An investor owns shares in a broad-based exchange-traded fund (ETF). He then sells naked calls on a stock that is in that ETF. Does this create a straddle for U.S. income tax purposes? In considering the application of 26 USC §1092(d)(4)(C) , does one consider the ETF or does one look at its individ",
-"link": "https://law.stackexchange.com/questions/118228/investing-in-exchange-traded-fund-etfs-and-26-usc-1092",
-"source": "law.stackexchange.com"
-},
-{
-"title": "Danish & Swedish lyrics",
-"summary": "Could you proofread the Danish text in this video and translate the Danish part into English, please? If the Danish part is incorrect, please provide the corrected part + the English translation. Could you please also transcribe the Swedish part and translate it into English? Happy New Year 📅🔔 https",
-"link": "https://linguistics.stackexchange.com/questions/53959/danish-swedish-lyrics",
-"source": "linguistics.stackexchange.com"
-},
-{
-"title": "use of (the) most",
-"summary": "Suppose a party loses voters to several rivals: 35% go to party A, 30% to B, 21% to C, and the rest elsewhere. Party A got the most votes from the lost voters. Party A got most votes from the lost voters. Most of the lost voters went to party A. The lost voters mostly went to party A. I understand (",
-"link": "https://linguistics.stackexchange.com/questions/53958/use-of-the-most",
-"source": "linguistics.stackexchange.com"
-},
-{
-"title": "Can two words in different languages be absolutely synonymous?",
-"summary": "Research question: Is it possible for two lexical items belonging to different natural languages to have exactly the same semantic content, including all their senses, connotations, pragmatic implications, registers, figurative uses, and context-dependent meanings? I am not asking whether two words ",
-"link": "https://linguistics.stackexchange.com/questions/53951/can-two-words-in-different-languages-be-absolutely-synonymous",
-"source": "linguistics.stackexchange.com"
-},
-{
-"title": "In languages with evidentiality, do people \"lie\" by using the wrong identifier?",
-"summary": "Many languages (e.g. Quechua) mark evidentiality in some way, as with a suffix indicating whether something was directly observed, inferred, hearsay, or something else. Do people lie by using the wrong suffix? E.g. by saying \"Joe took the cookies? [directly observed]\" when, in fact, the speaker only",
-"link": "https://linguistics.stackexchange.com/questions/53950/in-languages-with-evidentiality-do-people-lie-by-using-the-wrong-identifier",
-"source": "linguistics.stackexchange.com"
-},
-{
-"title": "Connotations of \"get\" [migrated]",
-"summary": "I feel the following are the connotations of \" get \" ( wiktionary ): A process which changes states in a relatively mindless, chaotic or random way. The state change is simple, cheap, frequent. Some states are more sticky, stable, irreversible than others. The state change is relatively easy to affe",
-"link": "https://linguistics.stackexchange.com/questions/53949/connotations-of-get",
-"source": "linguistics.stackexchange.com"
-},
-{
-"title": "Set of $n$ such that $g(n)\\ |\\ f(n)$ forms an arithmetic sequence",
-"summary": "$\\newcommand{\\zahlen}{\\mathbb{Z}}$ Consider two nonconstant polynomial $f(x),\\,g(x) \\in \\zahlen[x]$ such that: $$\\exists^\\infty\\ n\\in\\zahlen_+: g(n)\\ |\\ f(n).$$ Prove that there exists an arithmetic sequence $(a_k)_{k=1}^{+\\infty}$ with difference $d>0$ such that $$g(a_k)\\ |\\ f(a_k)\\ \\forall k\\in\\ma",
-"link": "https://math.stackexchange.com/questions/5160488/set-of-n-such-that-gn-fn-forms-an-arithmetic-sequence",
-"source": "math.stackexchange.com"
-},
-{
-"title": "Universal Decimal Identity for $4/n$ in the Erdős–Straus Equation",
-"summary": "In the Erdős–Straus equation $\\frac{4}{n} = \\frac{1}{a} + \\frac{1}{b} + \\frac{1}{c}$ , the classic identity used to solve all even numbers ( $n = 2k$ ) is: $$\\frac{4}{2k} = \\frac{2}{k} = \\frac{1}{k+1} + \\frac{1}{k} + \\frac{1}{k(k+1)}$$ By substituting $\\frac{1}{k} = \\frac{n}{2}$ , this generalizes i",
-"link": "https://math.stackexchange.com/questions/5160485/universal-decimal-identity-for-4-n-in-the-erd%c5%91s-straus-equation",
-"source": "math.stackexchange.com"
-},
-{
-"title": "Alternate or shorter proof?",
-"summary": "Question :- Prove that if a quadrilateral is formed by the intersection of the mid points of a quadrilateral its area will be half of that of the original quadrilateral one method can be using the property that median divided triangle into half areas and it works :- Proceeding by connecting B, D we ",
-"link": "https://math.stackexchange.com/questions/5160484/alternate-or-shorter-proof",
-"source": "math.stackexchange.com"
-},
-{
-"title": "Limit of $a_k/b_k$ for $a_{k+1}=a_kb_k+a_k+b_k,\\ b_{k+1}=b_k^2+2a_k$",
-"summary": "While iterating a small rule on $3\\times 3$ number squares, I arrived at the coupled recurrence $$a_{k+1}=a_kb_k+a_k+b_k,\\qquad b_{k+1}=b_k^2+2a_k,\\qquad a_1=1,\\ b_1=2.$$ The first terms are $a = 1, 5, 41, 1973, \\dots$ and $b = 2, 6, 46, 2198, \\dots$ Numerically, $a_k/b_k \\to L \\approx 0.8977643477$",
-"link": "https://math.stackexchange.com/questions/5160483/limit-of-a-k-b-k-for-a-k1-a-kb-ka-kb-k-b-k1-b-k22a-k",
-"source": "math.stackexchange.com"
-},
-{
-"title": "Why do we need $L^p$ spaces beyond $L^2$?",
-"summary": "I am studying functional analysis, particularly its applications to partial differential equations. I understand that the $L^2$ space has a natural geometric structure arising from its inner product. However, I wonder what motivates mathematicians to introduce the more general spaces $L^p$ . Why is ",
-"link": "https://math.stackexchange.com/questions/5160482/why-do-we-need-lp-spaces-beyond-l2",
-"source": "math.stackexchange.com"
-},
-{
-"title": "Bug in DiscretizeRegion crashes kernel",
-"summary": "This works on version 14.3.0 . x = 45.2`; pts = {{42.09999999999999`, 262.8`}, {44.5`, 262.`}, {45.44721359549996`, 262.77639320225`}, {40.99999999999997`, 265.`}, {46.`, 263.`}, {47.00000000000001`, 265.`}, {45.`, 265.`}, {x, 263.`}, {40, 261}, {48, 261}, {48, 267}, {40, 267}}; BoundaryMeshRegion[p",
-"link": "https://mathematica.stackexchange.com/questions/320266/bug-in-discretizeregion-crashes-kernel",
-"source": "mathematica.stackexchange.com"
-},
-{
-"title": "3D Histogram of United States StackExchange",
-"summary": "I am interested in generating a 3D histogram of the United States, as indicated in Map of United States as a 3D histogram , except for categorical data in which a state is given a height value of one if a state senator sits on a particular senate committee and zero if a particular senator representi",
-"link": "https://mathematica.stackexchange.com/questions/320265/3d-histogram-of-united-states-stackexchange",
-"source": "mathematica.stackexchange.com"
-},
-{
-"title": "DampingFactor in FindRoot",
-"summary": "I have a nasty system of equations, which I am solving with FindRoot , however the convergence is very slow. In the documentation, I have found the option DampingFactor , however it seems poorly documented and I did not understand what it actually does and how it works: can anybody explain?",
-"link": "https://mathematica.stackexchange.com/questions/320260/dampingfactor-in-findroot",
-"source": "mathematica.stackexchange.com"
-},
-{
-"title": "Cayley Formula Proof",
-"summary": "Mathologer posted a visual proof of Cayley's formula for number of labeled trees ( $n^{n-2}$ for $n$ vertices). He establishes a 1 to 1 correspondence between labeled trees where 2 vertices (not necessarily distinct) are chose as start and finish and directed graphs. He outlines the algorithm to go ",
-"link": "https://mathematica.stackexchange.com/questions/320259/cayley-formula-proof",
-"source": "mathematica.stackexchange.com"
-},
-{
-"title": "AppellF1 returns wrong numerical values with no warning",
-"summary": "f = AppellF1[1/3, 1/2, 1/2, 4/3, -2, -1/2]; N[f] (* 0.816779 *) N[f, 20] (* 4.5161562844396671302 *) N[f, 30] (* -3768.12732277863671622502361194 *) The correct value is 0.8171232413345058198782809674... By the standard integral representation, with $s = t^3$ , this is an integral whose integrand is",
-"link": "https://mathematica.stackexchange.com/questions/320256/appellf1-returns-wrong-numerical-values-with-no-warning",
-"source": "mathematica.stackexchange.com"
-},
-{
-"title": "Can I still drive on my tire [closed]",
-"summary": "I hitthe curb and scraped it pulling into my driveway. Is my wheel and rim still able to be driven on?",
-"link": "https://mechanics.stackexchange.com/questions/103610/can-i-still-drive-on-my-tire",
-"source": "mechanics.stackexchange.com"
-},
-{
-"title": "What happened to my car paint?",
-"summary": "I just noticed this today. It only happens on the side mirrors. I wonder if the windshield fluid damaged the paint. I use Rain-X All Season windshield fluid. Any simple DIY tricks I can use to fix it?",
-"link": "https://mechanics.stackexchange.com/questions/103606/what-happened-to-my-car-paint",
-"source": "mechanics.stackexchange.com"
-},
-{
-"title": "Battery dies completely if I turn the car off. Could it be a blown fuse?",
-"summary": "Kia sportage battery goes dead if I turn the car off. But it will get jumped right away. Could it be a blown fuse? And now my esc off light is on and won’t go off. I’m afraid to turn my car off.",
-"link": "https://mechanics.stackexchange.com/questions/103604/battery-dies-completely-if-i-turn-the-car-off-could-it-be-a-blown-fuse",
-"source": "mechanics.stackexchange.com"
-},
-{
-"title": "Full load vs. normal tyre pressure for UK city driving?",
-"summary": "My car's door sticker lists a lower tyre pressure for normal load (1 to 3 people) and a higher pressure for a full load. I'm a new driver doing mostly short city trips in the UK (plenty of potholes, speed bumps, wet weather). Which one should I use day-to-day? are there any downsides to just going w",
-"link": "https://mechanics.stackexchange.com/questions/103598/full-load-vs-normal-tyre-pressure-for-uk-city-driving",
-"source": "mechanics.stackexchange.com"
-},
-{
-"title": "Hood Not Opening- How can I determine if it is the hood latch or the cable?",
-"summary": "[![New Photos[ Good Afternoon: The hood on my 2000 Mazda Protege is not opening, it only opens when someone is holding the lever from the inside. I already sprayed degreaser on the latch to clean it up and it's still not opening. How do I know if the issue is 1) the cable or 2) the actual hood latch",
-"link": "https://mechanics.stackexchange.com/questions/103596/hood-not-opening-how-can-i-determine-if-it-is-the-hood-latch-or-the-cable",
-"source": "mechanics.stackexchange.com"
-},
-{
-"title": "Opening vs Claiming vs Accessing Trump Accounts",
-"summary": "I'm confused by these Trump Accounts and how to know what the state of a given account is for a particular minor or whether an account exists at all. Did every minor in the United States (age Secondarily I'm confused by this language of claiming an account, is this verbiage specific to Trump account",
-"link": "https://money.stackexchange.com/questions/172383/opening-vs-claiming-vs-accessing-trump-accounts",
-"source": "money.stackexchange.com"
-},
-{
-"title": "Does this create a Straddle for Income Tax Purposes",
-"summary": "If an investor owns QQQM, then that represents indirect economic exposure to Tesla. Suppose the investor wants to continue to own QQQM but is bearish on Tesla. As such, he sells (writes) naked out-of-the-money calls on Tesla. For U.S. income tax purposes, does this create a straddle? The argument th",
-"link": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes",
-"source": "money.stackexchange.com"
-},
-{
-"title": "FSA administrator demands \"receipts\" to reimburse nanny wages",
-"summary": "For years, I have hired nannies to care for my kids above the table, and I have emailed paystubs, and filed wages quarterly at the state level and annually with the IRS on a w3. My employer switched to Fidelity as an FSA administrator and they have refused to reimburse even a cent of nanny pay all y",
-"link": "https://money.stackexchange.com/questions/172375/fsa-administrator-demands-receipts-to-reimburse-nanny-wages",
-"source": "money.stackexchange.com"
-},
-{
-"title": "Is there a tax or financial benefit to converting capital losses into increased cost basis earlier?",
-"summary": "Note: I am well aware of wash sale rules. This question assumes I'm selling at a gain, NOT selling at a loss. Suppose I'm in tax bracket X today and expect to be in tax bracket Y after retirement, and X > Y. Additionally, suppose I have $100,000 of capital losses (carried over from previous years), ",
-"link": "https://money.stackexchange.com/questions/172370/is-there-a-tax-or-financial-benefit-to-converting-capital-losses-into-increased",
-"source": "money.stackexchange.com"
-},
-{
-"title": "Do you have to pay sales tax if you buy out a lease?",
-"summary": "I have a car lease that's going to reach its end point in July 2027. It's my understanding that as part of the initial lease of the vehicle, sales tax is collected for the vehicle's full purchase price. However, for me, the sales tax was 0% when I started the lease because NJ had an exemption for EV",
-"link": "https://money.stackexchange.com/questions/172366/do-you-have-to-pay-sales-tax-if-you-buy-out-a-lease",
-"source": "money.stackexchange.com"
-},
-{
-"title": "ScheduleBench: Evaluating LLM-Generated Real-Time Schedulers",
-"summary": "arXiv:2612.47509v1 Announce Type: new Abstract: We introduce ScheduleBench, a benchmark framework that evaluates how well large language models (LLMs) write real-time schedulers. Prior work uses LLMs to optimize scheduling or to verify schedulability proofs, but none checks the schedulability decisi",
-"link": "https://arxiv.org/abs/2612.47509",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Starting Times for Identical Jobs Whose Memory Use Grows Until They End",
-"summary": "arXiv:2605.00528v3 Announce Type: replace-cross Abstract: Some computing jobs keep their memory while they run and may acquire more with every step. One example is a language-model task that uses outside tools and keeps its state until the end. We ask when to start such jobs on a machine whose memor",
-"link": "https://arxiv.org/abs/2605.00528",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Reassigning Input Lanes in a Systolic Array for Short Transformer Projections",
-"summary": "arXiv:2612.47260v1 Announce Type: new Abstract: Short matrix products leave activation lanes idle in an output-stationary systolic array. We redirect four of these lanes to weights and broadcast activations to two synchronized slabs. An $8\\times8$ array thus computes twelve columns per tile through ",
-"link": "https://arxiv.org/abs/2612.47260",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Evaluating attribution models and tools for software energy consumption at virtual machine, container, process, and transaction levels",
-"summary": "arXiv:2612.47358v1 Announce Type: new Abstract: Attributing energy consumption to software systems is challenging as multiple systems are co-located on the same hardware. Isolating a system's energy footprint requires disaggregating consumption from hardware to virtual machines, containers, processe",
-"link": "https://arxiv.org/abs/2612.47358",
-"source": "rss.arxiv.org"
-},
-{
-"title": "The Illusion of Reachability: Control-Flow Fidelity of SPEC CPU Train Workloads (Extended Edition)",
-"summary": "arXiv:2612.47579v1 Announce Type: new Abstract: Short benchmark inputs are widely used as practical substitutes for long reference workloads during profile-guided optimization (PGO), architectural simulation, and pre-silicon validation. However, this practice assumes that short inputs faithfully cap",
-"link": "https://arxiv.org/abs/2612.47579",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Goodhart's Law in Performance Benchmarks: Measuring and Mitigating Software Overoptimization",
-"summary": "arXiv:2612.47603v1 Announce Type: new Abstract: Coding agents have shown growing promise for optimizing the performance of real-world software, motivating recent benchmarks that assess this capability through executable workloads. However, these benchmarks typically provide only one or a few visible",
-"link": "https://arxiv.org/abs/2612.47603",
-"source": "rss.arxiv.org"
-},
-{
-"title": "HPC_Code_Farm: Can High-Performance Code Emerge from a Community of Local LLMs?",
-"summary": "arXiv:2612.48350v1 Announce Type: new Abstract: Can large language models (LLMs) combine their ideas to produce code that runs faster than any of their individual implementations? We built HPC_Code_Farm with four local LLMs (Qwen4, gpt-oss, Nemotron 3 Nano, and Gemma 4) to study this question withou",
-"link": "https://arxiv.org/abs/2612.48350",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Compositional Semantics and Verified Compilation for Finite-Buffer Dynamic Dataflow Hardware",
-"summary": "arXiv:2612.48525v1 Announce Type: new Abstract: Accelerators from dynamically scheduled high-level synthesis (HLS) and dataflow arrays execute control- and memory-intensive code efficiently by firing processing elements (PEs) asynchronously. Compiling C to such hardware uses multi-pass graph rewrite",
-"link": "https://arxiv.org/abs/2612.48525",
-"source": "rss.arxiv.org"
-},
-{
-"title": "SNLIR: Can Repair Dependencies Guide Schedule Search in LLM-Assisted GPU Programming?",
-"summary": "arXiv:2612.48983v1 Announce Type: new Abstract: Changing a GPU schedule can invalidate several kernels at once. A generator that tracks those dependencies knows what it must repair. Can it also use them to decide which schedule to try next? We present SNLIR, a structured natural language intermediat",
-"link": "https://arxiv.org/abs/2612.48983",
-"source": "rss.arxiv.org"
-},
-{
-"title": "A Shared-Memory Programming Model for Distributed Quantum Computing",
-"summary": "arXiv:2612.47306v1 Announce Type: cross Abstract: Distributed quantum computing (DQC) is essential for scaling quantum programs beyond the capacity of a single QPU, and communication between QPUs dominates its cost. Most existing DQC compilers fix placement and communication plans before execution, ",
-"link": "https://arxiv.org/abs/2612.47306",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Model Checking Probabilistic Multiparty Session Types",
-"summary": "arXiv:2611.14795v3 Announce Type: replace Abstract: Distributed systems increasingly rely on randomisation; yet, verification techniques for such systems remain separate from the programming abstractions used to build them. This paper proposes the first probabilistic extension of general multiparty ",
-"link": "https://arxiv.org/abs/2611.14795",
-"source": "rss.arxiv.org"
-},
-{
-"title": "What Clean Demonstrations Cannot Teach: Identifiability, Variance, and Contact Stability in Source-Only Bimanual Manipulation",
-"summary": "arXiv:2612.47340v1 Announce Type: new Abstract: Vision-language-action (VLA) flow policies trained solely on clean white-table demonstrations degrade sharply under unseen textures, coupled lighting, 3D clutter, and shifted support heights. Adapting a chunked flow policy from clean data alone leaves ",
-"link": "https://arxiv.org/abs/2612.47340",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Pain as a Common Interface Between Failure Models and Robot Policies",
-"summary": "arXiv:2612.47391v1 Announce Type: new Abstract: The joints of robots fail in many ways: motors overheat, gears wear, cracks grow. Today a robot is prepared for each of these failures separately. For example, a thermal model predicts how hot a motor gets, and a walking controller is trained to keep t",
-"link": "https://arxiv.org/abs/2612.47391",
-"source": "rss.arxiv.org"
-},
-{
-"title": "One Trajectory, Whole-Body Control",
-"summary": "arXiv:2612.47406v1 Announce Type: new Abstract: AI agents increasingly invoke manipulation skills by specifying end-effector trajectories. How much information must an agent provide to control a humanoid? For the motions studied, one timed XYZ path for a wrist or ankle suffices. The agent gives the ",
-"link": "https://arxiv.org/abs/2612.47406",
-"source": "rss.arxiv.org"
-},
-{
-"title": "When the Ground Gives Way: Closed-Loop Foothold Planning with Predicted Foot Placement and Contact-Guided Recovery",
-"summary": "arXiv:2612.47421v1 Announce Type: new Abstract: A foothold that appears stable may sink or slide only when a legged robot transfers weight onto it. The robot may remain upright yet be unable to take another step. How can it withdraw the affected foot, restore support, and continue toward its origina",
-"link": "https://arxiv.org/abs/2612.47421",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Spatio-Spectral Domain-Adversarial Learning for Cross-Session Semantic EEG Decoding",
-"summary": "arXiv:2612.47640v1 Announce Type: new Abstract: Decoding semantic representation of speech directly from electroencephalogram (EEG) across multi-day sessions remains a critical challenge due to severe signal non-stationarity and session dependent domain shifts. To achieve robust cross session semant",
-"link": "https://arxiv.org/abs/2612.47640",
-"source": "rss.arxiv.org"
-},
-{
-"title": "VocAxis: A Vocoder Axis for Speech Deepfake Detection Using Whitened Representations from Frozen Self-Supervised Encoders",
-"summary": "arXiv:2612.47688v1 Announce Type: new Abstract: Speech deepfake detectors trained on a limited range of spoofing attacks often generalize poorly to unseen corpora, because speaker, content, and channel variations dominate raw self-supervised learning (SSL) representations. To address this problem, t",
-"link": "https://arxiv.org/abs/2612.47688",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Prefix-Conditioned Acoustic Shortlist Reranking for Speculative ASR",
-"summary": "arXiv:2612.48071v1 Announce Type: new Abstract: In prefix-conditioned CTC (CTC-Cond) speculative ASR, right after a target correction, base CTC-Cond's next-round position-1 hit rate drops below 60%, discarding entire blocks. We pair rolling CTC-Cond dynamic top-64 acoustic shortlists with a 3.32M-pa",
-"link": "https://arxiv.org/abs/2612.48071",
-"source": "rss.arxiv.org"
-},
-{
-"title": "EvSpeech: Learning to Reconstruct Speech with an Event Camera",
-"summary": "arXiv:2612.47419v1 Announce Type: cross Abstract: This work introduces the first event-based visual microphone method trained on real-world data. Specifically, an event camera observes defocused laser speckle reflected from a chip bag placed near a loudspeaker, and a network maps the event stream to",
-"link": "https://arxiv.org/abs/2612.47419",
-"source": "rss.arxiv.org"
-},
-{
-"title": "The Icosahedron Experiment: LLM Pair Programming",
-"summary": "arXiv:2612.47195v1 Announce Type: new Abstract: This paper presents a case study of eleven sessions in which a single developer used large language models (LLMs), particularly GPT-3.5 and GPT-4, to assist with structured software development tasks. The study examines model performance in generating,",
-"link": "https://arxiv.org/abs/2612.47195",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Still Vulnerable: Characterizing Recurring WebView Issues in Sensitive Android Domains",
-"summary": "arXiv:2612.47428v1 Announce Type: new Abstract: Hybrid Android apps combine native Android code with web content through WebView and related frameworks. In sensitive domains, this boundary often carries authentication, sensitive data handling, and user-facing workflows, and when it fails, the conseq",
-"link": "https://arxiv.org/abs/2612.47428",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Stability-Aware Architecture-Based Self-Adaptation using Probabilistic Model Checking of Stochastic Games",
-"summary": "arXiv:2612.47459v1 Announce Type: new Abstract: Self-adaptive software architectures are designed to satisfy quality of service (QoS) requirements continuously at runtime whilst maintaining the quality of the adaptation process itself. Achieving both concerns jointly---what we term \\textit{architect",
-"link": "https://arxiv.org/abs/2612.47459",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Structured Practices in Solo Full-Stack Development: An Exploratory Case Study",
-"summary": "arXiv:2612.47475v1 Announce Type: new Abstract: Agile methodologies dominate team-based software development but have received limited attention in solo development contexts, particularly in full-stack projects where a single developer manages both backend and frontend. This exploratory case study i",
-"link": "https://arxiv.org/abs/2612.47475",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?",
-"summary": "arXiv:2612.47484v1 Announce Type: new Abstract: The same coding agent, run five times on the same task, often succeeds in some runs and fails in others. On public leaderboard data with five runs per agent and task (two SWE-rebench sets with 48 configurations and the Terminal-Bench 2.0 leaderboard wi",
-"link": "https://arxiv.org/abs/2612.47484",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Preaching to the Choir: Audience Curation and Controversial Sharing on Digital Platforms",
-"summary": "arXiv:2612.49055v1 Announce Type: new Abstract: Platforms try to curb controversial content by making it socially costly to share, for example through public notes and visible credibility scores. This approach follows the logic of spiral of silence theory, in which people who fear social disapproval",
-"link": "https://arxiv.org/abs/2612.49055",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Optimizing Differentially Private Inference for Heterogeneous Data Partitions",
-"summary": "arXiv:2612.49124v1 Announce Type: cross Abstract: We study hypothesis testing and mean estimation from $N$ observations partitioned across $m$ centers that cannot pool records. Center $i$ privatizes a statistic of its $n_i$ observations under $\\varepsilon_i$-differential privacy. For Gaussian mean t",
-"link": "https://arxiv.org/abs/2612.49124",
-"source": "rss.arxiv.org"
-},
-{
-"title": "How the cascade inference problem distorts information diffusion",
-"summary": "arXiv:2410.21554v5 Announce Type: replace Abstract: To analyze the flow of information online, experts often rely on data provided by social media platforms, which typically attribute all resharing actions to an original poster. This obscures the true dynamics of how information spreads online, as u",
-"link": "https://arxiv.org/abs/2410.21554",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Interactively visualizing multilayer networks using MiRA and ggmira",
-"summary": "arXiv:2605.09597v3 Announce Type: replace Abstract: Multilayer networks have become a common framework in ecology for representing systems whose interactions vary across space,time,or interaction type. However,visualization tools have lagged far behind analytical methods,leaving researchers without ",
-"link": "https://arxiv.org/abs/2605.09597",
-"source": "rss.arxiv.org"
-},
-{
-"title": "When can one identify r parameters with r+1 experiments in which the first r are predetermined?",
-"summary": "arXiv:2612.47474v1 Announce Type: new Abstract: Let $\\beta(x,u)$ be a real-analytic response depending on a parameter $x\\in\\mathbb{R}^r$ and an input $u\\in\\mathbb{R}^m$, normalized so that $\\beta(0,\\cdot)\\equiv0$. We proved in earlier work that, for a generic set of $r+1$ inputs, the vanishing of $\\",
-"link": "https://arxiv.org/abs/2612.47474",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Is Control a Solved Problem in Aerial Robotics? A History of Design and Control, from the Quadrotor of 1907 to the Golden Decade of Multirotors, Today and Beyond",
-"summary": "arXiv:2612.47499v1 Announce Type: new Abstract: The quadrotor is often introduced as a child of the twenty-first century. It is older than the helicopter that we all know: it lifted a person in 1907, it was abandoned, and it came back almost a century later as a toy and then as the most common robot",
-"link": "https://arxiv.org/abs/2612.47499",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Existence and Computation of Optimal Packet Action Probability Policies for Multihop Networks",
-"summary": "arXiv:2612.47536v1 Announce Type: new Abstract: We study a packet scheduling problem for multihop wireless networks with unreliable links, where we impose the condition that packets have an environment state and flow-dependent time-till-deadline by which they need to reach their destination before b",
-"link": "https://arxiv.org/abs/2612.47536",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Switched-Inductor Energy Transfer in Asymmetric Cascades of Four-Transistor, Four-Diode Modules",
-"summary": "arXiv:2612.47777v1 Announce Type: new Abstract: Cascaded H-bridge converters stack modules with four transistors and four diodes to achieve a fine quantisation of the output voltage. For equal module voltages, the number of voltage steps grows only linearly with the number of modules. Unequal module",
-"link": "https://arxiv.org/abs/2612.47777",
-"source": "rss.arxiv.org"
-},
-{
-"title": "From Aggregation to Approximate Algebraic Reductions of Finite Markov Chains",
-"summary": "arXiv:2612.48136v1 Announce Type: new Abstract: We extend algebraic model reduction of finite Markov chains from exact to approximate models by establishing its equivalence with aggregation using full-support weighted partitions. Ordinary lumpability ensures that the aggregate process is itself Mark",
-"link": "https://arxiv.org/abs/2612.48136",
-"source": "rss.arxiv.org"
-},
-{
-"title": "What do Temporal Fusion Transformers learn from a New Keynesian economy?",
-"summary": "arXiv:2612.47251v1 Announce Type: new Abstract: We use a New Keynesian model as a controlled environment to study whether a Temporal Fusion Transformer (TFT) can learn economically meaningful relationships from simulated data, and make accurate predictions. We simulate 10,000 artificial economies wi",
-"link": "https://arxiv.org/abs/2612.47251",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Distribution-Free Inference on Willingness-to-Pay in Binary Choice Experiments",
-"summary": "arXiv:2612.47305v1 Announce Type: new Abstract: Choice experiments are widely used in a large number of fields, including a growing subfield of labor economics that measures the valuation of non-pecuniary workplace amenities. In contrast to many other types of randomized experiments, the evaluation ",
-"link": "https://arxiv.org/abs/2612.47305",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Iterated GMM estimation and inference for misspecified nonparametric estimating equations models",
-"summary": "arXiv:2612.48214v1 Announce Type: new Abstract: This paper considers estimation and inference for misspecified overidentified nonparametric estimating models with weakly dependent observations. The paper considers a local linear version of the iterated generalized method of moments (GMM) estimator: ",
-"link": "https://arxiv.org/abs/2612.48214",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Time-Varying Asset Pricing Models with Omitted Factors: Nonparametric Estimation and Testing",
-"summary": "arXiv:2612.48492v1 Announce Type: new Abstract: Standard estimators of risk premia are biased if some priced factors are omitted, and typically treat premia as constant over time. We propose a nonparametric three-pass estimator of time-varying risk premia, robust to omitted factors: local principal ",
-"link": "https://arxiv.org/abs/2612.48492",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Adaptive Hypothesis Testing for Nonparametric Quantile IV Models with Many Endogenous Regressors",
-"summary": "arXiv:2612.48573v1 Announce Type: new Abstract: This paper develops a novel adaptive hypothesis test of equality and inequality restrictions in nonparametric quantile instrumental variables models with partial identification and (possibly) many endogenous regressors. We first establish a new minimax",
-"link": "https://arxiv.org/abs/2612.48573",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Monetary Policy and Informal Labor Markets",
-"summary": "arXiv:2612.47244v1 Announce Type: new Abstract: Emerging market and developing economy labor markets are characterized by two salient yet ignored features: high self-employment in informal employment shares, and large public employment shares in formal employment. How do these features \\textit{joint",
-"link": "https://arxiv.org/abs/2612.47244",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Beyond the Bargain: Status Orientation, Decision Agency, and Consumer Haggling Frequency",
-"summary": "arXiv:2612.47353v1 Announce Type: new Abstract: Consumer haggling involves active participation in price formation but may reflect more than a desire to reduce expenditure. This exploratory secondary analysis of a screened February 2025 U.S. Clickworker survey (N = 338) distinguishes economic attitu",
-"link": "https://arxiv.org/abs/2612.47353",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Luckily Reputation Still Matters and at Most One Seal Does-Certification on a Price Comparison Platform",
-"summary": "arXiv:2612.47440v1 Announce Type: new Abstract: Do quality seals raise demand when buyers see a seller's rating record next to its price? In this paper we study 94 seal awards (changes in certification status) by three common certifiers to 88 e-tailers on the Austrian price comparison platform Geizh",
-"link": "https://arxiv.org/abs/2612.47440",
-"source": "rss.arxiv.org"
-},
-{
-"title": "How Negotiation Rules Shape Carbon Budget Allocations: A Computational Version of Isard's Veto-Incremax Using Boltzmann Fair Division",
-"summary": "arXiv:2612.47687v1 Announce Type: new Abstract: Walter Isard proposed Veto-Incremax as a way to seek agreement in small steps while giving every participant a veto. We develop a computational version of this procedure by specifying who speaks first, how proposals are made and accepted, how a veto ch",
-"link": "https://arxiv.org/abs/2612.47687",
-"source": "rss.arxiv.org"
-},
-{
-"title": "AI: Optimist or Skeptic? The Role of Trust in EU Institutions in Shaping Attitudes Toward AI",
-"summary": "arXiv:2612.48529v1 Announce Type: new Abstract: This paper investigates the determinants of public attitudes toward artificial intelligence (AI) among European citizens, focusing on the role of trust in EU institutions. Drawing on theories of system trust, expert systems, and institution-based trust",
-"link": "https://arxiv.org/abs/2612.48529",
-"source": "rss.arxiv.org"
-},
-{
-"title": "The Power of Small Coalitions in Efficient and Strategyproof Social Choice",
-"summary": "arXiv:2612.47219v1 Announce Type: new Abstract: We prove that, for at least five alternatives, every responsively efficient and Kelly-strategyproof social choice function (SCF) admits a coalition of at most two voters that, by reporting the same preferences, can guarantee the selection of one of its",
-"link": "https://arxiv.org/abs/2612.47219",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Artificial Scarcity",
-"summary": "arXiv:2612.47607v1 Announce Type: new Abstract: A monopolist sells access to a production technology to firms with different productivity levels. Firms purchase other inputs in competitive markets, and thus access to the technology affects input prices. We characterize an optimal selling mechanism: ",
-"link": "https://arxiv.org/abs/2612.47607",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Mutual Best in School Choice: Impossibility Results",
-"summary": "arXiv:2612.47842v1 Announce Type: new Abstract: The leading Pareto efficient and strategy-proof mechanisms for allocating indivisible objects are based on ownership rights and trading, and typically proceed by iteratively assigning agents their first remaining choices. We show that, in priority-base",
-"link": "https://arxiv.org/abs/2612.47842",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Forward induction in bargaining",
-"summary": "arXiv:2612.48183v1 Announce Type: new Abstract: In bargaining, a player may seek to 'signal strength' through aggressive behaviour. Economists have modelled this as a player signalling her exogenous type ('acting crazy'). But is it not more naturally understood as signalling endogenous strategic int",
-"link": "https://arxiv.org/abs/2612.48183",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Stablecoins, Banks, and the Elasticity of Money",
-"summary": "arXiv:2612.48211v1 Announce Type: new Abstract: We study how stablecoins affect the elasticity of money and the role of bank balance sheets and backing assets. In a New Keynesian model, banks can issue deposits by lending, while stablecoin issuers must acquire backing assets. After a loss of bank ca",
-"link": "https://arxiv.org/abs/2612.48211",
-"source": "rss.arxiv.org"
-},
-{
-"title": "SAVSEN: Multi-channel Audio-Visual Speech Enhancement for Spatial Audio with Wearable Arrays",
-"summary": "arXiv:2612.48919v1 Announce Type: new Abstract: Wearable and immersive audio systems increasingly rely on multiple microphones to capture and reproduce realistic acoustic scenes, for natural listening experiences in communication, augmented reality, and virtual reality. In such applications, speech ",
-"link": "https://arxiv.org/abs/2612.48919",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Quantitative Analysis of Proxy Tasks for Anomalous Sound Detection",
-"summary": "arXiv:2601.08480v3 Announce Type: replace Abstract: Anomalous sound detection (ASD) often uses proxy objectives or pre-trained encoders because anomalous target-domain samples are scarce. We examine whether proxy-task metrics rank ASD representations across autoencoders, classification, source separ",
-"link": "https://arxiv.org/abs/2601.08480",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Beyond Saturated Validation: Auditing File Format Shortcuts and External Transfer Gaps in Paediatric Pneumonia Classifiers",
-"summary": "arXiv:2612.47371v1 Announce Type: new Abstract: The Kermany et al. dataset of children's chest X-rays is widely used for pneumonia detection, with high reported accuracies. I tested how reliable such results are. After removing duplicates, 5,824 images were partitioned by patient, and the official t",
-"link": "https://arxiv.org/abs/2612.47371",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Keep the Detail, Leave the Light: RGB-NIR Fusion for Depth at Night and under Overexposure",
-"summary": "arXiv:2612.48091v1 Announce Type: new Abstract: We present LaminaFuse, a training-free method for combining color (RGB) and near-infrared (NIR) images to estimate depth at night, even when a robot's lamp overexposes nearby surfaces. The lamp reveals texture in the dark. Yet in 28% of the cases we te",
-"link": "https://arxiv.org/abs/2612.48091",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Gate-Coded Stochastic Computing: FPGA Neural-Network Accelerators with Runtime-Programmable Logic-Gate Synapses",
-"summary": "arXiv:2612.48584v1 Announce Type: cross Abstract: Stochastic computing (SC) replaces multipliers with logic gates, but SC neural-network accelerators still store every numeric weight and convert it into a bitstream with its own stochastic number generator. We observe that on an FPGA the natural SC o",
-"link": "https://arxiv.org/abs/2612.48584",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Evaluating Compression Techniques for 3D Gaussian Splatting-based Immersive Scene Streaming over 5G/B5G Networks",
-"summary": "arXiv:2612.49141v1 Announce Type: cross Abstract: Immersive 3D scene streaming over fifth-generation and beyond (5G/B5G) networks is expected to support demanding applications such as extended reality, holographic communication,and interactive volumetric visualization.Gaussian-based scene representa",
-"link": "https://arxiv.org/abs/2612.49141",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Deep Learning-Based Breast Cancer Detection in Mammography: A Multi-Center Validation Study in Thai Population",
-"summary": "arXiv:2506.03177v4 Announce Type: replace Abstract: This study presents a deep learning system for breast cancer detection in mammography, developed using a modified EfficientNetV2-S architecture with enhanced attention mechanisms. The model was trained on mammograms from a major Thai medical center",
-"link": "https://arxiv.org/abs/2506.03177",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Distributed Graph Neural Network for Scalable Beam Configuration in Cell-Free MIMO Networks",
-"summary": "arXiv:2612.47462v1 Announce Type: new Abstract: Cell-free MIMO networks with hybrid beamforming must decide jointly which base stations (BSs) serve each user equipment (UE) and which analog beams carry each stream. A central processor can make this decision with the channels of all BSs. Collecting t",
-"link": "https://arxiv.org/abs/2612.47462",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Mechanism-Driven Input-Side Preprocessing for Cross-View Radar Gait Recognition: A Fifteen-Line Ablation and Reproducibility Study",
-"summary": "arXiv:2612.47538v1 Announce Type: new Abstract: Cross-view recognition is the weakest protocol in millimeter-wave (mmWave) radar gait identification, whose dominant measurable distortion is geometric: the radial micro-Doppler observation makes a change of viewing angle $\\theta$ scale the fore-aft fr",
-"link": "https://arxiv.org/abs/2612.47538",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Robust Gain Control for Repeater-Assisted Massive MIMO With Imperfect CSI and Calibration Errors",
-"summary": "arXiv:2612.47539v1 Announce Type: new Abstract: Reciprocity-based downlink beamforming is imperative for scalable time-division duplex (TDD) massive MIMO deployments; however, the calibrated transceiver coefficients deviate over time, and/or there can be measurement errors in the calibration process",
-"link": "https://arxiv.org/abs/2612.47539",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Large Multimodal Model-Empowered Low-Altitude UAV Communications: Architecture, Enabling Technologies, Applications, and Challenges",
-"summary": "arXiv:2612.47588v1 Announce Type: new Abstract: In sixth-generation (6G) networks, integrating foundation models (FMs) with wireless edge computing opens new avenues for distributed air-ground collaborative inference in low-altitude uncrewed aerial vehicle (UAV) communications. However, few studies ",
-"link": "https://arxiv.org/abs/2612.47588",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Endogenous Agile AFDM for Security in 6G and Beyond: Principles, Applications and Key Technologies",
-"summary": "arXiv:2612.47652v1 Announce Type: new Abstract: Future 6G space-air-ground-sea integrated network (SAGSIN) is expected to support increasingly diverse integrated sensing and communication (ISAC) requirements in highly dynamic and heterogeneous environments. Meanwhile, emerging hybrid threats such as",
-"link": "https://arxiv.org/abs/2612.47652",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Radius and enumeration of modular subset-sum sets near powers of two",
-"summary": "arXiv:2612.47194v1 Announce Type: new Abstract: Let $N=2^n+t$ for fixed integer $t$. We study two questions of Cambie, Gao, Kim and Liu about the subset sums of $n$ elements modulo $N$. For every fixed $A>0$, the smallest possible largest positive element among sets with at least $(1-n^{-A})2^n$ dis",
-"link": "https://arxiv.org/abs/2612.47194",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Symmetric Groups as Cubic Expanders",
-"summary": "arXiv:2612.47259v1 Announce Type: new Abstract: Kassabov proved that the alternating and symmetric groups are expanders with a bounded number of generators. Starting from his generators, we reduce this number to two, one of them an involution. Thus all these groups have non-bipartite cubic Cayley gr",
-"link": "https://arxiv.org/abs/2612.47259",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Two extensions of the Four-Color Theorem",
-"summary": "arXiv:2612.47316v1 Announce Type: new Abstract: We use the Four-Color Theorem to prove the following two extensions. \\begin{enumerate} \\setlength{\\itemsep}{.35em} \\setlength{\\parskip}{0pt} \\item \\emph{Homomorphisms.} For every integer $k\\geq2$, a signed planar graph maps to the signed projective cub",
-"link": "https://arxiv.org/abs/2612.47316",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Queue-number is not bounded by stack-number or by a polynomial in treewidth",
-"summary": "arXiv:2612.47359v1 Announce Type: new Abstract: Stack- and queue-numbers are graph parameters that measure the respective powers of stack and queue data structures. Heath, Leighton and Rosenberg [SIAM J. Discrete Math., 1992] asked whether stack-number is bounded by queue-number, or vice versa. Dujm",
-"link": "https://arxiv.org/abs/2612.47359",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Multipermutohedral Chow Rings",
-"summary": "arXiv:2612.47367v1 Announce Type: new Abstract: The multipermutohedral Chow ring was introduced in a series of papers by Clader, Damiolini, Eur, Huang, Li, and Ramadas to study moduli spaces with cyclic symmetry. It is analogous to the Chow ring of a type $A$ permutohedral variety and generalizes th",
-"link": "https://arxiv.org/abs/2612.47367",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Iterative Outer Approximation Algorithms for Semidefinite Programming via Block Factor-Width-Two Matrices",
-"summary": "arXiv:2612.47404v1 Announce Type: new Abstract: This paper proposes two iterative outer-approximation algorithms for semidefinite programs (SDPs) based on block factor-width-two matrices. The first method uses small positive semidefinite (PSD) blocks and updates the approximation through eigenvector",
-"link": "https://arxiv.org/abs/2612.47404",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Limit laws for Beta-Bernoulli Multi-armed Bandits with Thompson Sampling",
-"summary": "arXiv:2612.47415v1 Announce Type: new Abstract: In this paper we investigate the asymptotic behaviour of the conditional error probability of Thompson sampling in stochastic multi-armed Bernoulli bandits with independent beta priors and a unique optimal arm and establish that the normalized conditio",
-"link": "https://arxiv.org/abs/2612.47415",
-"source": "rss.arxiv.org"
-},
-{
-"title": "On the Finite-Time Analysis of Intrinsic Decentralized Riemannian Optimization",
-"summary": "arXiv:2612.47449v1 Announce Type: new Abstract: We provide a finite-time analysis of the intrinsic decentralized (stochastic) (sub)gradient method for decentralized optimization on Riemannian manifolds. The analysis holds on geodesically convex domains of bounded diameter in manifolds with sectional",
-"link": "https://arxiv.org/abs/2612.47449",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Quadratic reformulation and series expansion of the power flow equations on radial networks",
-"summary": "arXiv:2612.47468v1 Announce Type: new Abstract: The power flow equations are at the core of power grid operation and planning. This set of transcendental equations is typically solved using computationally heavy iterative solvers whose reliability requires conservative operating states. While these ",
-"link": "https://arxiv.org/abs/2612.47468",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Delay-Independent Constant Stepsizes Suffice for Pure Asynchronous SGD",
-"summary": "arXiv:2612.47628v1 Announce Type: new Abstract: The asynchronous stochastic gradient descent (ASGD) algorithm allows workers to compute gradients in parallel without waiting for synchronization, but the resulting gradient delays pose a fundamental challenge to convergence. To address this challenge,",
-"link": "https://arxiv.org/abs/2612.47628",
-"source": "rss.arxiv.org"
-},
-{
-"title": "On the Equivalence of Uniform Curvature and Usefulness in Planar First-Passage Percolation",
-"summary": "arXiv:2612.47192v1 Announce Type: new Abstract: On the square lattice we prove that uniform curvature of the limit shape requires a useful edge law. For laws with a finite exponential moment, Theorem A of the unrefereed draft ``Fluctuations and curvature in planar first-passage percolation'' would g",
-"link": "https://arxiv.org/abs/2612.47192",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Stationary Multihomogeneous Poisson Particle Systems",
-"summary": "arXiv:2612.47448v1 Announce Type: new Abstract: We study particle systems with multihomogeneous trajectory intensities. If a shift-invariant intensity admits one jointly measurable representer, every representer is stochastically continuous. Two-time void probabilities determine a log-Gaussian Poiss",
-"link": "https://arxiv.org/abs/2612.47448",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Collatz survivor histories as a random walk with a wall",
-"summary": "arXiv:2612.47507v1 Announce Type: new Abstract: The multiplicative-survivor ensemble of the Collatz map is, exactly, the law of a random walk with geometric steps killed at the origin. This identification yields a closed theory of the ensemble. Its survival function obeys an exact one-step flow, whi",
-"link": "https://arxiv.org/abs/2612.47507",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Stochastic wave equations with irregular coefficients: well-posedness and Smoluchowski-Kramers approximation with explicit rate",
-"summary": "arXiv:2612.47512v1 Announce Type: new Abstract: We study nonlinear stochastic wave (SWE) and stochastic damped wave equations (SDWE) \\begin{align*} &\\partial^2_{tt}u(t,x)=\\Delta u(t,x)+b(u(t,x))+(I-\\Delta)^{-(d-\\beta)/4}\\xi(t,x);\\\\ &\\mu\\partial^2_{tt}u(t,x)+\\partial_tu(t,x)=\\Delta u(t,x)+b(u(t,x))+(",
-"link": "https://arxiv.org/abs/2612.47512",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Non-homogeneous random processes on trees with polynomial growth",
-"summary": "arXiv:2612.47612v1 Announce Type: new Abstract: We study the asymptotic behaviour of a random walk in an asymptotically symmetric random environment defined on a general tree with polynomial growth. We establish phase transitions between transience/recurrence, null recurrence/positive recurrence and",
-"link": "https://arxiv.org/abs/2612.47612",
-"source": "rss.arxiv.org"
-},
-{
-"title": "The Cut Polytope Inside the Elliptope: The Geometry of Kendall and Pearson Correlation Matrices",
-"summary": "arXiv:2612.47577v1 Announce Type: new Abstract: For $n=2$ variables, every value of Kendall's tau is attainable with a Gaussian copula. We study the restrictions that arise when the $d=n(n-1)/2$ pairwise Kendall correlations of $n$ variables are specified jointly. With unrestricted copulas, the set ",
-"link": "https://arxiv.org/abs/2612.47577",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Adaptive minimax detection of heterogeneous Gaussian blocks",
-"summary": "arXiv:2612.47594v1 Announce Type: new Abstract: How strong must a collection of Gaussian blocks be for a test to detect it without knowing the number, shapes or strengths of the blocks? For fixed-order arrays and uniform hypergraphs with known unit noise variance, we give a single test and a rate eq",
-"link": "https://arxiv.org/abs/2612.47594",
-"source": "rss.arxiv.org"
-},
-{
-"title": "Minimum description length model selection for stochastic processes in practice: exact algorithms, compression, and benchmarks",
-"summary": "arXiv:2612.47989v1 Announce Type: new Abstract: The companion paper (arXiv:2612.45173) establishes a single oracle inequality for two-stage minimum description length (MDL) estimators built from one trajectory of a stochastic process, under one assumption: a Kraft condition at level one half, specia",
-"link": "https://arxiv.org/abs/2612.47989",
-"source": "rss.arxiv.org"
-},
-{
-"title": "A high-frequency-based Gaussianity test for a class of L\\'evy driven mixed moving average processes",
-"summary": "arXiv:2612.48478v1 Announce Type: new Abstract: This paper develops tests for Gaussianity in a class of L\\'evy-driven mixed moving average processes under in-fill and long-span sampling schemes. Our main examples are standard and periodic trawl processes. The tests are based on ratios of power varia",
-"link": "https://arxiv.org/abs/2612.48478",
-"source": "rss.arxiv.org"
 }
 ]
