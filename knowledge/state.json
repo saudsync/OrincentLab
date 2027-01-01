@@ -1,8 +1,6 @@
 {
- "next": 6,
+ "next": 46,
  "sources": 194,
- "new": 151,
- "failed": [
-  "https://www.nasa.gov/feed/: HTTP Error 429: Too Many Requests"
- ]
+ "new": 175,
+ "failed": []
 }
