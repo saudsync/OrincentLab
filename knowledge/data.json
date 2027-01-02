@@ -1,5 +1,527 @@
 [
 {
+"title": "Why does the engine disprefer black's knight from capturing a rook after a fork in this position",
+"summary": "Black to move [FEN \"rnbq1b1r/ppppkp1p/5N2/4P1p1/3P1p2/5N2/PPnBQKPP/R6R b - - 1 11\"] After the knight fork 10 ... Nc2+ and check evasion 11 Kf2 ,why can't black's knight simply capture that free rook on a1 ? The engine told me the eval. will go from +0.5 all the way to +3.0 ,but except for some conti",
+"link": "https://chess.stackexchange.com/questions/48193/why-does-the-engine-disprefer-blacks-knight-from-capturing-a-rook-after-a-fork",
+"source": "chess.stackexchange.com"
+},
+{
+"title": "Improving a simple code block of mostly print statements by implementing more Pythonic code and data structures",
+"summary": "For context, I'm a Chemical Engineer/Python Developer. I took a very rudimentary block of code with Chemical Engineering applications and made some improvements to it. My goal with the changes was to make the code more Pythonic and use some more advanced Python concepts which would allow for more st",
+"link": "https://codereview.stackexchange.com/questions/307034/improving-a-simple-code-block-of-mostly-print-statements-by-implementing-more-py",
+"source": "codereview.stackexchange.com"
+},
+{
+"title": "Chat application with server and clients on same machine",
+"summary": "I wanted to create a chat application with the goal of learning more about C++17, multi-threading (specifically using C++ std::thread ), and Unix sockets. I also wanted to develop using best practices by adding Doxygen comments to all my C++ files, using CMake, using a build script for releases & de",
+"link": "https://codereview.stackexchange.com/questions/307030/chat-application-with-server-and-clients-on-same-machine",
+"source": "codereview.stackexchange.com"
+},
+{
+"title": "Do recent subexponential algorithms change the security assumptions of elliptic-curve cryptography?",
+"summary": "Recent research has proposed new classical approaches to solving the Elliptic Curve Discrete Logarithm Problem (ECDLP), raising questions about the long-term security assumptions underlying elliptic-curve cryptography. In particular, two developments caught my attention: 1. A Subexponential Time Alg",
+"link": "https://crypto.stackexchange.com/questions/120149/do-recent-subexponential-algorithms-change-the-security-assumptions-of-elliptic",
+"source": "crypto.stackexchange.com"
+},
+{
+"title": "How much faster can better hardware finish a single sequential Argon2d evaluation?",
+"summary": "Analyses of memory-hard functions such as Argon2 usually measure the attacker's advantage in cost, energy or guesses per second. I am interested in a different measure: the wall-clock time of one evaluation. Suppose Argon2d is run with one lane (p = 1) and several GiB of memory, and each output is f",
+"link": "https://crypto.stackexchange.com/questions/120146/how-much-faster-can-better-hardware-finish-a-single-sequential-argon2d-evaluatio",
+"source": "crypto.stackexchange.com"
+},
+{
+"title": "What is the smallest non-trivial superconcentrator?",
+"summary": "Superconcentrator is a DAG with $n$ inputs and $n$ outputs (distinct from each other), such that you can take any $k\\in [1;n]$ , any subset of inputs of size $k$ and any subset of outputs of same size $k$ - and you can always find $k$ vertex-distinct paths from one to the other It has been historica",
+"link": "https://cs.stackexchange.com/questions/177785/what-is-the-smallest-non-trivial-superconcentrator",
+"source": "cs.stackexchange.com"
+},
+{
+"title": "Two-layer composition with a strictly monotone lexicographic potential: right discipline for exact covers unreachable in a single pass?",
+"summary": "I have an exact-cover problem with a deterministic search mechanism that is already built and measured, and a single design question: whether two-layer sequential composition, guided by a strictly monotone lexicographic potential, is the right discipline for reaching covers that a single pass cannot",
+"link": "https://cs.stackexchange.com/questions/177783/two-layer-composition-with-a-strictly-monotone-lexicographic-potential-right-di",
+"source": "cs.stackexchange.com"
+},
+{
+"title": "How should I approach research-style technical problems using AI Agents as a beginner?",
+"summary": "I'm a 1st year Software Engineering undergraduate with practically no background in academic research, computer graphics, or AI/ML. I'm currently doing my first internship at a research lab. It's unpaid, and I'm still trying to understand how research work is actually conducted. Recently, I was give",
+"link": "https://cstheory.stackexchange.com/questions/57382/how-should-i-approach-research-style-technical-problems-using-ai-agents-as-a-beg",
+"source": "cstheory.stackexchange.com"
+},
+{
+"title": "Detecting unseen machine faults from sound when only some fault types are labelled?",
+"summary": "I'm working on fault detection for machines in an FMCG manufacturing unit, using audio from sound sensors. The approach is supervised deep learning on recordings labelled with domain knowledge. My concern is that a supervised classifier only learns the fault types in the training data, and a new kin",
+"link": "https://datascience.stackexchange.com/questions/140171/detecting-unseen-machine-faults-from-sound-when-only-some-fault-types-are-labell",
+"source": "datascience.stackexchange.com"
+},
+{
+"title": "Group privileges and compound SQL (compiled) statement",
+"summary": "I'm using DbVisualizer Pro to query a DB2 LUW 11.5.9 database running on zLinux SLES 15. I have the following standalone compound statement that does a simple update: @delimiter @; BEGIN DECLARE V_APPLY CHAR(1); DECLARE NUMBER1 INTEGER; DECLARE NUMBER2 INTEGER; DECLARE V_ERROR_MESSAGE VARCHAR(1000);",
+"link": "https://dba.stackexchange.com/questions/353142/group-privileges-and-compound-sql-compiled-statement",
+"source": "dba.stackexchange.com"
+},
+{
+"title": "How can I run my hydronic heating system from a generator?",
+"summary": "I've got a hydronic heating system powered by a Laars Mini-Therm JVS boiler . There is a junction box near the boiler where it's wired directly to 120 VAC. That junction box also provides power to the system's circulator pump and a little motor that opens & closes an exhaust damper. Power in my area",
+"link": "https://diy.stackexchange.com/questions/336458/how-can-i-run-my-hydronic-heating-system-from-a-generator",
+"source": "diy.stackexchange.com"
+},
+{
+"title": "Can anyone identify this older Gould/I-T-E electrical panel and its approved replacement breakers?",
+"summary": "As part of an ongoing effort to verify breaker compatibility and evaluate the condition of the electrical equipment in my home, I am now looking at a second electrical panel. This is the right-side panel , not the Montgomery Ward Powr-Kraft panel discussed in my previous posts. Unfortunately, I cann",
+"link": "https://diy.stackexchange.com/questions/336452/can-anyone-identify-this-older-gould-i-t-e-electrical-panel-and-its-approved-rep",
+"source": "diy.stackexchange.com"
+},
+{
+"title": "Dripping Toilet Fill Valve at Locknut",
+"summary": "I have a Contract Cali Elongated One-Piece Toilet with Unlined Tank. This originally came with an R&T A12605 fill valve. Due to a constant hissing sound, I replaced the fill valve with the Korky QuietFILL Platinum Toilet Fill Valve. There is no more hissing but I ran into a new problem. There is a s",
+"link": "https://diy.stackexchange.com/questions/336451/dripping-toilet-fill-valve-at-locknut",
+"source": "diy.stackexchange.com"
+},
+{
+"title": "How can I estimate the amount of debris from a small bathroom remodel?",
+"summary": "When planning a small bathroom renovation. How do you estimate the amount of waste from removing old tiles, drywall, flooring, and cabinets? Is there a simple way to calculate the debris volume before deciding what size dumpster is needed?",
+"link": "https://diy.stackexchange.com/questions/336446/how-can-i-estimate-the-amount-of-debris-from-a-small-bathroom-remodel",
+"source": "diy.stackexchange.com"
+},
+{
+"title": "What material are the interior stairs likely made of in a 1790s home?",
+"summary": "My house was built around 1790 and was used as a rental in the 2000s, when it was last renovated. They painted the stairs white and the steps seem like they’re wood, but when I did multiple paint strips of the side I was met with this material that doesn’t feel like wood, and doesn’t scrape off so I",
+"link": "https://diy.stackexchange.com/questions/336444/what-material-are-the-interior-stairs-likely-made-of-in-a-1790s-home",
+"source": "diy.stackexchange.com"
+},
+{
+"title": "AI generated communication blocks",
+"summary": "I have been using AI tools to generate complete communication blocks like the modulation, FEC, etc in both Transmit and Receive path for UHF radios. I generated the code and ported it on the hardware and checked it in field and it work very good. Even the receiver clock recovery timing recovery bloc",
+"link": "https://dsp.stackexchange.com/questions/100070/ai-generated-communication-blocks",
+"source": "dsp.stackexchange.com"
+},
+{
+"title": "How am I supposed to connect the drain of this MOSFET to anything if it is physically floating on the package and doesn't exist in the land pattern?",
+"summary": "I don't understand how you are supposed to connect the drain to anything as the package appears to have pin 2 literally floating. The tab doesn't seem connected to pin 2 either as it is labeled 4 on the land pattern example. Also the downloadable land pattern doesn't show any footprint for pin 2. Ab",
+"link": "https://electronics.stackexchange.com/questions/775716/how-am-i-supposed-to-connect-the-drain-of-this-mosfet-to-anything-if-it-is-physi",
+"source": "electronics.stackexchange.com"
+},
+{
+"title": "investigating very bad insertion loss given used pads",
+"summary": "There is a differential line connected on both sides with pads. I got the PCB with signs as if the pads were mounted with connectors before as shown in the attached photos. There circular dots on the inner of the pads that I assume its plugged VIAS bellow the ground plane. I am measuring a straight ",
+"link": "https://electronics.stackexchange.com/questions/775715/investigating-very-bad-insertion-loss-given-used-pads",
+"source": "electronics.stackexchange.com"
+},
+{
+"title": "ESP32P4 MIPI communication with AML060T011A display [closed]",
+"summary": "I designed a custom carrier board using an ESP32-P4 to drive a 6.0-inch 720×1280 MIPI-DSI TFT LCD ( AML060T011A , driver IC ER68576 ) , but the display does not show any image. Could someone review my schematic and initialization sequence to verify if there are hardware issues? Specific Hardware Con",
+"link": "https://electronics.stackexchange.com/questions/775712/esp32p4-mipi-communication-with-aml060t011a-display",
+"source": "electronics.stackexchange.com"
+},
+{
+"title": "Zener diode actual vs spec breakdown voltage (and likelyhood of off-spec parts in retail channels)",
+"summary": "I bought a tape strip of 50 5W Zener Diode 1N5339B that are spec'd as 5.6 volts from a major e-commerce retailer who's name begins with A. Normally I would buy from Digikey but for the heck of it I looked this part up on A and they had it, next day delivery, something like $12. I received them, I mo",
+"link": "https://electronics.stackexchange.com/questions/775708/zener-diode-actual-vs-spec-breakdown-voltage-and-likelyhood-of-off-spec-parts-i",
+"source": "electronics.stackexchange.com"
+},
+{
+"title": "Designing a reliable USB-C power reception from laptop sources",
+"summary": "I am designing a PCB containing the following: an STM32H743VIT6 several small sensors components (like a humidity sensor, etc.) an SDcard slot for data logging connectors to comminicate with other modules that are powered separately The entire PCB is unlikely to draw more than 600mA normally and ver",
+"link": "https://electronics.stackexchange.com/questions/775706/designing-a-reliable-usb-c-power-reception-from-laptop-sources",
+"source": "electronics.stackexchange.com"
+},
+{
+"title": "In Continuum Mechanics, why is the word deformation used even for movements that preserve distances?",
+"summary": "In Continuum Mechanics, why is the word deformation used even for movements that preserve distances? It does not make sense in neither modern english nor etymology-wise. It goes even to the point of Gurtin (1981) writing \"rigid deformation\". Whats the historical origin of this? GURTIN, Morton E.. An",
+"link": "https://engineering.stackexchange.com/questions/67292/in-continuum-mechanics-why-is-the-word-deformation-used-even-for-movements-that",
+"source": "engineering.stackexchange.com"
+},
+{
+"title": "Does 'stigma' denote a negative meaning or does it always have a negative connotation attached to it?",
+"summary": "I have always seen 'stigma' used somewhat perjoratively, such as when referring to how immigrants or certain minorities are stigmatized as being thieves/greedy, but is that just because of the pragmatic implication attached or does that meaning serve as part of the noun itself? In the Cambridge dict",
+"link": "https://english.stackexchange.com/questions/645071/does-stigma-denote-a-negative-meaning-or-does-it-always-have-a-negative-connot",
+"source": "english.stackexchange.com"
+},
+{
+"title": "Could you write your detailed opinion on the pronunciation of this speaker? [closed]",
+"summary": "https://archive.org/details/the-wind_202612 You've got an opportunity to read the transcript of this text. Please, while giving the precise estimation, be as objective as possible. If you please, be as polite and affable as possible.",
+"link": "https://english.stackexchange.com/questions/645066/could-you-write-your-detailed-opinion-on-the-pronunciation-of-this-speaker",
+"source": "english.stackexchange.com"
+},
+{
+"title": "Meaning of \"Happy New Year!\"",
+"summary": "The names of holidays are written with a capital letter, e. g. Thanksgiving (Day), Christmas Eve, Christmas (Day), Boxing Day. In this regard, New Year’s Eve and New Year’s Day are not an exception. A related question has already been asked. The expressions such as \"Merry Christmas!\" and \"Happy Than",
+"link": "https://english.stackexchange.com/questions/645064/meaning-of-happy-new-year",
+"source": "english.stackexchange.com"
+},
+{
+"title": "Is 'spat' still used as a variant of 'spate'?",
+"summary": "I thought the word 'spat' could mean 'a sudden increase of something or a sudden wave or series of things'. I see online that this is supposedly incorrect, that the word I'm looking for is actually 'spate'. However, I also see that 'spat' was at least once allowed to be used that way. How long ago I",
+"link": "https://english.stackexchange.com/questions/645048/is-spat-still-used-as-a-variant-of-spate",
+"source": "english.stackexchange.com"
+},
+{
+"title": "Feeling hopeless about ever being able to have an aesthetically pleasing body",
+"summary": "I’m early 20s ~180lbs 5'8 ~26% body fat down from ~187lbs ~30%. I've been lifting consistently 3 days/wk 3 months so far (but missed a couple workouts from holidays) and I'll pick up dieting after the holidays. Still, I've been feeling really, really badly compared to people on social media and IRL ",
+"link": "https://fitness.stackexchange.com/questions/50060/feeling-hopeless-about-ever-being-able-to-have-an-aesthetically-pleasing-body",
+"source": "fitness.stackexchange.com"
+},
+{
+"title": "What mods should be installed for Need for Speed Most Wanted (2005, PC) for the best experience? [closed]",
+"summary": "I do not need more, non-original content, but rather simply a way to play in widescreen with augmented graphics (e.g. higher-resolution textures, more polygons, better lighting).",
+"link": "https://gaming.stackexchange.com/questions/423060/what-mods-should-be-installed-for-need-for-speed-most-wanted-2005-pc-for-the",
+"source": "gaming.stackexchange.com"
+},
+{
+"title": "How do I get the 1/900 achievement in Outer Wilds?",
+"summary": "The description for the 1/900 achievement is Yahaha! You found me! While an amusing Breath of the Wild reference, it's extremely vague about what you have to do to get the achievement, hence this question.",
+"link": "https://gaming.stackexchange.com/questions/423057/how-do-i-get-the-1-900-achievement-in-outer-wilds",
+"source": "gaming.stackexchange.com"
+},
+{
+"title": "How do I get a better completion time on Trick Terminal?",
+"summary": "In Denshattack!, each level has had a medal for completing the level fast enough. Level 1-6-2 Trick Terminal has a pre-set limited completion time, so I can't figure out how to clear the stage any faster. The first time I played the level, there was a notice I could end the run early after meeting t",
+"link": "https://gaming.stackexchange.com/questions/423056/how-do-i-get-a-better-completion-time-on-trick-terminal",
+"source": "gaming.stackexchange.com"
+},
+{
+"title": "Why is QGIS deleting all other vertices when I try to move one?",
+"summary": "I have a layer with a large polygon. If I try to move one of the vertices, all works as expected. Before (original layer) After (original layer) However, if I duplicate the layer and try the same operation, I lose all the other vertices and QGIS instead creates a new polygon, with one vertex on the ",
+"link": "https://gis.stackexchange.com/questions/502897/why-is-qgis-deleting-all-other-vertices-when-i-try-to-move-one",
+"source": "gis.stackexchange.com"
+},
+{
+"title": "Can I include a design in my portfolio if ultimately it was finished by the senior designer?",
+"summary": "I am putting together my portfolio after my position was recently made redundant. There is an app redesign project that I would like to include. I improved the information hierarchy and was tasked to redesign the homepage. I was a bit tricky particularly within the limitations of the existing platfo",
+"link": "https://graphicdesign.stackexchange.com/questions/171263/can-i-include-a-design-in-my-portfolio-if-ultimately-it-was-finished-by-the-seni",
+"source": "graphicdesign.stackexchange.com"
+},
+{
+"title": "How to create arced (curved) text on the outer edges of a round stamp?",
+"summary": "GIMP 3.2.2 on Debian. How do I create arced (curved) text on the outer edges of a round stamp? The text on top side and on bottom side of circle outer edge. PNG image size 1280x1244 pixels. Should I create first new image with 1300 x 1300 pix where the stamp circle will be placed so that there will ",
+"link": "https://graphicdesign.stackexchange.com/questions/171084/how-to-create-arced-curved-text-on-the-outer-edges-of-a-round-stamp",
+"source": "graphicdesign.stackexchange.com"
+},
+{
+"title": "How do I describe this S used in this font?",
+"summary": "I'm looking for the proper words to describe the style of the serif in S of this font. How would you describe that? Is there any font that has that? More props if the font is open.",
+"link": "https://graphicdesign.stackexchange.com/questions/170821/how-do-i-describe-this-s-used-in-this-font",
+"source": "graphicdesign.stackexchange.com"
+},
+{
+"title": "File type for online sales",
+"summary": "For a digital design that will be sold to consumers for printing, is it better to provide a vector pdf file or a jpeg files (which can also be in jpegs format within the pdf)? Thanks for your answers in advance. Have a nice day.",
+"link": "https://graphicdesign.stackexchange.com/questions/169293/file-type-for-online-sales",
+"source": "graphicdesign.stackexchange.com"
+},
+{
+"title": "Do Long-Term Studies Measure Cumulative Tooth-Tissue Loss After Veneer Repairs?",
+"summary": "Do Long-Term Studies of Ceramic Veneers Assess Marginal Microleakage and Bruxism-Related Biomechanical Outcomes? Ceramic laminate veneers are often evaluated through aesthetic results, restoration survival, and reported complications. However, these outcomes do not necessarily establish the long-ter",
+"link": "https://medicalsciences.stackexchange.com/questions/35125/do-long-term-studies-measure-cumulative-tooth-tissue-loss-after-veneer-repairs",
+"source": "health.stackexchange.com"
+},
+{
+"title": "why do multiple health sites say masturbation is safe and harmless along with associating worse effect on moral incorguence?",
+"summary": "There are multiple sites which say masturbation is safe and harmless. Even Australian federal govt. encouraged it (1) But my question is higher orgasm is associated with increase in DHT as shown here (2) Correlation does not prove causation but there is observable documented impact of DHT in libido ",
+"link": "https://medicalsciences.stackexchange.com/questions/35118/why-do-multiple-health-sites-say-masturbation-is-safe-and-harmless-along-with-as",
+"source": "health.stackexchange.com"
+},
+{
+"title": "I need to help Differentiating ACL injury from meniscal pathology on MRI following rotational knee trauma",
+"summary": "I’m an MD–PhD student with an academic interest in the radiological differentiation of acute ligamentous and meniscal injuries following rotational knee trauma. The attached anonymised MRI images demonstrate several interesting features across coronal, sagittal and axial sequences. My preliminary ob",
+"link": "https://medicalsciences.stackexchange.com/questions/35112/i-need-to-help-differentiating-acl-injury-from-meniscal-pathology-on-mri-followi",
+"source": "health.stackexchange.com"
+},
+{
+"title": "Which uncommon, low-dose oral compounds rapidly cross the BBB and clear the human brain within 24 hours?",
+"summary": "(Just to clarify upfront, this is strictly a thought experiment for a sci-fi novel, not medical advice.) I don't come from a medical background, so sorry if I'm not using the exact right terms here. I'm working on a thought experiment for a sci-fi novel where periodic physical pulses reset everyone'",
+"link": "https://medicalsciences.stackexchange.com/questions/35110/which-uncommon-low-dose-oral-compounds-rapidly-cross-the-bbb-and-clear-the-huma",
+"source": "health.stackexchange.com"
+},
+{
+"title": "How is the penetration depth of proton therapy controlled?",
+"summary": "Conventional radiotherapy uses X-rays, which attenuates gradually in human tissues. Proton beams on the other hand stop almost abruptly at a particular depth, where the local radiation dosage reaches the maximum. Such a penetration pattern greatly reduces the collateral damage, but also makes aiming",
+"link": "https://medicalsciences.stackexchange.com/questions/35108/how-is-the-penetration-depth-of-proton-therapy-controlled",
+"source": "health.stackexchange.com"
+},
+{
+"title": "Was the Constitution of 1789 evidence of fraud covering treason in wartime? [closed]",
+"summary": "The answer is painfully obvious when the evidence isn't omitted during the investigation. \"Richard Henry Lee: We live in an enlightened age. People will understand us. To accommodate, has left out the words 9 and 13. Will consent they may be put out. The doctrine of salus populi [is] dangerous. [It]",
+"link": "https://history.stackexchange.com/questions/81523/was-the-constitution-of-1789-evidence-of-fraud-covering-treason-in-wartime",
+"source": "history.stackexchange.com"
+},
+{
+"title": "Why was a slave 30 shekels?",
+"summary": "Exodus indicates a slave that was gored by an ox, the ox is stoned and the master is paid 30 shekels by the owner of the dead ox. Why 30 shekels? Edit, addressing commentators: Book of exodus is the most read book of all time, it has been copied intact/verbatim for nearly 3000 years, lists a price o",
+"link": "https://history.stackexchange.com/questions/81521/why-was-a-slave-30-shekels",
+"source": "history.stackexchange.com"
+},
+{
+"title": "Is this a 125-year-old advertisement for dildos?",
+"summary": "In the April 13, 1901, edition of the National Police Gazette (p. 13, col. 2), I came across the following advertisement for \"Rubber Novelties\" by the Peck Publishing Company of New York. Immediately below it, the same company advertises a book entitled Confessions of a Typewriter , which it describ",
+"link": "https://history.stackexchange.com/questions/81518/is-this-a-125-year-old-advertisement-for-dildos",
+"source": "history.stackexchange.com"
+},
+{
+"title": "Is Jim Tully's Beggars of Life (1924) a fictionalized memoir or a genuine autobiography?",
+"summary": "I have been reading firsthand accounts of American hobo culture during the late nineteenth and early twentieth centuries, including Jim Tully's Beggars of Life (1924) and Jack Black's You Can't Win (1926). I was under the impression that Beggars of Life , originally subtitled A Hobo Autobiography , ",
+"link": "https://history.stackexchange.com/questions/81513/is-jim-tullys-beggars-of-life-1924-a-fictionalized-memoir-or-a-genuine-autobi",
+"source": "history.stackexchange.com"
+},
+{
+"title": "How did Romans calculate how long daytime was?",
+"summary": "I read citation needed that the Romans divided daytime into 12 equal segments called day hours, and then divided the night into 12 other equal segments called night hours. So if one day had 15 hours of daylight, its daytime would be ben divided into 12 segments, each 15/12 hours long; then the night",
+"link": "https://history.stackexchange.com/questions/81508/how-did-romans-calculate-how-long-daytime-was",
+"source": "history.stackexchange.com"
+},
+{
+"title": "Interaction between honest-but-rude people and polite people who can't address reality?",
+"summary": "How do people handle this while still being able to address the problem? I get a lot of people saying \"why don't you tell me what you really think\" to people just turning away and ignore me because I'm negative, when I'm just trying to address the issue and fix the problem and look at the problem re",
+"link": "https://interpersonal.stackexchange.com/questions/32195/interaction-between-honest-but-rude-people-and-polite-people-who-cant-address-r",
+"source": "interpersonal.stackexchange.com"
+},
+{
+"title": "Why does every hairdresser tell me my natural hair colour is \"light brown\" when I ask them? [closed]",
+"summary": "In winter, my roots grow out light brown they say. I see dark brown :( and my dad says I'm a brunette, but he's not a hair professional :( How can I find out what my REAL natural hair colour actually is? And what is my actual shade ? natural ? primary ash ?",
+"link": "https://interpersonal.stackexchange.com/questions/32194/why-does-every-hairdresser-tell-me-my-natural-hair-colour-is-light-brown-when",
+"source": "interpersonal.stackexchange.com"
+},
+{
+"title": "After flushing a public toilet should one lift the seat, lid, or neither?",
+"summary": "Does this depend on whether the toilet is a disabled toilet, parents room, or gendered? On one hand if you dont lift anything you prevent people coming in to do something other than expel bodily wastes from dropping objects into the toilet, but most people coming in will have to lift the lid; if you",
+"link": "https://interpersonal.stackexchange.com/questions/31187/after-flushing-a-public-toilet-should-one-lift-the-seat-lid-or-neither",
+"source": "interpersonal.stackexchange.com"
+},
+{
+"title": "How can I gradually move an online romantic relationship with a shy person towards meeting in person?",
+"summary": "I've been romantically texting with Hannah for two years. I'd like to meet her in person for a low-pressure coffee or walk, but she says she's extremely shy about meeting up... or having phone calls, or even sending voice notes. Assuming her shyness is genuine and as debilitating as it appears, how ",
+"link": "https://interpersonal.stackexchange.com/questions/31182/how-can-i-gradually-move-an-online-romantic-relationship-with-a-shy-person-towar",
+"source": "interpersonal.stackexchange.com"
+},
+{
+"title": "Shortened version of Indian names",
+"summary": "I'm more-or-less a country bumpkin who works with quite a few people from India and interact with them on a daily basis. I very much value being polite and always appreciate it when someone asks me if I would like to be addressed as Pete or Peter - I've gotta imagine that if I said, \"most people cal",
+"link": "https://interpersonal.stackexchange.com/questions/31178/shortened-version-of-indian-names",
+"source": "interpersonal.stackexchange.com"
+},
+{
+"title": "How to transmit pulses from RFM95 to an ESP32?",
+"summary": "Would like to use RFM95/ESP32 to transmit 1 to 10 Hz, 5 V pulses to another ESP32 for processing. Only 4 pulses will be required to be counted. HOW?",
+"link": "https://iot.stackexchange.com/questions/8337/how-to-transmit-pulses-from-rfm95-to-an-esp32",
+"source": "iot.stackexchange.com"
+},
+{
+"title": "Ikea DIRAGERA HubS not working with matter would a 3rd party router fix that?",
+"summary": "To start with- I've done ALL the standard troubleshooting (Ikea has that list). I've narrowed it down to my ISP modem which is Telus t3200M. I have tried messing with every setting that's relevant. The only change I've managed, is when pairing, it went from setting up connection and stalling to devi",
+"link": "https://iot.stackexchange.com/questions/8336/ikea-diragera-hubs-not-working-with-matter-would-a-3rd-party-router-fix-that",
+"source": "iot.stackexchange.com"
+},
+{
+"title": "Merlin Slide 600 + Shelley Uni",
+"summary": "After reading the manual, I had the gate installer use the Merlin Slide 600. The plan was to use a Shelly Uni to do the automation. The alternative was to use MyQ, which the forums say that the manufacturer actively blocks attempts at automation. This was the plan. When I got back home, and the inst",
+"link": "https://iot.stackexchange.com/questions/8330/merlin-slide-600-shelley-uni",
+"source": "iot.stackexchange.com"
+},
+{
+"title": "How can I remotely monitor water tank levels using a radar sensor and LoRa?",
+"summary": "I am working on a water-level monitoring system for an overhead water tank. The system needs to measure the level without physical contact with the water and transmit readings over a long distance to a cloud dashboard. I am considering a radar level sensor with LoRa communication. The deployment may",
+"link": "https://iot.stackexchange.com/questions/8329/how-can-i-remotely-monitor-water-tank-levels-using-a-radar-sensor-and-lora",
+"source": "iot.stackexchange.com"
+},
+{
+"title": "Why are the shelleys failing",
+"summary": "I am running H.A. in a NUC and using a ZStick 10 Pro. Things have been running well for a while. All of a sudden, ever Shelley Wave 2PM fails to include and exhibits a brick like behaviour., The interview stops on NodeInfo or ProtocolInfo . Restarting the NUC does nothing Unplugging and replugging t",
+"link": "https://iot.stackexchange.com/questions/8318/why-are-the-shelleys-failing",
+"source": "iot.stackexchange.com"
+},
+{
+"title": "If the Supreme Court of Canada \"do not need to hear you\", why bother holding an oral hearing?",
+"summary": "In Purolator Courier v. Cornwall Gravel , 1980 CanLII 35 (SCC), [1980] 2 SCR 118 , Chief Justice Bora Laskin spouted just this one paragraph with merely 39 words. The judgment of the Court was delivered orally by THE CHIEF JUSTICE—We do not need to hear you, Mr. Rasmussen and Mr. Keenleyside. We are",
+"link": "https://law.stackexchange.com/questions/118251/if-the-supreme-court-of-canada-do-not-need-to-hear-you-why-bother-holding-an",
+"source": "law.stackexchange.com"
+},
+{
+"title": "Who argued that 30 days is too short a timeline for judicial review?",
+"summary": "On his website, “Time Limits in Judicial Review: Robertson v Rural Municipality of Murray Harbour , 2025 PESC 60” (31 August 2026) , law prof. Paul Daly blogged Judicial review applications have to be brought in a timely manner. Hence the relatively short deadlines for filing applications to seek ju",
+"link": "https://law.stackexchange.com/questions/118248/who-argued-that-30-days-is-too-short-a-timeline-for-judicial-review",
+"source": "law.stackexchange.com"
+},
+{
+"title": "What specifies the time zone (and calendar) when dates and times are mentioned in the US Constitution?",
+"summary": "Twentieth amendment, section 1: The terms of the President and the Vice President shall end at noon on the 20th day of January, and the terms of Senators and Representatives at noon on the 3d day of January, of the years in which such terms would have ended if this article had not been ratified; and",
+"link": "https://law.stackexchange.com/questions/118245/what-specifies-the-time-zone-and-calendar-when-dates-and-times-are-mentioned-i",
+"source": "law.stackexchange.com"
+},
+{
+"title": "Do Canadian judges allow self-represented litigants to reject reasonable settlement offers in the public interest, without adverse costs?",
+"summary": "To what degree do Canadian judges award costs against a self-represented litigant (SRL) who — to establish a legal precedent in the public weal, and publicize important issues — has refused a reasonable settlement offer; this policy has been codified in the rules of court of many provinces (see, e.g",
+"link": "https://law.stackexchange.com/questions/118244/do-canadian-judges-allow-self-represented-litigants-to-reject-reasonable-settlem",
+"source": "law.stackexchange.com"
+},
+{
+"title": "Are there any parts of the U.S. Constitution whose plain literal meaning is routinely ignored, other than the right to a jury trial?",
+"summary": "As discussed in this question , there is a long body of jurisprudence (Callan, Baldwin, Duncan, Blanton, etc.) holding that the U.S. Constitution only requires a jury trial for crimes with a maximum punishment of more than six months in prison, even though Article III, Section 2, Clause 3 says that ",
+"link": "https://law.stackexchange.com/questions/118242/are-there-any-parts-of-the-u-s-constitution-whose-plain-literal-meaning-is-rout",
+"source": "law.stackexchange.com"
+},
+{
+"title": "In Serbo-Croatian, why is there the alternation between 'k' and 'c' (/ts/) in the words \"ptica\" (bird) and \"patak\" (duck)?",
+"summary": "In Serbo-Croatian, why did the Third Slavic Palatalization affect the word \"ptica\" (bird, from Proto-Slavic *puti:ku), but not the word \"patka\" (duck, from Proto-Slavic *putiku), when the only difference between them in Proto-Slavic was the accent?",
+"link": "https://linguistics.stackexchange.com/questions/53960/in-serbo-croatian-why-is-there-the-alternation-between-k-and-c-ts-in-th",
+"source": "linguistics.stackexchange.com"
+},
+{
+"title": "use of (the) most",
+"summary": "Suppose a party loses voters to several rivals: 35% go to party A, 30% to B, 21% to C, and the rest elsewhere. Party A got the most votes from the lost voters. Party A got most votes from the lost voters. Most of the lost voters went to party A. The lost voters mostly went to party A. I understand (",
+"link": "https://linguistics.stackexchange.com/questions/53958/use-of-the-most",
+"source": "linguistics.stackexchange.com"
+},
+{
+"title": "Can two words in different languages be absolutely synonymous?",
+"summary": "Research question: Is it possible for two lexical items belonging to different natural languages to have exactly the same semantic content, including all their senses, connotations, pragmatic implications, registers, figurative uses, and context-dependent meanings? I am not asking whether two words ",
+"link": "https://linguistics.stackexchange.com/questions/53951/can-two-words-in-different-languages-be-absolutely-synonymous",
+"source": "linguistics.stackexchange.com"
+},
+{
+"title": "In languages with evidentiality, do people \"lie\" by using the wrong identifier?",
+"summary": "Many languages (e.g. Quechua) mark evidentiality in some way, as with a suffix indicating whether something was directly observed, inferred, hearsay, or something else. Do people lie by using the wrong suffix? E.g. by saying \"Joe took the cookies? [directly observed]\" when, in fact, the speaker only",
+"link": "https://linguistics.stackexchange.com/questions/53950/in-languages-with-evidentiality-do-people-lie-by-using-the-wrong-identifier",
+"source": "linguistics.stackexchange.com"
+},
+{
+"title": "Connotations of \"get\" [migrated]",
+"summary": "I feel the following are the connotations of \" get \" ( wiktionary ): A process which changes states in a relatively mindless, chaotic or random way. The state change is simple, cheap, frequent. Some states are more sticky, stable, irreversible than others. The state change is relatively easy to affe",
+"link": "https://linguistics.stackexchange.com/questions/53949/connotations-of-get",
+"source": "linguistics.stackexchange.com"
+},
+{
+"title": "Can $\\dfrac{3x}{1-x}+\\sum_{k=1}^{K}\\dfrac{2^kP_k\\,x^{2^k}}{1-x^{2^k}}$ have exactly $P_k$ real cycles of period $2^k$ for $K\\ge 3$?",
+"summary": "Background: maps that count their own periodic points Let $f\\in\\mathbb R(x)$ with $f(0)=0$ , viewed as a map of $\\mathbb{RP}^1=\\mathbb R\\cup\\{\\infty\\}$ . Let $N_n(f)$ be the number of points of $\\mathbb{RP}^1$ fixed by $f^{\\circ n}$ . Call $f$ self-counting if its Maclaurin coefficients are these co",
+"link": "https://math.stackexchange.com/questions/5160583/can-dfrac3x1-x-sum-k-1k-dfrac2kp-k-x2k1-x2k-have-exac",
+"source": "math.stackexchange.com"
+},
+{
+"title": "Proving the existence of a set of $n$ distinct positive integers whose sum is divisible by every element",
+"summary": "Prove that for every integer $n\\geq 3$ , there exists a set $A$ consisting of $n$ distinct positive integers such that $ a\\mid \\sum_{x\\in A}x $ for every $a\\in A$ . My attempt: I tried to construct such a set recursively. Let $a_1=1,a_2=2,a_3=3,$ and define $$ a_k=\\sum_{i=1}^{k-1}a_i,\\qquad k\\geq4. ",
+"link": "https://math.stackexchange.com/questions/5160582/proving-the-existence-of-a-set-of-n-distinct-positive-integers-whose-sum-is-di",
+"source": "math.stackexchange.com"
+},
+{
+"title": "$\\varepsilon$-net Expansion of Vectors",
+"summary": "I working on exercise 4.34 in Vershynin's High Dimensional Probability, shown here Before even getting into solving the question I realized I don't fully understand it. Here is the hint from the back of the book The first thing I didn't understand was what to do if $|\\mathcal{N}| , but I assume in t",
+"link": "https://math.stackexchange.com/questions/5160578/varepsilon-net-expansion-of-vectors",
+"source": "math.stackexchange.com"
+},
+{
+"title": "What did Dehornoy mean by his definition of *rank*?",
+"summary": "In this slide show of Patrick Dehornoy's talk on Laver tables, the first line of slide 13 reads “ Definition.— A rank is a set R such that f : R→R implies f ∈ R. (this exists...)” I am trying to make sense of this definition. It seems to be saying that, if $R$ is a rank, then $R^R\\subseteq R$ . Howe",
+"link": "https://math.stackexchange.com/questions/5160566/what-did-dehornoy-mean-by-his-definition-of-rank",
+"source": "math.stackexchange.com"
+},
+{
+"title": "How can we develop a geometric intuition for functions as points in $L^2$?",
+"summary": "When we first learn mathematics, we develop a geometric intuition for spaces such as $\\mathbb{R}$ , $\\mathbb{R}^2$ , and $\\mathbb{R}^3$ . We can visualize points, vectors, distances, and angles. However, when studying functional analysis, I find it difficult to develop a similar intuition for infini",
+"link": "https://math.stackexchange.com/questions/5160563/how-can-we-develop-a-geometric-intuition-for-functions-as-points-in-l2",
+"source": "math.stackexchange.com"
+},
+{
+"title": "DSolve gives an incorrect solution for the Black-Scholes equation written forward in time",
+"summary": "I'm solving the Black-Scholes equation for a call option, with t as the time to expiry, so that the payoff is an initial condition: $$u_t = \\tfrac12 v^2 s^2 u_{ss} + r s\\,u_s - r u, \\qquad u(s,0) = \\max(s-k,\\,0)$$ pde = D[u[s, t], t] == v^2 s^2/2 D[u[s, t], {s, 2}] + r s D[u[s, t], s] - r u[s, t]; s",
+"link": "https://mathematica.stackexchange.com/questions/320277/dsolve-gives-an-incorrect-solution-for-the-black-scholes-equation-written-forwar",
+"source": "mathematica.stackexchange.com"
+},
+{
+"title": "DSolve returns zero for the heat equation with Neumann conditions and a cosine initial condition",
+"summary": "I'm solving the heat equation on an insulated rod: $$u_t = u_{xx}, \\qquad u(x,0) = \\cos 2x, \\qquad u_x(0,t) = u_x(\\pi,t) = 0$$ ic[f_] := {D[u[x, t], t] == D[u[x, t], {x, 2}], u[x, 0] == f, Derivative[1, 0][u][0, t] == 0, Derivative[1, 0][u][Pi, t] == 0}; sol = DSolve[ic[Cos[2 x]], u[x, t], {x, t}] (",
+"link": "https://mathematica.stackexchange.com/questions/320276/dsolve-returns-zero-for-the-heat-equation-with-neumann-conditions-and-a-cosine-i",
+"source": "mathematica.stackexchange.com"
+},
+{
+"title": "4D discrete grid plot with a colorbar legend: Is the given code correct? and are there built-in alternatives?",
+"summary": "I am relatively new to Mathematica and want to have a discrete 3D scatter plot of a three-variable function $f(\\theta, \\beta, \\gamma) \\in [0, 1]$ evaluated on a grid of points, using color as the 4th dimension with a matching $[0, 1]$ colorbar. I checked existing 4D plotting answers (such as Plot 4D",
+"link": "https://mathematica.stackexchange.com/questions/320271/4d-discrete-grid-plot-with-a-colorbar-legend-is-the-given-code-correct-and-are",
+"source": "mathematica.stackexchange.com"
+},
+{
+"title": "BoxRatios is not respected in 3D graphics",
+"summary": "The same object with increasing its height, BoxRatios -> Automatic is respected. mesh = BoundaryMeshRegion[{{18, 107}, {11, 111}, {12, 108}, {22, 100}, {30, 93}, {28, 91}, {38, 80}, {40, 78}, {39, 69}, {40, 66}, {43, 65}, {43, 66}, {44, 73}, {48, 71}, {64, 59}, {67, 49}, {70, 50}, {71, 54}, {73, 57}",
+"link": "https://mathematica.stackexchange.com/questions/320269/boxratios-is-not-respected-in-3d-graphics",
+"source": "mathematica.stackexchange.com"
+},
+{
+"title": "Bug in DiscretizeRegion crashes kernel",
+"summary": "This works on version 14.3.0 . x = 45.2`; pts = {{42.09999999999999`, 262.8`}, {44.5`, 262.`}, {45.44721359549996`, 262.77639320225`}, {40.99999999999997`, 265.`}, {46.`, 263.`}, {47.00000000000001`, 265.`}, {45.`, 265.`}, {x, 263.`}, {40, 261}, {48, 261}, {48, 267}, {40, 267}}; BoundaryMeshRegion[p",
+"link": "https://mathematica.stackexchange.com/questions/320266/bug-in-discretizeregion-crashes-kernel",
+"source": "mathematica.stackexchange.com"
+},
+{
+"title": "Can I still drive on my tire [closed]",
+"summary": "I hitthe curb and scraped it pulling into my driveway. Is my wheel and rim still able to be driven on?",
+"link": "https://mechanics.stackexchange.com/questions/103610/can-i-still-drive-on-my-tire",
+"source": "mechanics.stackexchange.com"
+},
+{
+"title": "What happened to my car paint (Honda)?",
+"summary": "I just noticed this paint issue on my 2018 Honda HR-V. It only happens on the side mirrors. I wonder if the windshield fluid damaged the paint. I use Rain-X All Season windshield fluid. Any simple DIY tricks I can use to fix it?",
+"link": "https://mechanics.stackexchange.com/questions/103606/what-happened-to-my-car-paint-honda",
+"source": "mechanics.stackexchange.com"
+},
+{
+"title": "Battery dies completely if I turn the car off. Could it be a blown fuse?",
+"summary": "Kia sportage battery goes dead if I turn the car off. But it will get jumped right away. Could it be a blown fuse? And now my esc off light is on and won’t go off. I’m afraid to turn my car off.",
+"link": "https://mechanics.stackexchange.com/questions/103604/battery-dies-completely-if-i-turn-the-car-off-could-it-be-a-blown-fuse",
+"source": "mechanics.stackexchange.com"
+},
+{
+"title": "Full load vs. normal tyre pressure for UK city driving?",
+"summary": "My car's door sticker lists a lower tyre pressure for normal load (1 to 3 people) and a higher pressure for a full load. I'm a new driver doing mostly short city trips in the UK (plenty of potholes, speed bumps, wet weather). Which one should I use day-to-day? are there any downsides to just going w",
+"link": "https://mechanics.stackexchange.com/questions/103598/full-load-vs-normal-tyre-pressure-for-uk-city-driving",
+"source": "mechanics.stackexchange.com"
+},
+{
+"title": "Hood Not Opening- How can I determine if it is the hood latch or the cable?",
+"summary": "The hood on my 2000 Mazda Protege is not opening, it only opens when someone is holding the lever from the inside. I already sprayed degreaser on the latch to clean it up and it's still not opening. How do I know if the issue is 1) the cable or 2) the actual hood latch? I'm thinking of making a smal",
+"link": "https://mechanics.stackexchange.com/questions/103596/hood-not-opening-how-can-i-determine-if-it-is-the-hood-latch-or-the-cable",
+"source": "mechanics.stackexchange.com"
+},
+{
+"title": "Reverse-engineering NPV, IRR, ROE & DSCR (3.23) in an Industrial Feasibility Summary [closed]",
+"summary": "I am reviewing a high-level economic feasibility summary for an industrial project and trying to reverse-engineer the exact formulas the original author used to calculate the Simple Payback, NPV, IRR, ROE, and DSCR . Below are the exact numbers and assumptions from the summary tables: Project Timeli",
+"link": "https://money.stackexchange.com/questions/172390/reverse-engineering-npv-irr-roe-dscr-3-23-in-an-industrial-feasibility-sum",
+"source": "money.stackexchange.com"
+},
+{
+"title": "Opening vs Claiming vs Accessing Trump Accounts",
+"summary": "I'm confused by these Trump Accounts and how to know what the state of a given account is for a particular minor or whether an account exists at all. Did every minor in the United States (age Secondarily I'm confused by this language of claiming an account, is this verbiage specific to Trump account",
+"link": "https://money.stackexchange.com/questions/172383/opening-vs-claiming-vs-accessing-trump-accounts",
+"source": "money.stackexchange.com"
+},
+{
+"title": "Does this create a Straddle for Income Tax Purposes",
+"summary": "If an investor owns QQQM, then that represents indirect economic exposure to Tesla. Suppose the investor wants to continue to own QQQM but is bearish on Tesla. As such, he sells (writes) naked out-of-the-money calls on Tesla. For U.S. income tax purposes, does this create a straddle? The argument th",
+"link": "https://money.stackexchange.com/questions/172376/does-this-create-a-straddle-for-income-tax-purposes",
+"source": "money.stackexchange.com"
+},
+{
+"title": "FSA administrator demands \"receipts\" to reimburse nanny wages",
+"summary": "For years, I have hired nannies to care for my kids above the table, and I have emailed paystubs, and filed wages quarterly at the state level and annually with the IRS on a w3. My employer switched to Fidelity as an FSA administrator and they have refused to reimburse even a cent of nanny pay all y",
+"link": "https://money.stackexchange.com/questions/172375/fsa-administrator-demands-receipts-to-reimburse-nanny-wages",
+"source": "money.stackexchange.com"
+},
+{
+"title": "Is there a tax or financial benefit to converting capital losses into increased cost basis earlier?",
+"summary": "Note: I am well aware of wash sale rules. This question assumes I'm selling at a gain, NOT selling at a loss. Suppose I'm in tax bracket X today and expect to be in tax bracket Y after retirement, and X > Y. Additionally, suppose I have $100,000 of capital losses (carried over from previous years), ",
+"link": "https://money.stackexchange.com/questions/172370/is-there-a-tax-or-financial-benefit-to-converting-capital-losses-into-increased",
+"source": "money.stackexchange.com"
+},
+{
+"title": "2010s-2020s TV show: a river, a chance meeting, a medieval romance",
+"summary": "I'm looking for a medieval or medieval-fantasy series released after 2010. It's not in English, not an Asian production, and the original title uses the Latin alphabet. The scene: a woman is bathing nude and alone in a shallow river when a man finds her. She covers herself with her hands while they ",
+"link": "https://movies.stackexchange.com/questions/134717/2010s-2020s-tv-show-a-river-a-chance-meeting-a-medieval-romance",
+"source": "movies.stackexchange.com"
+},
+{
+"title": "What defines common practice treatment of dissonance in 6-4 chords?",
+"summary": "At the moment, I am studying ‘common practice’ 64 chords and wanted to find out more about this definition, and its implications for the treatment of dissonance. In most of the dissonant 64 chords I have come across (passing, auxiliary, pedal, and cadential), including all in ‘Harmony and Voice Lead",
+"link": "https://music.stackexchange.com/questions/147767/what-defines-common-practice-treatment-of-dissonance-in-6-4-chords",
+"source": "music.stackexchange.com"
+},
+{
 "title": "MontageBench: Can Agents Recreate Applications from Screen Recordings Alone?",
 "summary": "arXiv:2612.49163v1 Announce Type: new Abstract: Coding agents now build complete applications; recreating one tests whether they also understand software. Existing benchmarks, however, either let agents query a reference or rebuild one page from one video; neither tests recreation from screen record",
 "link": "https://arxiv.org/abs/2612.49163",
@@ -4276,527 +4798,5 @@
 "summary": "Bournez, Graça and Pouly (2016) , proved $\\mathrm{ALP} = \\mathrm{FP}_{\\mathbb{R}}$ , ( $FP_{\\mathbb R}$ defined using cauchy representations) with $ALP$ being polynomial ODEs whose trajectories have polynomially bounded arc length. Is there an analogous characterization of the functional polynomial ",
 "link": "https://cstheory.stackexchange.com/questions/57374/alp-characterization-of-mathrmfph-mathbbr",
 "source": "cstheory.stackexchange.com"
-},
-{
-"title": "Can unbounded computational power be achieved in deterministic linear time under an unknown physical paradigm?",
-"summary": "Consider a strictly increasing hierarchy of computational capabilities: $$C_0\\subsetneq C_1\\subsetneq C_2\\subsetneq\\cdots$$ More generally, let $\\mathcal H=(C_\\alpha)_{\\alpha\\in I}$ be an ordinal-indexed hierarchy with no terminal level, satisfying $$C_\\alpha\\subsetneq C_{\\alpha+1}$$ whenever both l",
-"link": "https://cstheory.stackexchange.com/questions/57371/can-unbounded-computational-power-be-achieved-in-deterministic-linear-time-under",
-"source": "cstheory.stackexchange.com"
-},
-{
-"title": "Is generalizable prompt optimization possible without relying on another LLM?",
-"summary": "I've spent the past few months developing a local prompt optimization engine based on a hybrid architecture combining NLP, symbolic reasoning, and probabilistic inference. I currently have a working prototype integrated into a Chromium extension, with all processing running locally. While I've achie",
-"link": "https://datascience.stackexchange.com/questions/140168/is-generalizable-prompt-optimization-possible-without-relying-on-another-llm",
-"source": "datascience.stackexchange.com"
-},
-{
-"title": "Drift-triggered retraining: what if the model’s predictions change the outcomes?",
-"summary": "I worked on an MLOps setup for clinical prediction models at DataToBiz. The client was a US healthcare technology provider, and their patient risk and disease prediction models weren't being retrained consistently. Here is how we built it: Patient data was processed with PySpark and AWS Lambda, incl",
-"link": "https://datascience.stackexchange.com/questions/140165/drift-triggered-retraining-what-if-the-model-s-predictions-change-the-outcomes",
-"source": "datascience.stackexchange.com"
-},
-{
-"title": "How can I predict API latency spikes and HTTP 5xx error rate increases 15 minutes ahead using time-series monitoring data?",
-"summary": "We are trying to predict API p95 latency and HTTP 5xx error rates 5–15 minutes ahead using historical monitoring data from VictoriaMetrics. We have experimented with CatBoost regression and classification, lagged features, rolling statistics, and Chronos-3 Mini with additional covariates, including ",
-"link": "https://datascience.stackexchange.com/questions/140154/how-can-i-predict-api-latency-spikes-and-http-5xx-error-rate-increases-15-minute",
-"source": "datascience.stackexchange.com"
-},
-{
-"title": "Global model or per-series models for SKU x region demand with external regressors?",
-"summary": "I'm working on a demand forecasting problem for a paints and coatings manufacturer with 1,500+ SKUs sold across several regions. The training data is ERP history at SKU and regional level, plus external signals such as economic indicators and raw material prices. There are thousands of related SKU x",
-"link": "https://datascience.stackexchange.com/questions/140153/global-model-or-per-series-models-for-sku-x-region-demand-with-external-regresso",
-"source": "datascience.stackexchange.com"
-},
-{
-"title": "Train-test split and data augmentation strategy for small time-series classification dataset using 1D CNN",
-"summary": "I have a relatively small time-series dataset for a binary classification problem. Each observation consists of a sequence of numerical measurements collected over a fixed period. I am using a 1D Convolutional Neural Network (CNN) to classify each sequence into one of two categories. My dataset cont",
-"link": "https://datascience.stackexchange.com/questions/140147/train-test-split-and-data-augmentation-strategy-for-small-time-series-classifica",
-"source": "datascience.stackexchange.com"
-},
-{
-"title": "Can DolphinDB's CTP Sopt plugin overflow its 128-byte fd_set and corrupt the stack when fd numbers exceed 1023?",
-"summary": "I'm collecting CTP Sopt market data with DolphinDB 3.00.5 (build 2026.02.06, Linux x86_64) and the ctpSopt plugin 3.00.5.8, loaded into the database process. During a period when the process held over 2600 open descriptors, the server died with SIGSEGV (exit code 139) at the exact moment the plugin ",
-"link": "https://dba.stackexchange.com/questions/353140/can-dolphindbs-ctp-sopt-plugin-overflow-its-128-byte-fd-set-and-corrupt-the-sta",
-"source": "dba.stackexchange.com"
-},
-{
-"title": "Very poor performance migrating from Mysql 5.x to 8.X",
-"summary": "First server Centos with legacy Mysql 5.0.x New server Latest Ubuntu with Mysql 8.4.x A database is migrated, its tables are myIsam Very simple query involving only one table, no indexes on both server. A full table scan is executed. The execution time is 10 times slower on new server. Cannot find a",
-"link": "https://dba.stackexchange.com/questions/353139/very-poor-performance-migrating-from-mysql-5-x-to-8-x",
-"source": "dba.stackexchange.com"
-},
-{
-"title": "Aurora PostgreSQL 15.17 — How can rds_superuser transfer an IAM-owned table and revoke PUBLIC CREATE granted by rdsadmin?",
-"summary": "We are migrating an existing Aurora PostgreSQL 15.17 application toward least-privilege database access. Our current configuration: postgres is a password-authenticated administrator with NOSUPERUSER, CREATEROLE and rds_superuser membership. db_owner is a separate PostgreSQL login owning the databas",
-"link": "https://dba.stackexchange.com/questions/353137/aurora-postgresql-15-17-how-can-rds-superuser-transfer-an-iam-owned-table-and",
-"source": "dba.stackexchange.com"
-},
-{
-"title": "What can only go wrong with a Distributed Availability Group?",
-"summary": "The Question What can only go wrong with a Distributed Availability Group? That is, is there anything that: A) Is a way that a Distributed Availability Group can fail that does not apply to regular AGs? B) Interoperates with Distributed Availability Group in a way that reduces functionality? C) Can ",
-"link": "https://dba.stackexchange.com/questions/353136/what-can-only-go-wrong-with-a-distributed-availability-group",
-"source": "dba.stackexchange.com"
-},
-{
-"title": "How can you safely rebalance a Valkey Cluster when adding or removing nodes in production?",
-"summary": "I'm looking into the operational challenges of managing a Valkey Cluster in a production environment, particularly when scaling the cluster by adding or removing nodes. From what I read Valkey (like Redis) Cluster uses hash slots to distribute keys across nodes. When the cluster topology changes, sl",
-"link": "https://dba.stackexchange.com/questions/353135/how-can-you-safely-rebalance-a-valkey-cluster-when-adding-or-removing-nodes-in-p",
-"source": "dba.stackexchange.com"
-},
-{
-"title": "Ensure CRDs are installed first",
-"summary": "I want to use Traefik as an ingress controller. I did what is written in the official doc on setting up Traefik with Kubernetes . However when I install it with # Install the chart into the 'traefik' namespace helm install traefik traefik/traefik \\ --namespace traefik \\ --values values.yaml I encoun",
-"link": "https://devops.stackexchange.com/questions/21773/ensure-crds-are-installed-first",
-"source": "devops.stackexchange.com"
-},
-{
-"title": "How do I collect DORA metrics from GH?",
-"summary": "I am expected to provide DORA metrics to leadership every quarter for my team. I'd very much like to automate the data collection part. Mainly looking for Lead time (branch creation -> merged to master) Change failure rate (any hotfix that follows a release) I'd like to track all 5 metrics if possib",
-"link": "https://devops.stackexchange.com/questions/21772/how-do-i-collect-dora-metrics-from-gh",
-"source": "devops.stackexchange.com"
-},
-{
-"title": "WebRTC session must not break",
-"summary": "I am planning a solution for moving the live AI sessions on different GPUs, without breaking the session it-self. Media gateway will keep the connection open I will be storing the checkpoints, and based on predefined policy I can move the sessions to different GPUs. I read about Kubernetes StatefulS",
-"link": "https://devops.stackexchange.com/questions/21769/webrtc-session-must-not-break",
-"source": "devops.stackexchange.com"
-},
-{
-"title": "How can a Cloud Run release workflow support audited maintenance and rollback?",
-"summary": "We have been developing a system for a long time and have spent three days investigating a structural release-process failure. We are asking for help from people with experience in Google Cloud. Our current service is still running on Cloud Run. We are looking for a supported, authorized maintenance",
-"link": "https://devops.stackexchange.com/questions/21767/how-can-a-cloud-run-release-workflow-support-audited-maintenance-and-rollback",
-"source": "devops.stackexchange.com"
-},
-{
-"title": "How to run server.js for multiple Windows users",
-"summary": "I'm having trouble restarting my NodeJS server using a file server.js . Currently, we run it through CMD using node server.js But since both I and a colleague from the services team are developing it, every time we make a change to the server, we need to stop it and start it again. The problem is th",
-"link": "https://devops.stackexchange.com/questions/21747/how-to-run-server-js-for-multiple-windows-users",
-"source": "devops.stackexchange.com"
-},
-{
-"title": "Lost power in a kitchen circuit. No tripped breakers. Resetting has no effect. How to troubleshoot?",
-"summary": "Lost power in several kitchen outlets suddenly during the day. In the panel there are two 20 A breakers marked \"Kitchen outlets\". One of them is routed to the isle which is now out. Turns out the other one is also controlling a couple of outlets in the living room (which shares a wall with the kitch",
-"link": "https://diy.stackexchange.com/questions/336434/lost-power-in-a-kitchen-circuit-no-tripped-breakers-resetting-has-no-effect-h",
-"source": "diy.stackexchange.com"
-},
-{
-"title": "What thread does a Milwaukee 2550 M12 rivet gun have for its nosepieces?",
-"summary": "There seem to be a lot of commonly available and inexpensive non-OEM nosepiece parts for the Milwaukee 2550 M12 rivet gun . But I can't find anything published which states their thread (diameter & pitch). Reason: I have a different rivet gun and it would be nice to know if I could use these cheap r",
-"link": "https://diy.stackexchange.com/questions/336427/what-thread-does-a-milwaukee-2550-m12-rivet-gun-have-for-its-nosepieces",
-"source": "diy.stackexchange.com"
-},
-{
-"title": "Can we replace tiny square LED lights in a strip?",
-"summary": "We have undercabinet wired-in LED lighting with tiny square lights. They do not pop out. Do we have to replace the entire fixture now that 2 lights have gone dim?",
-"link": "https://diy.stackexchange.com/questions/336426/can-we-replace-tiny-square-led-lights-in-a-strip",
-"source": "diy.stackexchange.com"
-},
-{
-"title": "Are my contractor’s gas fittings dangerous?",
-"summary": "Connecting to the main gas line, my contractor fabricated this multi-connector setup. With the number of joints I’m wondering, is there a better way to do this but more importantly, is it safe ?",
-"link": "https://diy.stackexchange.com/questions/336423/are-my-contractor-s-gas-fittings-dangerous",
-"source": "diy.stackexchange.com"
-},
-{
-"title": "Are freeze/thaw cycles damaging to a foundation?",
-"summary": "Earlier this year a tree fell on my house. It was ruled a total loss. The house will be demolished and rebuilt, keeping only the foundation. There have been delays in getting it demolished. Rain is able to seep down through the house and accumulate in the basement. It is not clear how much water is ",
-"link": "https://diy.stackexchange.com/questions/336422/are-freeze-thaw-cycles-damaging-to-a-foundation",
-"source": "diy.stackexchange.com"
-},
-{
-"title": "How can I prepare myself for a career in Speech Processing and Audio AI? [closed]",
-"summary": "I am an M.Sc. student in Communications Systems, focusing on Signal Processing and Speech Processing. I have a background in Digital Signal Processing and some practical experience with Python, PyTorch, and speech-processing projects. My goal is to get my first international remote work opportunity ",
-"link": "https://dsp.stackexchange.com/questions/100065/how-can-i-prepare-myself-for-a-career-in-speech-processing-and-audio-ai",
-"source": "dsp.stackexchange.com"
-},
-{
-"title": "Non-OCR frame filtering for bar chart race videos: detecting vertical label overlap during bar scrolling",
-"summary": "Goal: Reconstruct time-series data from bar chart race videos to re-render custom charts. Pipeline: Extract frames via ffmpeg . Filter out \"corrupted\" frames —frames mid-transition where bars scroll up/down and two or more category labels/bars vertically overlap , leaving only clean/stable frames fo",
-"link": "https://dsp.stackexchange.com/questions/100062/non-ocr-frame-filtering-for-bar-chart-race-videos-detecting-vertical-label-over",
-"source": "dsp.stackexchange.com"
-},
-{
-"title": "What's the noisiest I can go below ADC/mic SNR to have lossy compression with actual lossless signal?",
-"summary": "I'd like to know what is the noisiest/most compressed I could go when compressing in lossy mode thru WavPack, in order to lose only quantization noise. Or put in other words, how many dB below either microphone or ADC SNR I'd go in order to get no loss in captured sounds while still keeping filesize",
-"link": "https://dsp.stackexchange.com/questions/100060/whats-the-noisiest-i-can-go-below-adc-mic-snr-to-have-lossy-compression-with-ac",
-"source": "dsp.stackexchange.com"
-},
-{
-"title": "Possible Sign Inconsistency Between Equations (5.52) and (5.53) – Oppenheim, Discrete-Time Signal Processing (3rd Edition)",
-"summary": "I am studying Discrete-Time Signal Processing, 3rd Edition by Oppenheim and Schafer, and I noticed a possible sign inconsistency between Equations (5.52) and (5.53) in the section on the group delay of rational system functions. According to Equation (5.51), the phase response is expressed as the su",
-"link": "https://dsp.stackexchange.com/questions/100058/possible-sign-inconsistency-between-equations-5-52-and-5-53-oppenheim-dis",
-"source": "dsp.stackexchange.com"
-},
-{
-"title": "Eliminating maximization bias in multi-event Hilbert envelope stacking and blind slope scans using unbiased Bartlett cross-correlation",
-"summary": "I am auditing a strictly blind, zero-post-selection Digital Signal Processing (DSP) pipeline designed to test a linear delay scaling law $\\tau_i = \\mathcal{K} M_i [1 + \\delta_b (a_i - \\langle a \\rangle)]$ across $N = 24$ transient gravitational-wave events ( $64$ raw HDF5 detector streams from H1, L",
-"link": "https://dsp.stackexchange.com/questions/100054/eliminating-maximization-bias-in-multi-event-hilbert-envelope-stacking-and-blind",
-"source": "dsp.stackexchange.com"
-},
-{
-"title": "Retention curve of porous aggregates in container substrates",
-"summary": "Where can I find measured water retention and conductivity of pumice, lava rock, baked clay aggregates and their mixes over 0 to 1500 kPa, and how should a bimodal curve be fitted when the inter-particle pores drain below 1 kPa?",
-"link": "https://earthscience.stackexchange.com/questions/28453/retention-curve-of-porous-aggregates-in-container-substrates",
-"source": "earthscience.stackexchange.com"
-},
-{
-"title": "When reporting daily maximum and minimum temperatures, is there any consistency about exactly what is meant",
-"summary": "The maximum and minimum temperature forecast (and observations) are very often part of weather reports. But the \"obvious\" interpretation of the words doesn't match with the details. For example in my location, the UK Met office had predicted \"Max 10, Min 6\". The hourly forecast was 00 01 02 03 04 05",
-"link": "https://earthscience.stackexchange.com/questions/28449/when-reporting-daily-maximum-and-minimum-temperatures-is-there-any-consistency",
-"source": "earthscience.stackexchange.com"
-},
-{
-"title": "How sustainable is sustainable AI?",
-"summary": "Earth Science Stack Exchange community. I am new here, so please bear with me as I familiarize myself with the way things are run here. From Google Gemini AI overview: \"Sustainable AI\" is partially sustainable in efficiency gains, but not yet sustainable in overall resource growth because exploding ",
-"link": "https://earthscience.stackexchange.com/questions/27449/how-sustainable-is-sustainable-ai",
-"source": "earthscience.stackexchange.com"
-},
-{
-"title": "Water retention data for pumice, lava rock and fired-clay aggregates",
-"summary": "I'm looking for measured water-retention curves for materials used in horticultural substrates, such as pumice, lava rock and fired clay (akadama). I'm particularly interested in how much water they retain at different suction levels, from near saturation up to around 1500 kPa. Are there any publish",
-"link": "https://earthscience.stackexchange.com/questions/27447/water-retention-data-for-pumice-lava-rock-and-fired-clay-aggregates",
-"source": "earthscience.stackexchange.com"
-},
-{
-"title": "Measures similar to \"elevation\" that match human perception",
-"summary": "I've been trying to come up with measures of elevation (let's call it \"height\", for lack of a better term) that match human perception, and I've struggled to find anything. Everything I find (e.g., prominence) seems to have weird results for some mountains, like measuring from a saddle point or the ",
-"link": "https://earthscience.stackexchange.com/questions/27443/measures-similar-to-elevation-that-match-human-perception",
-"source": "earthscience.stackexchange.com"
-},
-{
-"title": "How is a 1:1 peg to USD or EUR set and maintained for a new privately issued currency?",
-"summary": "I am building a new currency for a small private community, with its own constitution and a blockchain-based ledger. I want to value it at 1 unit = 1 USD (or 1 EUR). My understanding is that the exchange rate is not simply \"declared\". It has to be backed by something. My questions: What mechanisms l",
-"link": "https://economics.stackexchange.com/questions/62326/how-is-a-11-peg-to-usd-or-eur-set-and-maintained-for-a-new-privately-issued-cur",
-"source": "economics.stackexchange.com"
-},
-{
-"title": "Business cycle, it is the graph that is approved by many economists and why does it function like that?",
-"summary": "Why a economy experience both expansion and contraction. Why does contractionary policies help the economy to return to equilibrium but the economy will further contract.",
-"link": "https://economics.stackexchange.com/questions/62323/business-cycle-it-is-the-graph-that-is-approved-by-many-economists-and-why-does",
-"source": "economics.stackexchange.com"
-},
-{
-"title": "should i include geography fixed effect in a cross sectional logit model?",
-"summary": "i am working on my master thesis in development economics. My research question is to describe characterisitc associated with the practice of women eating after men in India. I am using a nationally representative dataset, IHDS, the second wave of 2011-12. as my outcome is binary, a woman either eat",
-"link": "https://economics.stackexchange.com/questions/61322/should-i-include-geography-fixed-effect-in-a-cross-sectional-logit-model",
-"source": "economics.stackexchange.com"
-},
-{
-"title": "How to prove that the strong Pareto correspondence is not Nash implementable?",
-"summary": "Does the proof require maskin monotonicity? If so, how does the proof go?",
-"link": "https://economics.stackexchange.com/questions/61321/how-to-prove-that-the-strong-pareto-correspondence-is-not-nash-implementable",
-"source": "economics.stackexchange.com"
-},
-{
-"title": "Single-exporter PPML gravity model for coffee exports – undergrad thesis",
-"summary": "I'm finishing my undergraduate economics thesis and would really appreciate a critical look at my gravity specification before I defend it. Setup Exporter: Nicaragua only (single exporter), product: coffee (HS 0901) 91 importing partners that bought Nicaraguan coffee at least once, 2000–2024 (balanc",
-"link": "https://economics.stackexchange.com/questions/61318/single-exporter-ppml-gravity-model-for-coffee-exports-undergrad-thesis",
-"source": "economics.stackexchange.com"
-},
-{
-"title": "Low-standby-current circuit to power an ESP8266 from a continuous 12V trigger",
-"summary": "I have a 12V battery-powered source that goes HIGH (+12V) when a door opens. It remains HIGH for as long as the door is open, which could be several hours. When the door closes, the signal returns LOW (0V). I want this 12V signal to: Trigger and power up an ESP8266 NodeMCU. Keep the ESP powered for ",
-"link": "https://electronics.stackexchange.com/questions/775690/low-standby-current-circuit-to-power-an-esp8266-from-a-continuous-12v-trigger",
-"source": "electronics.stackexchange.com"
-},
-{
-"title": "MCU based peltier controller - dealing with 2 grounds",
-"summary": "I'm building an industrial PID TEC controller using STM32. Due to space constraints it's designed so that there is an external adjustable power supply just for peltier module that can draw up to 500W. Controller also has NMOS H bridge for reversing heat transfer. MCU side is powered from separate ex",
-"link": "https://electronics.stackexchange.com/questions/775686/mcu-based-peltier-controller-dealing-with-2-grounds",
-"source": "electronics.stackexchange.com"
-},
-{
-"title": "Searching for general optimizations on portable peltier coolers (for food/meds transportation) [closed]",
-"summary": "I'm searching for people to help me optimize this 50L portable cooler, maybe someone has experience in this type of devices. I am currently using 4 TEC1-12710 setup with a W1209 digital thermostat controller configured at 4°C cut off temp and 1 degree of hysteresis. Here's some problems I've suffere",
-"link": "https://electronics.stackexchange.com/questions/775673/searching-for-general-optimizations-on-portable-peltier-coolers-for-food-meds-t",
-"source": "electronics.stackexchange.com"
-},
-{
-"title": "Create Altium footprint SOT89-5",
-"summary": "I want to create a footprint for SOT89-5, but Altium only has SOT89. How can I find a footprint for SOT89-5?",
-"link": "https://electronics.stackexchange.com/questions/775668/create-altium-footprint-sot89-5",
-"source": "electronics.stackexchange.com"
-},
-{
-"title": "high power high voltage linear regulator with resistive source",
-"summary": "Short version: Is it possible (at reasonable complexity) to do a linear regulator capable of taking up to 420 Vdc in, output 340 V max, handle up to 30 A (not while voltage difference is 80 V), dissipate up to 200 W, and act as a closed switch if Vin Long version: I'm back at exploring options for s",
-"link": "https://electronics.stackexchange.com/questions/775658/high-power-high-voltage-linear-regulator-with-resistive-source",
-"source": "electronics.stackexchange.com"
-},
-{
-"title": "How does a retrofit emission control device affect exhaust back pressure in a 2000 kVA diesel generator?",
-"summary": "I would like to understand how installing a retrofit emission control device (RECD) affects exhaust back pressure in a 2000 kVA diesel generator. If the existing exhaust system already includes a silencer and exhaust piping, how should the additional pressure drop introduced by the RECD be calculate",
-"link": "https://engineering.stackexchange.com/questions/67290/how-does-a-retrofit-emission-control-device-affect-exhaust-back-pressure-in-a-20",
-"source": "engineering.stackexchange.com"
-},
-{
-"title": "Ground-Braced Riot Shield with Integrated Foot-Assisted Strut could it work",
-"summary": "This concept introduces a standard polycarbonate shield with a hinged, 45-degree rear support rod designed to redirect rearward crowd pressure into the ground rather than relying solely on the officer's arms and shoulders. Mounted to a reinforced horizontal rail on the back of the shield, the angled",
-"link": "https://engineering.stackexchange.com/questions/67284/ground-braced-riot-shield-with-integrated-foot-assisted-strut-could-it-work",
-"source": "engineering.stackexchange.com"
-},
-{
-"title": "How to avoid faceting artifacts on mathematically defined curved surfaces for 5-axis CNC machining",
-"summary": "I’m working on parts built from mathematical surface definitions, made for 5-axis CNC milling. Even when the CAD model looks smooth, the finished part sometimes shows small faceting or subtle step marks after CAM processing. I’ve tried adjusting the mesh tolerance inside the CAM software, but the re",
-"link": "https://engineering.stackexchange.com/questions/67280/how-to-avoid-faceting-artifacts-on-mathematically-defined-curved-surfaces-for-5",
-"source": "engineering.stackexchange.com"
-},
-{
-"title": "For a relatively flat site, should a topographic survey include spot elevations in addition to contour lines?",
-"summary": "I am reviewing topographic survey data for a site grading and drainage project. The drawing includes contour lines, but some areas around parking lots, sidewalks, building entrances, and drainage inlets need more detailed elevation information. Would adding spot elevations at these locations provide",
-"link": "https://engineering.stackexchange.com/questions/67279/for-a-relatively-flat-site-should-a-topographic-survey-include-spot-elevations",
-"source": "engineering.stackexchange.com"
-},
-{
-"title": "What should I check first when taking over an unfinished Revit MEP model in the middle of a project?",
-"summary": "When a BIM team changes during an ongoing construction project, the incoming team may have to work with an incomplete Revit MEP model. Before continuing the work, I would like to understand what needs to be checked to avoid carrying forward existing modeling and coordination problems. Which parts of",
-"link": "https://engineering.stackexchange.com/questions/67278/what-should-i-check-first-when-taking-over-an-unfinished-revit-mep-model-in-the",
-"source": "engineering.stackexchange.com"
-},
-{
-"title": "What matters most when choosing an app to take your classes online?",
-"summary": "Teaching online often means juggling one tool for live classes, another for videos and a third for tests. It takes time and can confuse students. We've been working on this with our e-learning platform , which lets institutes offer live classes, videos, quizzes and progress tracking through a mobile",
-"link": "https://english.stackexchange.com/questions/645059/what-matters-most-when-choosing-an-app-to-take-your-classes-online",
-"source": "english.stackexchange.com"
-},
-{
-"title": "The Expanse: \"All it took was everyone about to die\"",
-"summary": "I was watching the Expanse and in season 3 eposide 12 Amos said \"All it took was everyone about to die\". I perfectly understand what he meant, but the sentence sounds a bit off to me. Did he omit something on purpose to make it shorter?",
-"link": "https://english.stackexchange.com/questions/645053/the-expanse-all-it-took-was-everyone-about-to-die",
-"source": "english.stackexchange.com"
-},
-{
-"title": "Do people still say 'spat' when they mean 'spate'?",
-"summary": "I thought the word 'spat' could mean 'a sudden increase of something or a sudden wave or series of things'. I see online that this is supposedly incorrect, that the word I'm looking for is actually 'spate'. However, I also see that 'spat' was at least once allowed to be used that way. How long ago I",
-"link": "https://english.stackexchange.com/questions/645048/do-people-still-say-spat-when-they-mean-spate",
-"source": "english.stackexchange.com"
-},
-{
-"title": "Why is there an inconsistency in the spelling of ‘grandad’ and ‘granddaughter’?",
-"summary": "It seems that a single ‘d’ is acceptable in one, but not the other. There is plenty online about the correct spelling of ‘grandad’. Apparently, double-D is common in USA and rare in GB. I have not found similar discussions about ‘granddaughter’. I have checked https://www.thefreedictionary.com , htt",
-"link": "https://english.stackexchange.com/questions/645046/why-is-there-an-inconsistency-in-the-spelling-of-grandad-and-granddaughter",
-"source": "english.stackexchange.com"
-},
-{
-"title": "Etymology of “come out” in the queer sense",
-"summary": "I had always assumed that the “tell people that one is queer” sense of “come out” came from a shortening of “come out of the closet”, but recently I read an online comment (I forgot where or by whom) that that’s actually a folk etymology. According to them, the real etymology is that it originated a",
-"link": "https://english.stackexchange.com/questions/645040/etymology-of-come-out-in-the-queer-sense",
-"source": "english.stackexchange.com"
-},
-{
-"title": "what is the standard architecture/roles needed in creating a governance cyptocurrency that funds a multisig treasury with holder voting?",
-"summary": "I want to build a complete, production-grade governance coin which treasury funds charitable causes through holder voting. I'm struggling to understand what the finished system consists of and who is needed to build it. Any help is appreciated.",
-"link": "https://ethereum.stackexchange.com/questions/173607/what-is-the-standard-architecture-roles-needed-in-creating-a-governance-cyptocur",
-"source": "ethereum.stackexchange.com"
-},
-{
-"title": "BSC Bundle scammer front run?",
-"summary": "I’m reaching out because I have strong suspicions regarding certain \"bundle builders\" on the Binance blockchain. I strongly suspect that one—or perhaps several—of them are reading transactions and front-running the opportunities themselves. Trade48 BlockRazor NodeReal BloX Blink Could any of you con",
-"link": "https://ethereum.stackexchange.com/questions/173606/bsc-bundle-scammer-front-run",
-"source": "ethereum.stackexchange.com"
-},
-{
-"title": "Will eth be independently accurate having solely and exclusive functionality towards a cleaner society?",
-"summary": "in the aspect of international certainty, The same exact fore front of Cryptos direction with Bit-coin on its way out and Xrp for the most part the New world order do you think it will be fully migrated in strong text to a cashless society or will there be an edge to keep stature?",
-"link": "https://ethereum.stackexchange.com/questions/173593/will-eth-be-independently-accurate-having-solely-and-exclusive-functionality-tow",
-"source": "ethereum.stackexchange.com"
-},
-{
-"title": "What's the best way to test a dApp end-to-end using playwright and hitting an actual ethereum node?",
-"summary": "I want to test the full end-to-end flow from dApp React front-end all the way to a local ethereum node in an automated test.",
-"link": "https://ethereum.stackexchange.com/questions/173591/whats-the-best-way-to-test-a-dapp-end-to-end-using-playwright-and-hitting-an-ac",
-"source": "ethereum.stackexchange.com"
-},
-{
-"title": "ERC-721 vs ERC-721A: How to optimize gas fees in NFT token development?",
-"summary": "I'm Currently Working on an NFT token development project and trying to decide on the best contract architecture to keep minting gas costs low while ensuring reliable metadata storage across marketplaces. Problem: When users batch-mint multiple tokens in a single transaction, standard ERC-721 implem",
-"link": "https://ethereum.stackexchange.com/questions/173590/erc-721-vs-erc-721a-how-to-optimize-gas-fees-in-nft-token-development",
-"source": "ethereum.stackexchange.com"
-},
-{
-"title": "Germany Immigration: No Surname in Passport",
-"summary": "I am evaluating chancenkarte Visa offered by Germany and was looking to create BundID however family name (surname) seems mandatory for creation of BundID. I checked further and found that surname is mandatory in almost all official documentation in Germany. Surname in my passport has always been bl",
-"link": "https://expatriates.stackexchange.com/questions/28561/germany-immigration-no-surname-in-passport",
-"source": "expatriates.stackexchange.com"
-},
-{
-"title": "What Should I Know Before Travelling from Dubai to the UK for Studies?",
-"summary": "I'm interested in travelling from Dubai to the UK for higher education and would like to understand a few things before making any plans. For students travelling from the UAE, what are the important things to consider before moving to the UK for studies? I'd particularly like to know: What documents",
-"link": "https://expatriates.stackexchange.com/questions/28556/what-should-i-know-before-travelling-from-dubai-to-the-uk-for-studies",
-"source": "expatriates.stackexchange.com"
-},
-{
-"title": "How can someone prove their identity to a U.S. bank and Social Security when living abroad with expired docs & US mail address?",
-"summary": "Asking for a friend... How can someone prove their identity to a U.S. bank and Social Security when living abroad? Looking for some practical advice about a situation that is becoming urgent. This person is a foreign citizen who lived in the U.S. for many years and had a Green Card. The Green Card h",
-"link": "https://expatriates.stackexchange.com/questions/28539/how-can-someone-prove-their-identity-to-a-u-s-bank-and-social-security-when-liv",
-"source": "expatriates.stackexchange.com"
-},
-{
-"title": "Should I upload amended tax returns to my pending EB-2 NIW I-485?",
-"summary": "I filed my EB-2 NIW I-485 in July 2026 with tax return documents provided, and it is currently pending at NBC. I previously submitted my 2022 and 2023 federal tax returns with my I-485. For 2023, I filed tax return as a resident alien instead of non-resident alien by mistake. I now corrected tax ret",
-"link": "https://expatriates.stackexchange.com/questions/28538/should-i-upload-amended-tax-returns-to-my-pending-eb-2-niw-i-485",
-"source": "expatriates.stackexchange.com"
-},
-{
-"title": "Self-petitioning an EB-2 NIW without a lawyer: what evidence actually proves 'national importance'?",
-"summary": "I live outside the US and work as a data scientist on machine-learning applications for public health. I have a master's degree in a related field and six years of experience. I am considering filing an EB-2 NIW myself instead of hiring a lawyer, mostly to save on fees and because it seems doable. W",
-"link": "https://expatriates.stackexchange.com/questions/28528/self-petitioning-an-eb-2-niw-without-a-lawyer-what-evidence-actually-proves-na",
-"source": "expatriates.stackexchange.com"
-},
-{
-"title": "Injured Runner Recovering from L5-S1 Disc Bulge Injury and 7-Week Old Tibial Stress Fracture Looking for Advice on How to Use Elliptical",
-"summary": "I'm an injured runner healing from a tibial stress fracture (about 7 weeks ago) and recovering from an L5-S1 disc bulge (in May), and I'm doing some cross-training to keep my cardio up in the meantime. However, I've never used an elliptical before, and I was wondering if people had any pointers. Is ",
-"link": "https://fitness.stackexchange.com/questions/50056/injured-runner-recovering-from-l5-s1-disc-bulge-injury-and-7-week-old-tibial-str",
-"source": "fitness.stackexchange.com"
-},
-{
-"title": "How often should I do isometric holds and partial reps to go from 7 to 10 pull-ups, and should they follow my regular sets?",
-"summary": "My best set is 7 strict pull-ups with an overhand grip, and I want to reach 10. I've started using the routine from Michael Eckert's video \"How to do 10 Pull Ups and MORE!\" ( https://www.youtube.com/watch?v=L41QM7GLZkQ ), which includes: holds at 90 degrees of elbow bend, about 10 seconds, repeated ",
-"link": "https://fitness.stackexchange.com/questions/50055/how-often-should-i-do-isometric-holds-and-partial-reps-to-go-from-7-to-10-pull-u",
-"source": "fitness.stackexchange.com"
-},
-{
-"title": "neck physiology perpendicular with sternocleidomastoid [closed]",
-"summary": "someone help me please, is this an artery or vein or muscle? which name is it?",
-"link": "https://fitness.stackexchange.com/questions/50050/neck-physiology-perpendicular-with-sternocleidomastoid",
-"source": "fitness.stackexchange.com"
-},
-{
-"title": "My gym doesn't allow recording myself. How can i form check?",
-"summary": "I want to do exercises like deadlifts and squats. It seems impossible to learn those exercises without recording myself. I asked the staff of my gym if i could record myself to form check and they said i'm not allowed. What can i do? Going to a different gym is not an option because all the other gy",
-"link": "https://fitness.stackexchange.com/questions/49028/my-gym-doesnt-allow-recording-myself-how-can-i-form-check",
-"source": "fitness.stackexchange.com"
-},
-{
-"title": "How long before I start noticing muscle gain? Should I attend the gym more often?",
-"summary": "I started going to the gym this week with the goal of getting a more pronounced chest and building muscle (I am a bean pole), I downloaded some online structured workout guide for the specific purpose of building muscle. As of now, I am going 3 times a week and do full body workouts lasting about an",
-"link": "https://fitness.stackexchange.com/questions/49023/how-long-before-i-start-noticing-muscle-gain-should-i-attend-the-gym-more-often",
-"source": "fitness.stackexchange.com"
-},
-{
-"title": "State Machine: Transitioning states in UpdateState(), but UpdateState() still runs for that frame",
-"summary": "I have a very basic StateMachine architecture. The code is at the end of this post Most statemachine architectures transition states from the Update method of each state. An NPC can be in FightState, and FightState.updateState() keeps calling a method called checkHealth() which checks if the health ",
-"link": "https://gamedev.stackexchange.com/questions/218515/state-machine-transitioning-states-in-updatestate-but-updatestate-still-ru",
-"source": "gamedev.stackexchange.com"
-},
-{
-"title": "How to use a spritesheet in Godot without picking a region each time you use one of the images?",
-"summary": "I use some assets from Kenney and they come with a spritesheet + xml and the individual images. I like the convenience of individual images, but want the rendering performance benefits of a spritesheet (fewer draw calls, lower VRAM usage). When I use a spritesheet, I need to create an AtlasTexture e",
-"link": "https://gamedev.stackexchange.com/questions/218505/how-to-use-a-spritesheet-in-godot-without-picking-a-region-each-time-you-use-one",
-"source": "gamedev.stackexchange.com"
-},
-{
-"title": "How do I make tiles smaller without making them disappear?",
-"summary": "Watch me try and fail over and over again to get this to work! If you skip to the end, you'll find that I finally manage to get tiles to be the right size, except they are invisible for some reason.",
-"link": "https://gamedev.stackexchange.com/questions/218504/how-do-i-make-tiles-smaller-without-making-them-disappear",
-"source": "gamedev.stackexchange.com"
-},
-{
-"title": "Cannot paint tiles from tile palette",
-"summary": "I have selected \"paint with active brush\" and yet I cannot paint any tiles. The tilemap has a tilemap component and a tile renderer component. I have tried: Turning off 2D Creating a new scene with a new tilemap Deleting the grid object and adding a grid component to the tilemap object Unity version",
-"link": "https://gamedev.stackexchange.com/questions/218499/cannot-paint-tiles-from-tile-palette",
-"source": "gamedev.stackexchange.com"
-},
-{
-"title": "Best way to implement target prioritization in medieval RTS fighting mechanics?",
-"summary": "I am trying to build a medieval real time strategy game. I want it so that units can clash with each other, and know what unit they are fighting Currently what is happening is that the battle field turns into one big blob where all enemies NPCs are indiscriminately fighting any enemy NPC I want unit",
-"link": "https://gamedev.stackexchange.com/questions/218497/best-way-to-implement-target-prioritization-in-medieval-rts-fighting-mechanics",
-"source": "gamedev.stackexchange.com"
-},
-{
-"title": "Why aren't I getting the \"It belongs in a musuem!\" achievement?",
-"summary": "I'm doing the Echoes of the Eye DLC. I found but when I tried to bring it back to the museum for the achievement, nothing happened. What am I doing wrong? Do I have the wrong artefact?",
-"link": "https://gaming.stackexchange.com/questions/423048/why-arent-i-getting-the-it-belongs-in-a-musuem-achievement",
-"source": "gaming.stackexchange.com"
-},
-{
-"title": "How do I get past Level 3?",
-"summary": "The first two levels of Drunken Goddess Reflux consisted of four rounds, with Femme Soule's intoxication limit steadily rising each round. I'm now on Level 3, Round 8, and I seem to be stuck in an endless loop. Femme's intoxication level has stalled at 78, and there's no new dialogue at the beginnin",
-"link": "https://gaming.stackexchange.com/questions/423044/how-do-i-get-past-level-3",
-"source": "gaming.stackexchange.com"
-},
-{
-"title": "How many footprint variants does Diana have in the final cutscene? Does Roll Mode get its own footprints?",
-"summary": "I noticed by chance of beating Unknown Signal with its end outfits, that the outfit Diana ends the game with affects the footprints we see . So I've seen what appears to be basic \"barefoot\" and \"booted\", but I don't know if there's even more than that. The Mega Man Pack gives Diana a \"Roll Mode\" who",
-"link": "https://gaming.stackexchange.com/questions/423043/how-many-footprint-variants-does-diana-have-in-the-final-cutscene-does-roll-mod",
-"source": "gaming.stackexchange.com"
-},
-{
-"title": "Est ce que c est difficile de s habituer ou long au palette? [closed]",
-"summary": "Je joue manette ps5 dualsens depuis 4 ans et la je vais passer sur la omega scuf a quatre palettes. Je joue principalement a fortnite. Est ce que ca va etre long et dur de m y habituer ? Environ combien de temps? Quel sont les meilleurs conseils et exercices pour s y habituer le plus rapidement ?",
-"link": "https://gaming.stackexchange.com/questions/423039/est-ce-que-c-est-difficile-de-s-habituer-ou-long-au-palette",
-"source": "gaming.stackexchange.com"
-},
-{
-"title": "Is it possible to override the 3-monument limit in Pharaoh: A New Era?",
-"summary": "I just bought Pharaoh: A New Era and have been disappointed. It keeps so many of the limitations of the original game, including a limit of 3 different monuments that can be built on a given map. Does the All Buildings & Goods Available cheat code override this? If not, is there a way to build which",
-"link": "https://gaming.stackexchange.com/questions/423038/is-it-possible-to-override-the-3-monument-limit-in-pharaoh-a-new-era",
-"source": "gaming.stackexchange.com"
-},
-{
-"title": "Dracaena marginata plants got left outside during freezing temps",
-"summary": "Two Dracaena marginata plants thrived all summer outside (i live in NE Tennesee USA). During the fall, they again thrived in a covered porch during cooler fall weather. The first freeze, i brought them inside and they immediately started dropping leaves. I brought them back to the porch and a couple",
-"link": "https://gardening.stackexchange.com/questions/72104/dracaena-marginata-plants-got-left-outside-during-freezing-temps",
-"source": "gardening.stackexchange.com"
-},
-{
-"title": "Should I repot my cactus babies?",
-"summary": "I had them for like 8-10 years and they started to grow smooler buds few years ago, now they are touching and odk if i should replant or can just keep them there still. Photo of cactus below",
-"link": "https://gardening.stackexchange.com/questions/72099/should-i-repot-my-cactus-babies",
-"source": "gardening.stackexchange.com"
-},
-{
-"title": "Same Issue, Different Process [closed]",
-"summary": "So if the leaves are sprouting on their own with no interference from a person, why do we need to jump in and something different. Obviously conditions are optimal enough so that the 🌹 can grow without human interference.",
-"link": "https://gardening.stackexchange.com/questions/72095/same-issue-different-process",
-"source": "gardening.stackexchange.com"
-},
-{
-"title": "Why are my hydrangea flowers fading and leaves developing brown spots in New Jersey?",
-"summary": "I have a hydrangea plant growing in my garden in New Jersey, USA. It was growing well and producing flowers earlier in the growing season. However, recently I have noticed some changes in its appearance. The flowers have started fading and losing their color, while several leaves are developing brow",
-"link": "https://gardening.stackexchange.com/questions/72094/why-are-my-hydrangea-flowers-fading-and-leaves-developing-brown-spots-in-new-jer",
-"source": "gardening.stackexchange.com"
-},
-{
-"title": "What plants can I grow in compost-amended soil to help suppress weeds in northeastern New Jersey?",
-"summary": "I live in northeastern New Jersey, USA, where the climate has cold winters, warm and humid summers, and precipitation throughout the year. I am looking for suitable plants for an outdoor planting area in this region. I would like to improve the soil using compost (organic material decomposed by micr",
-"link": "https://gardening.stackexchange.com/questions/72092/what-plants-can-i-grow-in-compost-amended-soil-to-help-suppress-weeds-in-northea",
-"source": "gardening.stackexchange.com"
-},
-{
-"title": "Saving QGIS attribute table Field Filter expression",
-"summary": "At 3.44.16, I need to save a Field Filter for future use. However, I cannot find a way to save it, and it disappears as soon as the table is closed, or the project is closed. The field filter is very useful because, when selected, it provides a dropdown menu that allows the user to select any of tha",
-"link": "https://gis.stackexchange.com/questions/502891/saving-qgis-attribute-table-field-filter-expression",
-"source": "gis.stackexchange.com"
-},
-{
-"title": "How to generate a COG raster with sufficient overviews that will not prompt ArcGIS Pro to calculate pyramids",
-"summary": "I am using the following pipeline to take dem tiles, create a vrt in memory, calculate slope, and write to disk as a COG. I'm looking to keep overviews internal and to have a sufficient amount such that the slope raster will open in Pro and not ask to generate pyramids. I thought that overview level",
-"link": "https://gis.stackexchange.com/questions/502890/how-to-generate-a-cog-raster-with-sufficient-overviews-that-will-not-prompt-arcg",
-"source": "gis.stackexchange.com"
-},
-{
-"title": "Fetching features from data on Mapbox",
-"summary": "If I understand things correctly, and there's a good chance that I don't, most of the allowed Mapbox queries are centred around the displayed map - you can't query a tileset outside of what is rendered. However, what I want to do is retrieve the actual features used to create the tile set. The raw f",
-"link": "https://gis.stackexchange.com/questions/502886/fetching-features-from-data-on-mapbox",
-"source": "gis.stackexchange.com"
-},
-{
-"title": "Cross-city building-damage detection from Sentinel-1/2: coherence vs other free signals?",
-"summary": "I am building a building-damage model using only free data. Labels come from UNOSAT/EMS damage assessments, aggregated to 250 m cells. In leave-one-city-out validation over 5 Syrian cities, the model reaches a median AUC of 0.747 and Spearman correlation of 0.40, and beats a built-up-density baselin",
-"link": "https://gis.stackexchange.com/questions/502885/cross-city-building-damage-detection-from-sentinel-1-2-coherence-vs-other-free",
-"source": "gis.stackexchange.com"
-},
-{
-"title": "Out of memory(OOM)when using Strahler order from DEM and flow direction in QGIS 4.4",
-"summary": "The QGIS version is 4.4.0 Auckland Platform: Windows 11 x86-64 algorithm ID:native:strahlerorderfromflowdirection (Added in 4.4, migrated from SAGA) Issue: I used the algorithm to extract river network from a filled DEM data, but the program couldn't output result, and stuck into a loop with no outp",
-"link": "https://gis.stackexchange.com/questions/502882/out-of-memoryoomwhen-using-strahler-order-from-dem-and-flow-direction-in-qgis",
-"source": "gis.stackexchange.com"
-},
-{
-"title": "How can you remove parts of a stroke in Adobe Illustrator and add an outline to only part of it?",
-"summary": "I'm new to illustrator and am having trouble creating a gear shape. I would like for there to be no divide between the teeth and the wheel itself, and would also like to add an outline around only the outside of the shape (drawn in orange). I'm aware of the method of duplicating shapes but trying to",
-"link": "https://graphicdesign.stackexchange.com/questions/172368/how-can-you-remove-parts-of-a-stroke-in-adobe-illustrator-and-add-an-outline-to",
-"source": "graphicdesign.stackexchange.com"
 }
 ]
